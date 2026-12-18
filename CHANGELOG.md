@@ -30,3 +30,7 @@ Packaged the Windows opening preview as SecondSkin-0.6-win.zip.
 ## Screenplay revision
 
 Saved Six Weeks through Decision 02 and the draft cast sheet. No build changes.
+
+## Art planning
+
+Recorded the style-first LoRA workflow. No game changes.

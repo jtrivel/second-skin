@@ -28,3 +28,7 @@
 - [ ] Evaluate optional mirror, album and message screens after the first playable chapter.
 - [ ] Map long-term outcomes once the early choices have been playtested.
 - [x] Package Windows opening preview. Full chapter release pending.
+
+## Separate art workstream
+- [x] Record style-first training plan.
+- [ ] Verify checkpoint and test style before training Alex.

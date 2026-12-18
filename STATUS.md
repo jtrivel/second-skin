@@ -9,3 +9,5 @@ Read [Alex’s profile](docs/STORY.md) first. His oddness, humor and competence 
 [Six Weeks](docs/01-six-weeks.md) replaces the rejected v0.6 opening. The Monday screenplay is approved through the five options about Megan’s post. Next review their outcomes in chat before coding. The old Friday build remains unchanged. Do not resume the drawer storyline.
 
 [Cast V1](art/cast-v1.png) is a proposal for Vanessa (older sister), Jake (best friend), Laura (mother), Richard (father) and Megan (ex). Alex V2 remains approved.
+
+Art workstream · Style-first plan saved. Checkpoint remains unverified. No training performed.
