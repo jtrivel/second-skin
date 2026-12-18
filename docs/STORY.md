@@ -8,6 +8,16 @@
 - Allow a fully feminine life, a private second identity, an assertive masculine “alpha” path and changes of direction. Let the player discover these options through decisions. Confidence, appearance, sexuality and relationship dynamics vary independently.
 - Adult themes requested include transformation, sissyhood, humiliation, SPH and BBC fantasies. Specific scenes remain open. Keep adult participants individual, make negotiated roleplay optional and preserve a full story for players who decline.
 
+## Alex at the start
+
+The player names him (default Alex). He weighs 125 lb. He lives with Mom, Dad and his sister in a middle-class household over the summer before university. Blend realistic drama, dark comedy and psychological tension.
+
+He’s a little weird. He has opinions, pride, humor, hobbies and real skills. Let him enjoy being himself. He can feel completely at ease with a familiar person and misjudge the timing of a conversation five minutes later. Sometimes he gets the laugh he intended. Give him goals besides dating. The player determines his ambitions.
+
+He starts with no female friends and no romantic or sexual experience. Rejection and private worries about his height and anatomy sometimes shake his confidence. He wonders how adult media has shaped his expectations. Treat these as his interpretations. Leave the meaning of his interests open.
+
+He remembers his sister dressing him up as a girl as a childhood joke. It felt unfamiliar and memorable. He never pursued it afterward and barely thought about it for years. Keep the memory innocent and let adult Alex interpret it for himself.
+
 ## Physical continuity
 
 A wig comes off in seconds. Hair grows between chapters. Training, changes in body fat and optional hormone therapy take sustained time. Keep the same underlying frame. Show plausible individual variation and avoid automatic changes to voice, identity or preferences. Track the age when a long-term change began. A choice made late in the story has less time to affect appearance.
@@ -16,6 +26,6 @@ For each time skip record age, elapsed time, ongoing habits, natural hair, build
 
 ## Working ideas
 
-The title is provisional. A possible timeline covers moving out at 18, experimenting at 19–20, commitments at 21–24, reunions at 25–27 and a photo album epilogue at 30. Exact ages after the opening, weight, eye color, career and family are open. Chapter count and playtime will depend on a timed first chapter.
+The title is provisional. A possible timeline covers moving out at 18, experimenting at 19–20, commitments at 21–24, reunions at 25–27 and a photo album epilogue at 30. Exact ages after the opening, eye color, career and family are open. Chapter count and playtime will depend on a timed first chapter.
 
 A recurring question for the story is who gets to keep a photograph. At 30 the player might recognize a picture by the crease running down its middle, or find a blank space where they chose to leave it out.

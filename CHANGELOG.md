@@ -3,3 +3,7 @@
 ## 0.1 · Preproduction
 
 Established the chapter workflow and character constraints. Proposed a portrait studio opening with five possible outcomes before the phone call. All scenes remain drafts.
+
+## 0.2 · Character development
+
+Recorded Alex’s personality, family, social history and player naming. Moved the studio proposal to the archive. Added a draft summer opening at home.

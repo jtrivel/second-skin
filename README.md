@@ -10,8 +10,8 @@ We build one chapter at a time. This first revision contains the design notes an
 
 | Chapter | Age | State | Planning notes |
 | --- | --- | --- | --- |
-| 01 · Two Prints | 18 | Proposed | [Opening, choices and tests](docs/01-two-prints.md) |
-| 02 | 18–19 | Open | Pay off the first promise about privacy before a time skip. |
+| 01 · The Last Summer | 18 | Proposed | [Opening pitch](docs/01-summer.md) |
+| 02 | 18–19 | Open | Plan the move to university. |
 
 ## Returning to the project
 
