@@ -11,7 +11,8 @@
 - [x] Prepare Alex V2 LoRA starter images and captions.
 - [x] Draft an optional profile experiment with four Saturday callbacks.
 - [x] Save approved Monday opening and cast concept sheet.
-- [ ] Review Decision 02 outcomes before implementing the rewrite.
+- [x] Approve all five Decision 02 outcomes.
+- [ ] Review Scene 02 before coding.
 - [x] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
 - [x] Set up the Ren’Py project and implement the first choices.

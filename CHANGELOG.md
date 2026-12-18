@@ -34,3 +34,7 @@ Saved Six Weeks through Decision 02 and the draft cast sheet. No build changes.
 ## Art planning
 
 Recorded the style-first LoRA workflow. No game changes.
+
+## Scene 01 approved
+
+Recorded all five Instagram outcomes and Jake’s pickup plan. No runtime changes.

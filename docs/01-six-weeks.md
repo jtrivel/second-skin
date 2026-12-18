@@ -1,6 +1,6 @@
 # The Last Summer · Scene 01 · Six Weeks
 
-Approved through the second menu. Monday, 11:47 AM. Alex’s bedroom. Use the player's chosen name wherever Alex appears.
+Approved through the end of Scene 01. Monday, 11:47 AM. Alex’s bedroom. Use the player's chosen name wherever Alex appears.
 
 *Black screen. A phone vibrates against a wooden nightstand. Enter name.*
 
@@ -93,3 +93,117 @@ That's... surprisingly quick.
 - Like the picture and move on.
 - Unfollow her.
 - Close Instagram. I don't need this shit.
+
+### A — Check the guy's profile
+
+*I tap on his username.*
+
+Daniel. Nineteen. Apparently plays basketball.
+
+Of course he does.
+
+I scroll through his pictures. Gym selfies, parties, vacations with friends.
+
+He's pretty tall. Easily six foot something.
+
+*I look down at my own skinny arms.*
+
+Great.
+
+I spend another minute scrolling before realizing what I'm doing.
+
+Why the fuck am I checking out my ex's boyfriend at twelve in the afternoon?
+
+I put my phone down.
+
+Three seconds later, I pick it back up.
+
+### B — Look through Megan's recent pictures
+
+I haven't really checked her profile since we broke up.
+
+She's been going out a lot lately. Beach trips, concerts, restaurants...
+
+There's a picture of her wearing the necklace I bought her for her birthday.
+
+Huh. She still wears it.
+
+I remember spending forty minutes in that jewelry store trying to decide which one she'd like.
+
+She kissed me when I gave it to her.
+
+That was probably the happiest I'd been during our entire relationship.
+
+I wonder if she ever thinks about me.
+
+### C — Like the picture and move on
+
+I double-tap the picture.
+
+Whatever. She looks happy.
+
+Things didn't work out between us, and honestly, I wasn't exactly boyfriend of the year.
+
+She deserved someone who actually wanted to leave the house occasionally.
+
+Still would've been nice if she'd waited a little longer.
+
+### D — Unfollow her
+
+*Unfollow Megan?*
+
+**Confirm.**
+
+There.
+
+I don't hate her. I just don't particularly need weekly updates about how much better her life is going.
+
+Hopefully she doesn't notice.
+
+Actually, why do I care if she notices?
+
+### E — Close Instagram
+
+Nope.
+
+I'm not starting my morning like this.
+
+*I close the application and open Discord instead.*
+
+## All branches reconnect · 11:56 AM
+
+**Jake** dude
+
+**Jake** ur actually dead aren't you
+
+**Alex** unfortunately still alive
+
+**Jake** good
+
+**Jake** you remember we're going to the mall today right
+
+Fuck.
+
+I'd completely forgotten.
+
+Jake needs some clothes for college, and apparently I'm the unfortunate bastard who's supposed to help him choose them.
+
+**Alex** what time
+
+**Jake** 1
+
+**Jake** I'll pick you up
+
+*I check the time.*
+
+11:57 AM.
+
+I've got an hour to shower, eat something and make myself look like a functioning member of society.
+
+**Mom (downstairs)** Alex! Are you awake?!
+
+**Alex** YEAH!
+
+**Mom** THEN COME DOWN AND EAT!
+
+I drag myself out of bed.
