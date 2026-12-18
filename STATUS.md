@@ -18,4 +18,4 @@ Art workstream · Style-first plan saved. Checkpoint remains unverified. No trai
 
 [Shot list](docs/01-shots.md) · Visual cues now cover Scenes 01–05. Checked still references on all 32 paths. The ranked joke now pays off at the mall. Keep cues in future drafts. Art, video and runtime integration remain pending.
 
-Visual pass A25–A40 covers phone choices, individual portraits, the bathroom, memories and smaller visual callbacks. Verified 32 branch paths against the shot list. Storyboard only. Next unused ID is A41.
+Visual pass A25–A40 covers phone choices, individual portraits, the bathroom, memories and smaller visual callbacks. Verified 32 branch paths against the shot list. Storyboard only. A41–A46 now cover the bedroom and mirror sequence. Next available IDs are A47 and V03. The visual direction rule applies to the whole cast. Written cues only unless generation is explicitly requested. Checked all 32 paths and shot IDs. Next story work remains Tuesday morning.

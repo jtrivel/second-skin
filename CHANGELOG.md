@@ -78,3 +78,7 @@ Marked Scenes 01–05 with shot changes, reuse, screen overlays and optional cli
 ## On-screen details
 
 Added A25–A40 to the screenplay and shot list. Separated the two video choices and the individual portraits. Updated visual writing guidance. No media files or build changes.
+
+## Cast-wide visual direction
+
+Added A41–A46 and clarified the existing mirror cuts. Updated contributor and writing guidance for all viewpoints. Written directions only.

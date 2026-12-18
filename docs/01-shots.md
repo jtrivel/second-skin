@@ -57,6 +57,12 @@ Design for 16∶9. Keep faces, phone text and the board clear of the dialogue bo
 | A38 | 03 | Vanessa’s view under the kitchen table. Alex has his sneakers on, everyone else is in socks. Let her line explain the look. |
 | A39 | 04 | Liv’s profile photo beside her message. Expand it for a clear look at the woman Jake is talking about. |
 | A40 | 05 | Alex’s published profile beside the empty inbox. Composite A20 frame three and the selected bio in the live interface. Pause on zero messages. |
+| A41 | 01 | Side view of adult Alex reclining in bed. He holds the phone in his left hand and pushes his shorts down with his right. Keep the screen facing him. |
+| A42 | 01 | Cut closer from the foot of the bed. Alex masturbates with his right hand while watching the selected video. Keep the phone in his left hand. |
+| A43 | 01 | Stay with the action as Alex finishes. Show the moment of ejaculation in a separate still before cutting to his face. |
+| A44 | 01 | Back to the bedside angle. Alex closes the tab, sets the phone facedown and reaches for tissues. Fade only after the screen light goes out. |
+| A45 | 02 | Full-length reflection before the shower. Alex stands relaxed, then turns sideways. Show his slim frame and narrow shoulders before he flexes. |
+| A46 | 02 | Same mirror, tighter on his arm and shoulder as he lets the muscle relax. Return to his reflection before the next thought. |
 
 ## Phone and memory editing
 
@@ -70,3 +76,9 @@ A30 introduces Megan, A05 shows the couple, and A31 answers the question about t
 - A06 is exclusive to checking Daniel’s profile. A12 must be available on both moisturizer paths. A20 always uses the mall strip.
 - The mall board starts with White king f7 and queen g6, Black king h8, Black to move. Rewind the queen to g5, then play Qg7 mate. Keep this separate from Alex’s desk game.
 - The A17 poll needs two different blue shirts. Keep the same photos in the same order on Monday night.
+
+## Sequence checks
+
+- Both bedtime choices continue through A41 → A42 → selected phone insert → A43 → A03 reaction → A44. Use A27 for the favorite and A28 for the couple. Leave the phone dark until the replay time jump.
+- Bathroom order after Vanessa leaves is A09 → A45 → A35 → A46. Recall A06 only if Daniel’s page was opened. Recall A29 only on the couples path. Both reach A36 on the size comment, then A45 and A09 before the memory.
+- Apply the same action and reaction coverage to every cast member. Keep shot IDs stable even when editing their order.

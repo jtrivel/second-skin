@@ -93,13 +93,29 @@ I let the preview run out, then open the video.
 
 ---
 
-> `FADE · BLACK` Both paths fade out over half a second.
+### Back in bed · Both choices
+
+> `IMAGE · A41` Side view of adult Alex reclining in bed. He holds the phone in his left hand and pushes his shorts down with his right. Keep the screen facing him.
+
+*Alex settles against the headboard.*
+
+> `IMAGE · A42` Cut closer from the foot of the bed. Alex masturbates with his right hand while watching the selected video. Keep the phone in his left hand.
+
+> `UI · PHONE` Briefly return to the selected video. Show the couch from A27 after 01A or the couple from A28 after 01B. Keep the sound muted.
+
+> `IMAGE · A43` Stay with the action as Alex finishes. Show the moment of ejaculation in a separate still before cutting to his face.
+
+> `REUSE · A03` His eyes close for a moment. The phone dips in his left hand.
+
+> `IMAGE · A44` Back to the bedside angle. Alex closes the tab, sets the phone facedown and reaches for tissues. Fade only after the screen light goes out.
+
+> `FADE · BLACK` Hold for one beat, then fade over half a second.
 
 *The picture fades to black.*
 
 ### 4:23 AM
 
-> `REUSE · A03` Fade back in. Bring up the replay window.
+> `REUSE · A03` Fade back in after cleanup. Alex has picked up the phone again. Open the match replay.
 
 I was gonna go straight to sleep after I jerked off. Somehow I've ended up watching the highlights of a game we lost an hour ago.
 
@@ -342,17 +358,21 @@ One of them slides off. I catch it and put mine back on the windowsill.
 
 > `IMAGE · A09` Mirror close-up. Keep Alex’s face and shoulders in frame.
 
-*Alex approaches the mirror.*
+*Alone, Alex undresses for the shower and steps up to the mirror.*
 
 I wet my hands and push my hair back. One curl falls straight down the middle of my forehead again.
 
 Actually, that looks pretty good.
+
+> `IMAGE · A45` Full-length reflection before the shower. Alex stands relaxed, then turns sideways. Show his slim frame and narrow shoulders before he flexes.
 
 *Alex turns sideways to check the back.*
 
 > `IMAGE · A35` Wider mirror shot. Show Alex’s full upper body as he turns and flexes. Keep the right arm clear of the dialogue box.
 
 There's a little more definition in my arms than I remember. Could be the light. I flex anyway.
+
+> `IMAGE · A46` Same mirror, tighter on his arm and shoulder as he lets the muscle relax. Return to his reflection before the next thought.
 
 *If Alex checked Daniel’s profile*
 
@@ -364,7 +384,7 @@ For a second I picture Megan in that guy's jacket again. I'm five seven. When sh
 
 > `REUSE · A09` Both paths return to the reflection. Hold until he looks down.
 
-I strip down and turn on the shower.
+I turn on the shower and glance down while the water warms up.
 
 *If Alex tried something different*
 
@@ -380,7 +400,11 @@ Okay, maybe half that size. I'd be pretty happy with half.
 
 > `IMAGE · A36` Adult Alex’s downward POV before the shower. Show his own penis against the bathroom tiles for the comparison. Both paths reach this shot.
 
-I know my dick's small. Usually the only time I give a shit is when there's a chance somebody else is gonna see it.
+I know my dick's small.
+
+> `REUSE · A45` Widen to his whole reflection as he considers when it actually bothers him.
+
+Usually the only time I give a shit is when there's a chance somebody else is gonna see it.
 
 > `REUSE · A09` Lift back to his face before the memory.
 

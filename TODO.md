@@ -9,6 +9,7 @@
 - [ ] Review content boundaries before commissioning art.
 
 ## Chapter 1
+- [x] Extend the bedroom and mirror cues and record the cast-wide visual direction rule.
 - [x] Mark the opening screenplay and prepare the [visual production list](docs/01-shots.md).
 - [x] Revise Monday with five binary choices and plan the first week.
 - [ ] Before final artwork, plan 1920 × 1080 framing and reusable phone screens. Preview remains 1280 × 720.

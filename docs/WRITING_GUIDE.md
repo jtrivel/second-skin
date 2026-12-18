@@ -37,6 +37,14 @@ Read the [research notes](RESEARCH.md) for passage analysis, walkthroughs, playe
 
 ## Screen direction
 
-Place a short blockquote with a backticked cue immediately before each visual change. Follow the [opening](01-six-weeks.md) and [shot list](01-shots.md). Hold the current shot between cues. Keep conditional shots inside their branch, supply still alternatives for video and continue numbering after A40 and V02.
+Place a short blockquote with a backticked cue immediately before each visual change. Follow the [opening](01-six-weeks.md) and [shot list](01-shots.md). Hold the current shot between cues. Keep conditional shots inside their branch, supply still alternatives for video and continue numbering after A46 and V02.
 
 Show the subject before cutting to the reaction. If Alex picks a video, frame the thumbnails, the selected scene and the specific detail his next line refers to. Give each branch its own playback frames. When someone appears in a post, show a readable photo. Keep individual portraits, shared photos and private memories distinct. Check all later recalls against what the player actually saw.
+
+## Visual storytelling applies to every character and viewpoint
+
+Write the visual sequence alongside the dialogue. For every scene, including scenes without Alex, show who is present, what the viewpoint character sees, what happens, who reacts and what changes afterward. Give a visible action, body detail, photo or message its own cue when a line depends on it. Apply this equally to everyday scenes and intimate scenes between adults. Preserve the agreed adult tone. Avoid replacing the central action with a reaction shot or an early fade. Track what each participant can see and what remains private.
+
+Requests to mark shots, revise sequences or update the storyboard mean written directions only. Generate images or video only when the creator explicitly asks for media generation.
+
+Before closing a scene, read just the cues in order for each branch. A reader should follow the action with dialogue hidden. Give each participant their own expression and timing. For example, let Jake hesitate over Liv’s message, show his unfinished reply, then return to his laugh when his friend catches him deleting it. In a scene from Liv’s viewpoint, show only the reply that actually reaches her phone. Preserve clothing, hand positions, props and screen contents across cuts. Specify the last frame before the next scene begins.
