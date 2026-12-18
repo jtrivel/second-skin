@@ -1,6 +1,7 @@
 # Production checklist
 
 ## Foundation
+- [x] Narrow scope to three routes and five hidden stats.
 - [x] Record creator decisions, physical continuity and open questions.
 - [x] Draft a Chapter 1 pitch and choice ledger.
 - [x] Establish Alex’s starting profile, home setting, naming and tone.

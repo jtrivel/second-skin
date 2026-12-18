@@ -12,3 +12,7 @@ Clarified his preference for solitude and his bond with one close friend. Revise
 ## 0.3 · Same bio
 
 Revised the tentative dating history and added the profile experiment, three choices and continuity checks.
+
+## 0.4 · Scope
+
+Adopted three flexible routes and five hidden stats. Retired the separate Alpha route. Set provisional production targets for playtesting.

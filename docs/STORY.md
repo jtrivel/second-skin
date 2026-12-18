@@ -5,7 +5,7 @@
 - Develop in chapters. Use frequent dialogue and action choices. Skip routine days. No repetitive jobs, map hunts or stat grinding to see the next scene.
 - Start at 18. The protagonist is a white man, about 5′7″ (170 cm), skinny, with black hair and an ordinary masculine appearance. Keep his face recognizable and height consistent. Age him and the people around him as the story advances.
 - Use original characters in a western adult cartoon style. Archer is the visual reference for clean black contours, restrained cel shading, realistic proportions and expressive faces.
-- Allow a fully feminine life, a private second identity, an assertive masculine “alpha” path and changes of direction. Let the player discover these options through decisions. Confidence, appearance, sexuality and relationship dynamics vary independently.
+- Let choices shape the three routes below. Players can slow down, stop or change direction at any point. Preserve the consequences of past choices. Confidence, appearance, sexuality and relationship dynamics vary independently.
 - Adult themes requested include transformation, sissyhood, humiliation, SPH and BBC fantasies. Specific scenes remain open. Keep adult participants individual, make negotiated roleplay optional and preserve a full story for players who decline.
 
 ## Alex at the start
@@ -35,3 +35,15 @@ A recurring question for the story is who gets to keep a photograph. At 30 the p
 Alex likes being left alone. He also wants someone to think of him first. He seldom gets that kind of romantic attention. He can resent a buzzing phone and check it again the second it goes quiet.
 
 Proposed catalyst at 18 — a throwaway female profile gets more attention than his usual account. Let him gradually notice what brings him back. Being pursued, enjoying a feminine persona and liking a particular person can overlap or develop separately. Neither adult media nor rejection supplies a fixed explanation for his tastes.
+
+## Three routes
+
+- **Secret Life** — Alex experiments occasionally in private and keeps his everyday routine.
+- **Double Life** — He maintains two identities. One possible ending has him sharing that part of his life with a girlfriend who knows and accepts both.
+- **Full Transformation** — He gradually adopts feminine presentation full time. Permanent physical changes remain optional.
+
+Share major events across routes. At university move-in, for example, the same unpacking scene can change depending on what Alex brought and who knows about it. Let players stop exploring and still finish the story. Avoid a route selection screen, stat grinding, a map, inventory, economy or daily scheduling.
+
+## Production targets
+
+Aim for 10 chapters with roughly 75% shared story, 8–12 recurring characters and 6–8 endings. Try 15–25 meaningful decisions and 30–60 minutes per chapter, or 5–10 hours for a first playthrough. Revisit these estimates after timing Chapter 1.
