@@ -15,3 +15,5 @@ Art workstream · Style-first plan saved. Checkpoint remains unverified. No trai
 Voice revision · Alex enjoys gaming, music and sex on his own terms. His porn use is recreational. The mall photo booth supplies his profile picture. Liv approaches Jake first, prompting Alex to try the app. Verified scene links and three two-option menus. Screenplay only.
 
 Scene 01 · Checked the bedtime edit against the next morning’s mirror scene. Alex wonders about having the same size himself. No route or choice changes.
+
+Scenes 01–02 revised through the handoff to lunch. Read the [writing guide](docs/WRITING_GUIDE.md) before continuing. Checked eight draft paths, scene links and downstream callbacks. Later viewing interests and timing remain open. Review Monday before scripting Tuesday. No new build.

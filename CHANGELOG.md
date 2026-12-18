@@ -58,3 +58,7 @@ Revised private thoughts and the mirror scene, removed the addiction arc, and ti
 ## Scene 01 · Bedtime
 
 Simplified how Alex picks the video and cut the rewind and charger business. Kept the size comparison for the mirror scene.
+
+## Six Weeks and The Mirror
+
+Reworked the gaming exchange, housing email, bedtime comparison and Megan memory. Moved the fair strip to the desk drawer. Added the writing guide. Screenplay and notes only.

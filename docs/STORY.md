@@ -25,6 +25,10 @@ A wig comes off in seconds. Hair grows between chapters. Training, changes in bo
 
 For each time skip record age, elapsed time, ongoing habits, natural hair, build, lasting changes and temporary styling separately. Check the mirror portrait against the last chapter. A friend who sees only the everyday look cannot comment on the private one without a reason.
 
+## Writing continuity
+
+Read the [writing guide](WRITING_GUIDE.md) before drafting. At eighteen Alex has never tried dressing up as an adult. The fair pictures turn up in his desk drawer while he looks for a gift card. He pockets them to show Jake. The bedtime comparison concerns his own size. Later viewing interests remain open.
+
 ## Working ideas
 
 The title is provisional. A possible timeline covers moving out at 18, experimenting at 19–20, commitments at 21–24, reunions at 25–27 and a photo album epilogue at 30. Exact ages after the opening, eye color, career and family are open. Chapter count and playtime will depend on a timed first chapter.

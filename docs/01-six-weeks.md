@@ -33,19 +33,19 @@
 
 *Jake disconnects. The computer fans wind down.*
 
-I pull my headset off. There's a big red dent across the top of my head in the reflection off the monitor.
-
 Four hours. We didn't win a single fucking game.
 
 I'd play another one if he was still up.
 
-*Alex gets into bed and scrolls through his phone.*
+*Alex gets into bed. He opens a private tab on his phone.*
 
-I'm still wide awake. And I'm horny.
+I'm horny. I open my usual porn site and double-check the volume.
 
-I open a private tab, go to my usual porn site and scroll until I see a thumbnail I like.
+Zero. Good.
 
-I skip ahead a couple of minutes.
+Lately I've mostly been watching lesbian porn. Tonight I recognize a woman I like in the first row and tap her video.
+
+I skip ahead a couple of minutes. The guy steps into frame.
 
 *Holy shit. This guy's got a massive dick.*
 
@@ -61,49 +61,25 @@ I send Jake the clip where he backs his car over the ball and knocks it into our
 
 > **Alex**　found the problem
 
-*I turn the phone facedown and fall asleep.*
+*Alex falls asleep with the phone facedown on the nightstand.*
 
 ### 11:47 AM · Alex’s bedroom
 
 *A phone vibrates against the wooden nightstand. Alex reaches out from under the covers.*
 
-My name is Alex.
+*A new email sits at the top of the lock screen.*
 
-I'm eighteen years old, five foot seven, and weigh about 125 pounds. Give or take whatever my mom made for dinner last night.
+> **University Housing**　Six weeks to move-in! Meet your roommate…
 
-I graduated from high school two weeks ago, and in six weeks I'll be moving out to start college.
+I sit up. Finally.
 
-Which is apparently supposed to be the most exciting time of my life.
+> …at one of our upcoming online mixers. Room assignments will be available later this summer.
 
-Honestly? I'm more concerned about having to share a room with some random asshole.
+Oh, fuck off.
 
-*The bedroom fades into view. Curtains partially closed, an unmade bed, a gaming computer, clothes scattered across a chair and an empty energy drink on the desk.*
+I graduated two weeks ago. I've got six weeks left in a room of my own and then I'm sleeping three feet away from a guy I might have to meet on a group video call.
 
-I've lived in this house my entire life. Just me, my parents and my older sister.
-
-Pretty normal middle-class family. Nothing particularly interesting.
-
-Jake's the guy I was up playing with last night. We've been best friends since elementary school.
-
-He's pretty much the only person I can spend all day with and still want to hang out with the next day.
-
-I like my own company. Last Friday I had the whole house to myself, put an album on in the kitchen and spent an hour making the best fucking burger I've ever eaten.
-
-I'd happily do that again tonight.
-
-I do miss having somebody to kiss, though.
-
-I've had two girlfriends. Technically.
-
-One lasted three weeks. The other lasted almost two months. Neither relationship got much further than kissing.
-
-And yeah, I'm still a virgin.
-
-Does it bother me? Sometimes. Mostly I'd just like to get laid.
-
-Meeting somebody's the hard part. Give me half an hour with a girl I like and I'm usually fine. It's getting through those first thirty seconds without asking her the same question twice.
-
-*Alex reaches for his phone.*
+I hit the little trash can.
 
 ### 11:49 AM · Four notifications
 
@@ -118,13 +94,9 @@ I open Instagram.
 
 *A beach photo fills the screen.*
 
-Oh.
+It's my ex, Megan. Some guy's got his arm around her waist. She's laughing so hard she's got her eyes shut.
 
-That's Megan.
-
-My ex.
-
-She's standing on a beach with some guy I've never seen before. He's got his arm around her waist, and she's looking up at him with the biggest fucking smile on her face.
+I know that laugh. You get about half a second to get your drink out of the way.
 
 > **Megan**
 >
@@ -134,9 +106,15 @@ Two months?
 
 We broke up three months ago.
 
-That's... surprisingly quick.
+I count it out on my fingers anyway.
 
-*Alex pauses.*
+Huh. A month.
+
+I've had two girlfriends. Three weeks with the first one, almost two months with Megan. A few good make-out sessions between them.
+
+I'm eighteen, I'm still a virgin and yeah, I'd like to get laid.
+
+Right now I mostly want to see what this guy looks like without the sunglasses.
 
 ### Decision 01 · Megan’s post
 
@@ -162,9 +140,11 @@ I get as far as his vacation pictures before I decide I've seen enough. I switch
 
 #### B　Close Instagram
 
-For a second I want to know what she sees in him.
+His username's right there.
 
-Then I remember how long it took me to pick a picture last time I posted one. Whatever he's got on there, it'll be the best he's looked all year.
+Last time I did this I ended up on some guy's mom's page looking at pictures of their dog.
+
+I'm good.
 
 I close Instagram and check what Jake wants.
 
@@ -176,37 +156,33 @@ I close Instagram and check what Jake wants.
 
 > **Jake**　ur actually dead aren't you
 
-> **Alex**　unfortunately still alive
+> **Alex**　watch the clip
 
-> **Jake**　good
+> **Jake**　i did
 
-> **Jake**　you remember we're going to the mall today right
+> **Jake**　who do you think knocked me into the ball
 
-Fuck.
+*Alex plays the clip again. A little orange car comes flying in from the left.*
 
-I'd completely forgotten.
+Ah. That's me.
 
-Jake needs clothes for college. I told him I'd help if he'd give me a lift to the record store at the mall.
+> **Alex**　anyway you still picking me up at one
 
-> **Alex**　what time
+> **Jake**　yeah. help me pick out a couple shirts and i'll take you to the record store
 
-> **Jake**　1
+> **Alex**　deal
 
-> **Jake**　I'll pick you up
+> **Jake**　my cousin might come
 
-> **Alex**　alright
+I start typing an excuse. I've met his cousin twice. Both times I asked him how work was. Both times he told me he was unemployed.
 
-> **Jake**　shower this time please
+> **Jake**　kidding
 
 > **Alex**　go fuck yourself
 
 > **Jake**　❤️
 
-*I check the time.*
-
-11:57 AM.
-
-I've got an hour to shower, eat something and get dressed.
+I've known Jake since elementary school. He's the only person I could spend four hours losing with and still want to see at lunch.
 
 > **Mom (downstairs)**　Alex! Are you awake?!
 
@@ -260,13 +236,11 @@ I take a seat on the stairs with my towel over my knees. I can feel my ears gett
 
 > **Alex**　Yeah.
 
-*She heads to her room. Alex hangs a towel over the outside handle and shuts the door.*
+*She heads to her room. Alex hangs a hand towel over the outside handle and shuts the door.*
 
-I share this bathroom with Vanessa. Judging by the amount of shit she keeps in here, you'd think I was renting a small portion of it from her.
+My three-in-one's on the windowsill again. I put it back on the shelf between Vanessa's two conditioners.
 
-Three different shampoos, two conditioners, makeup brushes, an entire drawer dedicated to skincare products.
-
-Meanwhile, I've been using the same brand of three-in-one body wash since I was fourteen.
+One of them slides off. I catch it and put mine back on the windowsill.
 
 *Alex approaches the mirror.*
 
@@ -284,13 +258,17 @@ For a second I picture Megan in that guy's jacket again. I'm five seven. When sh
 
 *Either way*
 
-I turn the shower on. While I'm waiting for the water to warm up, I remember the guy in the video.
+I strip down and turn on the shower.
 
-Would I trade dicks with him? Fuck yeah. Maybe take an inch or two off for convenience.
+Last night's video pops into my head.
 
-Mine's small. Most of the time that bothers me about as much as being short. Every once in a while, though, it gets in my head at the worst possible moment.
+Okay, maybe half that size. I'd be pretty happy with half.
 
-Like that afternoon Megan invited me over when her parents were out of town.
+I know my dick's small. Usually the only time I give a shit is when there's a chance somebody else is gonna see it.
+
+Which, so far, has come up exactly once.
+
+Megan had the house to herself that afternoon.
 
 She'd texted me a picture of the two pizzas she'd bought. One of them was the disgusting barbecue chicken one she hated and I loved.
 
@@ -308,15 +286,17 @@ Yeah. Fair enough.
 
 #### A　I was scared she'd judge my size.
 
-I kept picturing her face. That little pause before she'd say something nice.
+I kept imagining her taking a look and going, “Oh.”
 
-She'd never given me a reason to think she'd do that. I still couldn't get the picture out of my head.
+Then a second later, “No, it's fine.”
 
-#### B　I'd been taking porn way too seriously.
+Meanwhile the only thing she'd actually asked me was whether I wanted garlic bread.
 
-Every guy I'd seen in porn seemed to know exactly what to do the second somebody kissed him.
+#### B　I thought I was supposed to know what I was doing.
 
-I'd been trying to work out what to do with my fucking hands.
+In porn the guy always knows when to make a move. I was sitting there trying to figure out if “come over for pizza” meant sex.
+
+And if it did, how the hell was I supposed to get from eating a slice to taking my pants off?
 
 ---
 
@@ -330,39 +310,15 @@ I should've gone over and had the pizza. I could've figured out the rest when I 
 
 *Alex finishes showering and wipes the condensation from the mirror.*
 
-My deodorant's rolled to the back of the cabinet. When I move the spare towels, a folded strip of photo booth pictures falls into the sink.
+I smile at myself to check my teeth and the skin across my cheeks pulls tight.
 
-*Four faded pictures from a summer fair. In the first, two kids are digging through a box of costumes. In the second, Vanessa is helping her little brother into a polka-dot dress over his T-shirt. In the third, he's grinning under a huge floppy hat. The last picture is all hat.*
+Okay, maybe I should quit washing my face with the same stuff I use on my balls.
 
-Oh, man. I remember this.
-
-Vanessa talked me into that dress. I picked out the hat. We were trying to see how much of it we could fit in the picture.
-
-I'd forgotten I was the one who put another dollar in.
-
-*Alex slips the strip into the pocket of his jeans.*
-
-I reach for my deodorant and accidentally knock one of Vanessa's bottles into the sink.
-
-> **Alex**　Shit.
-
-Thankfully, it doesn't break.
-
-I pick it up.
-
-*Close-up of the bottle.*
+*Alex picks up a little blue bottle by the sink.*
 
 > **Daily Hydrating Facial Moisturizer**
->
-> For normal to sensitive skin.
 
-I turn it around and read the instructions.
-
-Apparently you're supposed to use this stuff every morning.
-
-I glance at my reflection.
-
-My skin does feel pretty dry after showering.
+I hold it up to the light. There's about a finger's worth left.
 
 ### Decision 03 · Vanessa’s moisturizer
 
@@ -370,15 +326,15 @@ My skin does feel pretty dry after showering.
 
 I squeeze a small amount onto my fingers and rub it into my face.
 
-Smells pretty nice, actually.
+Cucumber. Huh.
 
-Maybe I should get some of my own while we're at the mall.
+By the time I get my shirt on, I can grin without feeling like my face is gonna crack.
 
 #### B　Put it back.
 
-Knowing Vanessa, she probably knows exactly how much is left in every single one of these bottles.
+That looks like the exact amount Vanessa would leave in there to get through tomorrow.
 
-I'm not getting into an argument over face cream.
+I put it back and go find a clean shirt.
 
 ---
 
@@ -386,11 +342,19 @@ I'm not getting into an argument over face cream.
 
 *Alex finishes getting dressed. Oversized vintage car T-shirt, baggy jeans and sneakers.*
 
-I check my phone.
+I dig through my desk drawer for the record store gift card Jake gave me for graduation. A folded strip of pictures comes out with it.
 
-12:23 PM.
+*Four shots from the summer fair by the old pool. Two kids digging through a costume box. Vanessa pulling a polka-dot dress over her little brother's T-shirt. Alex grinning under a huge floppy hat. In the last shot, nothing but hat.*
 
-Still plenty of time before Jake gets here.
+Oh, man. We spent a whole dollar trying to get that stupid hat in the frame.
+
+Vanessa dared me to wear the dress. I remember the little jolt when I saw myself on the screen. For a second I couldn't pick out which kid was me.
+
+Funny. I'd forgotten we went back in for another strip.
+
+I was the one who paid for it.
+
+*Alex pockets the strip to show Jake and slips the gift card into his wallet.*
 
 > **Vanessa (outside)**　Alex! Mom's asking if you're coming downstairs or if she should give your food to me!
 
