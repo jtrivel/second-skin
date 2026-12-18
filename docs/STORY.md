@@ -1,6 +1,7 @@
 # Story bible
 
 ## Creator decisions
+- Offer two options by default, three at most. Let short reactions rejoin the shared scene and remember only choices that matter later.
 
 - Develop in chapters. Use frequent dialogue and action choices. Skip routine days. No repetitive jobs, map hunts or stat grinding to see the next scene.
 - Start at 18. The protagonist is a white man, about 5′7″ (170 cm), skinny, with black hair and an ordinary masculine appearance. Keep his face recognizable and height consistent. Age him and the people around him as the story advances.
@@ -14,7 +15,9 @@ The player names him (default Alex). He weighs 125 lb. He lives with Mom, Dad an
 
 He’s a little weird. He has opinions, pride, humor, hobbies and real skills. Let him enjoy being himself. He dislikes meeting new people and finds most social interaction unwelcome. He is close to one friend and can spend hours with him, sometimes in comfortable silence. Show the difference between wanting solitude and feeling awkward. Let him stay selective even as his confidence grows. Sometimes he gets the laugh he intended. Give him goals besides dating. The player determines his ambitions.
 
-He starts single with no female friends and no sexual experience. The working backstory gives him one or two short relationships that went no further than a few kisses. He struggled to show interest even when he felt it. Names and exact count are open. Rejection and private worries about his height and anatomy sometimes shake his confidence. He wonders how adult media has shaped his expectations. Treat these as his interpretations. Leave the meaning of his interests open.
+Alex loves chess. He has played since childhood and won many national tournaments. He enjoys winning, teaching Jake and taking apart games he lost. Leave his rating, titles, exact win count and career plans open. He also plays video games with Jake and collects records.
+
+He starts single with no female friends and no sexual experience. He had two brief relationships, three weeks and nearly two months, with little beyond kissing. Megan is his most recent ex. Jake is his one close friend. Rejection and private worries about his height and anatomy sometimes shake his confidence. He watches porn for pleasure when he’s horny and has little opportunity for sex. Drop the addiction storyline, guilt and attempts to quit. A private thought can be blunt, envious or curious without settling his orientation or future route. He likes his own company. Give insecurity a specific trigger and let him get on with his day.
 
 He remembers his sister dressing him up as a girl as a childhood joke. It felt unfamiliar and memorable. He never pursued it afterward and barely thought about it for years. Keep the memory innocent and let adult Alex interpret it for himself.
 
@@ -23,6 +26,10 @@ He remembers his sister dressing him up as a girl as a childhood joke. It felt u
 A wig comes off in seconds. Hair grows between chapters. Training, changes in body fat and optional hormone therapy take sustained time. Keep the same underlying frame. Show plausible individual variation and avoid automatic changes to voice, identity or preferences. Track the age when a long-term change began. A choice made late in the story has less time to affect appearance.
 
 For each time skip record age, elapsed time, ongoing habits, natural hair, build, lasting changes and temporary styling separately. Check the mirror portrait against the last chapter. A friend who sees only the everyday look cannot comment on the private one without a reason.
+
+## Writing continuity
+
+Read the [writing guide](WRITING_GUIDE.md) before drafting. At eighteen Alex has never tried dressing up as an adult. Save the childhood fair photo for a later day. Jake hasn't seen it. Monday’s booth strip comes from Jake trying to get a good picture of Alex without a trophy. Only the couples video prompts a size comparison with that performer. Later viewing interests remain open.
 
 ## Working ideas
 
@@ -34,7 +41,11 @@ A recurring question for the story is who gets to keep a photograph. At 30 the p
 
 Alex likes being left alone. He also wants someone to think of him first. He seldom gets that kind of romantic attention. He can resent a buzzing phone and check it again the second it goes quiet.
 
-Proposed catalyst at 18 — a throwaway female profile gets more attention than his usual account. Let him gradually notice what brings him back. Being pursued, enjoying a feminine persona and liking a particular person can overlap or develop separately. Neither adult media nor rejection supplies a fixed explanation for his tastes.
+Chapter 1 centers on how it feels to be wanted. At 18, a throwaway female profile gets more attention than his usual account. Let him gradually notice what brings him back. Being pursued, enjoying a feminine persona and liking a particular person can overlap or develop separately. Neither adult media nor rejection supplies a fixed explanation for his tastes.
+
+### First week outline
+
+Monday ends with Alex’s own public profile. Tuesday begins with Dad’s job, then Jake’s practice call at eight. Wednesday is Jake’s interview. Thursday is his coffee date with Liv. Give Alex time to see how his own profile fares. On Friday a joke gives him the idea for a second profile. Explore the attention over the weekend. Keep the wording of the joke, timing of the childhood photograph and first contact open for drafting. Only Monday and the preceding Sunday night have screenplay pages so far.
 
 ## Three routes
 
@@ -46,4 +57,4 @@ Share major events across routes. At university move-in, for example, the same u
 
 ## Production targets
 
-Aim for 10 chapters with roughly 75% shared story, 8–12 recurring characters and 6–8 endings. Try 15–25 meaningful decisions and 30–60 minutes per chapter, or 5–10 hours for a first playthrough. Revisit these estimates after timing Chapter 1.
+Aim for 10 chapters with roughly 75% shared story, 8–12 recurring characters and 6–8 endings. Try 12–15 decisions with 2–3 major consequences and 30–60 minutes per chapter, or 5–10 hours for a first playthrough. Revisit these estimates after timing Chapter 1.

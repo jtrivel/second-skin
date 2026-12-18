@@ -1,5 +1,21 @@
 # Choice ledger
 
+[Sunday–Monday screenplay](01-six-weeks.md) · Five two-option decisions implemented in v0.7.
+
+| Decision | A | B | Continuity |
+| --- | --- | --- | --- |
+| 01 · Bedtime | Familiar lesbian video | Try a couples video | Only B recalls the man in the mirror scene. Both can remember Megan. Private. |
+| 02 · Megan’s post | Check Daniel’s profile | Close Instagram | Only A reveals Daniel’s details and triggers the jacket memory in the mirror. Jake still plans to pick Alex up at 1 PM. |
+| 03 · The mirror | Fear of judgment | Pressure to know when to initiate sex, shaped by porn | Alex reflects privately. Neither branch establishes what Megan thought. |
+| 04 · Moisturizer | Try some | Put it back | Both buy Vanessa’s refill. Only A tells her he tried it. Neither locks a route. |
+| 05 · Bio | Ask about used vinyl | Offer a game over coffee | A checks transit to the record shop. B checks café prices. Preserve the actual public bio for later replies. |
+
+The first three menus from the previous draft are now 02–04. Use descriptive state names when coding. All five choices leave all routes open.
+
+By Monday night Alex has a single public Common Room profile. Jake has a Wednesday interview. Alex has agreed to help Dad early Tuesday. The second account has not been created.
+
+## Earlier Friday build · Superseded
+
 The opening preview implements three menus. The player names the protagonist (default Alex) and determines his ambitions through play. His starting age, social history and family are fixed. Record each new decision with its scene, possible values, witnesses, later consequences and test cases.
 
 The [studio choices](archive/studio-choices.md) belong to an earlier [unused pitch](archive/01-two-prints.md).

@@ -5,12 +5,27 @@
 - [x] Record creator decisions, physical continuity and open questions.
 - [x] Draft a Chapter 1 pitch and choice ledger.
 - [x] Establish Alex’s starting profile, home setting, naming and tone.
-- [ ] Choose his hobby, best friend’s personality, opening scene and content boundaries.
+- [x] Establish Alex’s national chess wins and the opening friendship with Jake.
+- [ ] Review content boundaries before commissioning art.
 
 ## Chapter 1
+- [x] Package the five-scene Windows 0.7 preview.
+- [ ] Test launch on Windows and review illustrated shots for continuity.
+- [x] Extend the bedroom and mirror cues and record the cast-wide visual direction rule.
+- [x] Mark the opening screenplay and prepare the [visual production list](docs/01-shots.md).
+- [x] Revise Monday with five binary choices and plan the first week.
+- [ ] Before final artwork, plan 1920 × 1080 framing and reusable phone screens. Preview remains 1280 × 720.
+- [ ] For the mall stalemate insert, White king f7, White queen g6, Black king h8, Black to move. Rewind White’s queen to g5. Qg7 delivers mate instead.
+- [x] Trace reference game choices and save [research and player feedback](docs/RESEARCH.md).
+- [x] Revisit Scenes 01–02 and save the [writing guide](docs/WRITING_GUIDE.md).
 - [x] Prepare Alex V2 LoRA starter images and captions.
 - [x] Draft an optional profile experiment with four Saturday callbacks.
-- [ ] Write Saturday’s response to the sister and the arcade stick scene.
+- [x] Save approved Monday opening and cast concept sheet.
+- [x] Approve the original Decision 02 outcomes.
+- [x] Combine Scenes 01 and 02 in one formatted screenplay.
+- [x] Revise Alex’s voice throughout the five-scene draft.
+- [x] Keep the bedtime thought focused on size and check the morning callback.
+- [ ] Review the five-scene reading draft before coding.
 - [x] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
 - [x] Set up the Ren’Py project and implement the first choices.
@@ -27,3 +42,8 @@
 - [ ] Evaluate optional mirror, album and message screens after the first playable chapter.
 - [ ] Map long-term outcomes once the early choices have been playtested.
 - [x] Package Windows opening preview. Full chapter release pending.
+
+## Separate art workstream
+- [x] Record style-first training plan.
+- [ ] Verify checkpoint and test style before training Alex.
+- [x] Mark branch-specific playback frames, portraits and reaction shots in Scenes 01–05.

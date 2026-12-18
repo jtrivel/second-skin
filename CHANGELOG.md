@@ -26,3 +26,63 @@ Added eight individual LoRA references and matching captions.
 Added a separate LoRA handoff and the first Ren’Py scenes with player naming, Friday plans, an optional second profile and Saturday callbacks. Two Alex reference illustrations stand in for final artwork.
 
 Packaged the Windows opening preview as SecondSkin-0.6-win.zip.
+
+## Screenplay revision
+
+Saved Six Weeks through Decision 02 and the draft cast sheet. No build changes.
+
+## Art planning
+
+Recorded the style-first LoRA workflow. No game changes.
+
+## Scene 01 approved
+
+Recorded all five Instagram outcomes and Jake’s pickup plan. No runtime changes.
+
+## Menu scope
+
+Capped story menus at three options. Proposed cutting like and unfollow from the Instagram scene. Checked the three retained branches against the ledger. No runtime changes.
+
+## Chapter 1 reading draft
+
+Combined both Monday scenes, formatted messages and stage directions, and aligned the ledger with three two-option menus. The playable preview is unchanged.
+
+## Sunday night through Monday
+
+Added the late-night opening, bathroom lock incident, photo strip, lunch, mall trip and thin walls. Checked scene links and choice continuity. Screenplay only.
+
+## Alex’s voice
+
+Revised private thoughts and the mirror scene, removed the addiction arc, and tied the mall outing to the first profile. The Windows preview remains unchanged.
+
+## Scene 01 · Bedtime
+
+Simplified how Alex picks the video and cut the rewind and charger business. Kept the size comparison for the mirror scene.
+
+## Six Weeks and The Mirror
+
+Reworked the gaming exchange, housing email, bedtime comparison and Megan memory. Moved the fair strip to the desk drawer. Added the writing guide. Screenplay and notes only.
+
+## Writing research
+
+Added passage comparisons, disclosure timing, player comments and a draft exercise. Linked the notes in the session handoff. Documentation only.
+
+## Chess and the first week
+
+Revised Scenes 01–05. Alex’s chess history connects the lunch, booth and interview scenes. Deferred the childhood photo. Added bedtime and public bio decisions with conditional callbacks. Recorded the Friday profile idea and weekend plan. Screenplay only.
+
+## Visual cues
+
+Marked Scenes 01–05 with shot changes, reuse, screen overlays and optional clips. Added a production list and corrected the ranked-game joke and callback. Draft only.
+
+## On-screen details
+
+Added A25–A40 to the screenplay and shot list. Separated the two video choices and the individual portraits. Updated visual writing guidance. No media files or build changes.
+
+## Cast-wide visual direction
+
+Added A41–A46 and clarified the existing mirror cuts. Updated contributor and writing guidance for all viewpoints. Written directions only.
+
+## 0.7 · Illustrated Monday opening
+
+Added all five scenes, 42 panel illustrations, original replay graphic, chess demonstration, shirt poll and profile. Separate save directory. Windows archive SHA-256 418f2d103eb5771e2ef4e3508c19b188dba40e6b5625070afe2866c6e74a875f.
