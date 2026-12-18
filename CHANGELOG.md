@@ -50,3 +50,7 @@ Combined both Monday scenes, formatted messages and stage directions, and aligne
 ## Sunday night through Monday
 
 Added the late-night opening, bathroom lock incident, photo strip, lunch, mall trip and thin walls. Checked scene links and choice continuity. Screenplay only.
+
+## Alex’s voice
+
+Revised private thoughts and the mirror scene, removed the addiction arc, and tied the mall outing to the first profile. The Windows preview remains unchanged.

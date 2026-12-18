@@ -33,33 +33,45 @@
 
 *Jake disconnects. The computer fans wind down.*
 
-I get into bed, plug my phone in and set an alarm for ten.
+I pull my headset off. There's a big red dent across the top of my head in the reflection off the monitor.
 
-Then I unplug it so I can roll over.
+Four hours. We didn't win a single fucking game.
 
-There's a little message on my lock screen. I set it up last Thursday, back when I thought I could embarrass myself into going to bed on time.
+I'd play another one if he was still up.
 
-> **Reminder**　You know how you're gonna feel tomorrow.
+*Alex gets into bed and plugs in his phone.*
 
-I swipe it away.
+I'm wide awake, I'm horny, and it's been three months since anybody's so much as kissed me.
 
-I tell myself I'm just gonna check the time. Which is a pretty impressive lie considering I just set the fucking alarm.
+I open a private tab and put on some porn.
 
-I open a private tab. My thumb knows the first three letters of the porn site well enough to type them one-handed in the dark.
+I pick the video because of the woman. Dark curls, big brown eyes. She's got this little gap between her front teeth that I think is hot as hell.
 
-*The screen fades out.*
+Then the guy steps into frame.
 
-### 4:26 AM
+*Holy shit. That guy's got a huge dick.*
 
-I came ten minutes ago. I'm still scrolling.
+First thing I think is, imagine having one like that.
 
-The guy in the thumbnail's got his arm around a woman and she's laughing at something off camera. For some reason I keep going back to that one.
+Then she looks up at him and I catch myself wondering what it'd be like to be in her place.
 
-I wonder what he said.
+Huh.
 
-*Alex closes the tabs. He reaches down the side of the bed for the charging cable.*
+I skip back ten seconds.
 
-Tomorrow I'm leaving this thing on my desk.
+*The picture fades to black.*
+
+### 4:23 AM
+
+*Alex closes the tab and finds the charging cable tangled in his sheets.*
+
+I was gonna jerk off and go to sleep. Somehow I've also watched the entire highlights reel of a game I lost an hour ago.
+
+I send Jake the clip where he backs his car over the ball and knocks it into our own goal.
+
+> **Alex**　found the problem
+
+*I turn the phone facedown and fall asleep.*
 
 ### 11:47 AM · Alex’s bedroom
 
@@ -81,23 +93,15 @@ I've lived in this house my entire life. Just me, my parents and my older sister
 
 Pretty normal middle-class family. Nothing particularly interesting.
 
-My social life is considerably less impressive.
+Jake's the guy I was up playing with last night. We've been best friends since elementary school.
 
-I've got one close friend, Jake. We've known each other since elementary school, and somehow we still haven't gotten sick of each other.
+He's pretty much the only person I can spend all day with and still want to hang out with the next day.
 
-I used to have a few other friends back in school, but we gradually stopped talking.
+I like my own company. Last Friday I had the whole house to myself, put an album on in the kitchen and spent an hour making the best fucking burger I've ever eaten.
 
-Honestly, I didn't really mind.
+I'd happily do that again tonight.
 
-Meeting new people has always felt like a fucking chore to me. Having to introduce yourself, pretend you're interested in whatever they're talking about, figure out whether you're supposed to shake their hand or whatever.
-
-I'd rather stay home.
-
-Give me a decent game, something to eat and a Discord call with Jake, and I'm perfectly happy.
-
-As for girls...
-
-Well.
+I do miss having somebody to kiss, though.
 
 I've had two girlfriends. Technically.
 
@@ -105,17 +109,9 @@ One lasted three weeks. The other lasted almost two months. Neither relationship
 
 And yeah, I'm still a virgin.
 
-Does it bother me?
+Does it bother me? Sometimes. Mostly I'd just like to get laid.
 
-Sometimes.
-
-Most days I couldn't give a shit. Other times I'm lying in bed at three in the morning wondering what the fuck is wrong with me.
-
-Probably doesn't help that I spend more time watching porn than actually talking to women.
-
-I've been meaning to do something about that.
-
-Eventually.
+Meeting somebody's the hard part. Give me half an hour with a girl I like and I'm usually fine. It's getting through those first thirty seconds without asking her the same question twice.
 
 *Alex reaches for his phone.*
 
@@ -158,17 +154,13 @@ That's... surprisingly quick.
 
 *I tap on his username.*
 
-Daniel. Nineteen. Apparently plays basketball.
+Daniel. Nineteen. Plays basketball.
 
-Of course he does.
+There's a picture of them at a concert. Megan's wearing his jacket and the sleeves go about a foot past her hands.
 
-I scroll through his pictures. Gym selfies, parties, vacations with friends.
+Fuck, how tall is this guy?
 
-He's pretty tall. Easily six foot something.
-
-*I look down at my own skinny arms.*
-
-Great.
+I zoom in on his shoes like I'm about to catch him cheating.
 
 I try to remember if Megan ever put a picture of the two of us on her page.
 
@@ -176,27 +168,15 @@ She wanted to. There was one from the bowling alley where I had my eyes half shu
 
 I'd forgotten that part.
 
-I spend another minute scrolling before realizing what I'm doing.
-
-Why the fuck am I checking out my ex's boyfriend before I’ve even gotten out of bed?
-
-I put my phone down.
-
-Three seconds later, I pick it back up.
+I get as far as his vacation pictures before I decide I've seen enough. I switch to Discord.
 
 #### B　Close Instagram
 
-Nope.
+For a second I want to know what she sees in him.
 
-I'm not starting my morning like this.
+Then I remember how long it took me to pick a picture last time I posted one. Whatever he's got on there, it'll be the best he's looked all year.
 
-Good for her. Seriously.
-
-I get as far as the home screen before I remember how long it took me to quit checking whether she'd seen my stories.
-
-Yeah. I'm leaving it closed.
-
-*Alex closes Instagram.*
+I close Instagram and check what Jake wants.
 
 ---
 
@@ -216,7 +196,7 @@ Fuck.
 
 I'd completely forgotten.
 
-Jake needs some clothes for college, and apparently I'm the unfortunate bastard who's supposed to help him choose them.
+Jake needs clothes for college. I told him I'd help if he'd give me a lift to the record store at the mall.
 
 > **Alex**　what time
 
@@ -236,7 +216,7 @@ Jake needs some clothes for college, and apparently I'm the unfortunate bastard 
 
 11:57 AM.
 
-I've got an hour to shower, eat something and make myself look like a functioning member of society.
+I've got an hour to shower, eat something and get dressed.
 
 > **Mom (downstairs)**　Alex! Are you awake?!
 
@@ -300,119 +280,59 @@ Meanwhile, I've been using the same brand of three-in-one body wash since I was 
 
 *Alex approaches the mirror.*
 
-Jesus Christ.
+I wet my hands and push my hair back. One curl falls straight down the middle of my forehead again.
 
-My hair.
+Actually, that looks pretty good.
 
-*He runs his fingers through it.*
+*Alex turns sideways to check the back.*
 
-I should probably get a haircut before college.
+There's a little more definition in my arms than I remember. Could be the light. I flex anyway.
 
-I lean closer.
+*If Alex checked Daniel’s profile*
 
-A couple of pimples on my forehead. Dark circles under my eyes. Some pathetic excuse for facial hair growing on my chin.
+For a second I picture Megan in that guy's jacket again. I'm five seven. When she borrowed mine she had to roll the sleeves up exactly once.
 
-Honestly, I don't think I'm ugly.
+*Either way*
 
-I've seen worse.
+I turn the shower on. While I'm waiting for the water to warm up, I remember the guy in the video.
 
-*Alex steps back from the mirror.*
+Would I trade dicks with him? Fuck yeah. Maybe take an inch or two off for convenience.
 
-I'm just skinny as fuck.
+Mine's small. Most of the time that bothers me about as much as being short. Every once in a while, though, it gets in my head at the worst possible moment.
 
-Always have been.
+Like that afternoon Megan invited me over when her parents were out of town.
 
-And short.
+She'd texted me a picture of the two pizzas she'd bought. One of them was the disgusting barbecue chicken one she hated and I loved.
 
-I remember being sixteen and genuinely believing I'd eventually have some ridiculous growth spurt.
+I wanted to go. I was halfway through tying my shoes when I started thinking about what might happen if I did.
 
-Dad's five eleven. I figured I'd at least get close.
+Ten minutes later I was sitting on the stairs, one shoe on, telling her I'd already made plans with Jake.
 
-Apparently not.
+I still remember what she wrote back.
 
-*Brief pause.*
+> **Megan**　you could've told me before i went to the store
 
-But honestly, if I could change one thing about my body, it wouldn't be my height.
+Yeah. Fair enough.
 
-It'd be my dick.
-
-I hate admitting how much that bothers me.
-
-I've measured it more times than I'm willing to admit. Googled averages. Read hundreds of comments from complete strangers on Reddit trying to figure out whether I should be worried.
-
-Sometimes I'd find something reassuring.
-
-Then I'd spend the next hour looking for something that contradicted it.
-
-And there's the porn.
-
-*Alex turns on the shower.*
-
-I've been telling myself I should probably quit for months.
-
-Last week, I deleted all my bookmarks.
-
-Lasted two days.
-
-Sometimes I'm not even particularly horny. I'm just bored, lying in bed, scrolling through my phone, and somehow I end up doing the exact thing I promised myself I wouldn't do.
-
-At four this morning I was lying there wondering what some guy said to make a girl laugh.
-
-That's the part I'd have a hard time explaining to somebody.
-
-And lately, I've caught myself wondering how much of what I think about relationships comes from things I've watched online.
-
-Because realistically, what the hell would I know?
-
-I've barely got any actual experience.
-
-*The bathroom mirror gradually begins to fog.*
-
-Megan never said anything about my body.
-
-We never got that far.
-
-There were opportunities when we could have, though.
-
-I remember one particular afternoon when she invited me over because her parents were away for the weekend.
-
-I told her I had plans with Jake.
-
-I didn't.
-
-I spent that afternoon playing Minecraft by myself.
-
-Even now, I couldn't tell you exactly why I did that.
-
-### Decision 02 · Why did I hold back?
+### Decision 02 · What got in my head that afternoon?
 
 #### A　I was scared she'd judge my size.
 
-What if she was disappointed?
+I kept picturing her face. That little pause before she'd say something nice.
 
-What if she laughed?
+She'd never given me a reason to think she'd do that. I still couldn't get the picture out of my head.
 
-What if she told her friends?
+#### B　I'd been taking porn way too seriously.
 
-I'd already imagined every possible embarrassing outcome before anything had even happened.
+Every guy I'd seen in porn seemed to know exactly what to do the second somebody kissed him.
 
-Avoiding the situation was easier.
-
-#### B　I think watching so much porn has fucked with my expectations.
-
-I had this ridiculous idea that I was supposed to know exactly what to do, how to act and what she'd expect from me.
-
-And the more I thought about it, the more nervous I got.
-
-Megan probably would've appreciated me just being honest with her.
-
-Instead, I made her think I wasn't interested.
+I'd been trying to work out what to do with my fucking hands.
 
 ---
 
 ### 12:09 PM · Shower
 
-Whatever the reason, it's a little late to do anything about it now.
+I should've gone over and had the pizza. I could've figured out the rest when I got there.
 
 *Fade to black. The sound of running water continues.*
 
@@ -426,7 +346,7 @@ My deodorant's rolled to the back of the cabinet. When I move the spare towels, 
 
 Oh, man. I remember this.
 
-Vanessa got me to dress up as a girl for a joke. I remember feeling weirdly excited when the little curtain closed and it was just us and the camera.
+Vanessa talked me into that dress. I picked out the hat. We were trying to see how much of it we could fit in the picture.
 
 I'd forgotten I was the one who put another dollar in.
 
@@ -496,17 +416,11 @@ I grab my wallet and head downstairs.
 
 **Monday　12:25 PM**　/　Kitchen
 
-*Mom is standing at the stove, eating the crispy bits out of the frying pan with a wooden spoon. Vanessa has already claimed the last chicken cutlet.*
+*Vanessa slides a plate across the kitchen table as I sit down. Mom's by the sink, rinsing out a coffee mug.*
 
-> **Alex**　You said you were gonna eat mine if I didn't come down.
+> **Alex**　Thanks, Van.
 
-> **Vanessa**　You didn't come down.
-
-*She cuts it in half and slides some onto my plate.*
-
-> **Mom**　There's another one in the oven, honey.
-
-Vanessa quietly takes her half back.
+> **Vanessa**　Tell Dad while he's still here.
 
 My mom, Laura, works mornings at a dentist's office. Mondays she has off. That's why we're having an actual meal at noon instead of each of us opening the fridge, looking at the same three things and closing it again.
 
@@ -542,7 +456,7 @@ I take a bite so I have a legitimate reason to keep my mouth shut.
 
 > **Dad**　Let me know tonight. If you're coming, I can pay you for a full day.
 
-He wraps his chicken in a paper towel and heads back out. I watch him finish half of it before he gets to the van.
+Dad heads back to the van. I check what I've got left in my bank account. I could use that day's pay.
 
 > **Vanessa**　Where are you going dressed like that?
 
@@ -580,9 +494,7 @@ He wraps his chicken in a paper towel and heads back out. I watch him finish hal
 
 > **Alex**　I will.
 
-> **Mom**　And tell him I want my good baking dish back.
-
-Oh, right. That's where I left it.
+> **Alex**　See you later!
 
 ---
 
@@ -590,53 +502,31 @@ Oh, right. That's where I left it.
 
 **Monday　1:34 PM**　/　Men’s department
 
-*Jake pulls the changing-room curtain back. He's wearing the third blue shirt in a row.*
+*Jake pulls the changing-room curtain back. He's wearing a blue shirt with the top button done up.*
 
-> **Jake**　Okay. Be honest.
+> **Jake**　What do you think?
 
-> **Alex**　I liked the first one.
+> **Alex**　You look like you're about to tell me my card got declined.
 
-> **Jake**　This is the first one.
+*He undoes the button.*
 
-> **Alex**　Then I'm pretty fucking consistent.
-
-He looks at himself sideways in the mirror and pulls the shirt down over his stomach.
-
-> **Jake**　It rides up when I sit.
-
-> **Alex**　So sit.
-
-*He sits on the little bench. The bottom button stretches sideways.*
-
-> **Jake**　See?
-
-> **Alex**　Yeah. Give me a second.
-
-I find him the same shirt in a different cut. There's a whole section of them folded under the display table. He tries one on and sits down again.
-
-> **Jake**　Oh, thank God.
-
-> **Alex**　What do you even need a dress shirt for? You going to college to sell insurance?
+> **Alex**　Yeah, that's better. What's it for?
 
 > **Jake**　Campus IT desk. Video interview Wednesday.
 
-> **Alex**　You got the interview?
+> **Alex**　You got it? Dude, why didn't you say something last night?
 
-> **Jake**　Found out last night. I was gonna tell you when we won a game.
+> **Jake**　I was gonna tell you when we won a game.
 
-> **Alex**　Ah.
+*We look at each other in the mirror.*
 
-> **Jake**　Yeah.
+> **Alex**　So tonight you wanna practice? I can do a pretty convincing impression of my dad trying to open a PDF.
 
-*He ducks back behind the curtain.*
+> **Jake**　Actually, yeah. I'd like that.
 
-We spent four hours on that game last night. I had no idea he'd been sitting there waiting to tell me something good.
+*He hands me his phone.*
 
-> **Alex**　Hey, man. That's awesome. You want me to run through the questions with you?
-
-> **Jake**　Would you? My mom keeps stopping me to fix my posture.
-
-> **Alex**　Tonight. Send me the listing.
+> **Jake**　Get a picture of this one for me? I wanna compare it to the other one.
 
 ### 2:11 PM · Outside the pharmacy
 
@@ -650,59 +540,51 @@ We spent four hours on that game last night. I had no idea he'd been sitting the
 
 *He hands it back. I look at the third picture again.*
 
-> **Alex**　When's the last time you saw a picture of me where I actually look like that?
+> **Alex**　You know what? There's still a booth downstairs by the record store.
 
-> **Jake**　In a dress?
+> **Jake**　You paying?
 
-> **Alex**　Happy, asshole.
+> **Alex**　You owe me for the shirt pictures.
 
-He thinks about it long enough that I start to wish I hadn't asked.
+*Four dollars buys us two strips. Jake leans out of frame on the third flash and leaves me looking straight into the lens, mid-laugh.*
 
-> **Jake**　I've got one. Hang on.
+> **Jake**　There. Now you've got a decent picture for Common Room.
 
-*He scrolls back through his camera roll. There's a video of me on his kitchen floor with a screwdriver in my hand. His mother's little robot vacuum shoots out from under the table, takes a hard left and drives straight into my ankle.*
+> **Alex**　What's Common Room?
 
-I'm laughing so hard I can't get up.
-
-> **Alex**　I forgot I fixed that thing.
-
-> **Jake**　She still calls it Alex.
-
-*I watch it again.*
-
-> **Alex**　Send me that.
+*I tuck the new strip into the sleeve of the record I just bought. The old one goes back in my pocket.*
 
 ### 2:36 PM · Food court
 
-*Jake sets his phone between us. A woman in a green raincoat is holding a fish about the length of my arm.*
+*Jake slides his phone across the table. He's posted the two shirt pictures in a group for incoming students at our college.*
 
-> **Jake**　What do I say to this?
+> **Alex**　You put these up twenty minutes ago. How have you got nine replies?
 
-> **Alex**　Who is she?
+> **Jake**　Seven of them are two guys arguing about whether I need a tie.
 
-> **Jake**　Girl from the college group on Common Room. We were talking about cheap places to eat near campus. She said she catches her own dinner.
+> **Alex**　And the other two?
 
-> **Alex**　Ask her what she charges for delivery.
+> **Jake**　Same girl. She sent me a message after.
 
-*He types it exactly as I said it. Three dots appear almost immediately.*
+*He shows me the first line.*
 
-> **Alex**　Wait, did you message her first?
+> **Liv**　okay i voted for the blue one but really i just wanted to ask if you're seeing anyone
 
-> **Jake**　Nah. She asked about the shirt.
+> **Alex**　Holy shit. She just came out and asked you?
 
-> **Alex**　What shirt?
+> **Jake**　Yeah. What do I say?
 
-> **Jake**　I posted the two blue ones. Asked which was better for an interview.
+> **Alex**　Do you like her?
 
-> **Alex**　You asked strangers too?
+> **Jake**　Yeah.
 
-> **Jake**　I needed somebody who could tell them apart.
+> **Alex**　Then put the phone down so I can finish eating without watching you type “haha” and delete it again.
 
-*His phone buzzes again. He turns it so I can read her reply.*
+*He laughs and pulls his phone back.*
 
-> **Green raincoat**　depends. how far inland are you
+I can think of about a dozen ways I'd answer that message.
 
-I like her.
+I can't remember the last time anyone sent me one like it.
 
 On the way home I download Common Room.
 
@@ -730,7 +612,7 @@ On the way home I download Common Room.
 
 > **Jake**　You agreed to that?
 
-> **Alex**　Yeah. He fixed the bathroom door while I was out. Caught me in a good mood.
+> **Alex**　Yeah. I want a pair of decent speakers for my dorm. He's picking up breakfast, too.
 
 *We sign off. I set my alarm for 5:15 and leave my phone on the desk.*
 
@@ -754,28 +636,38 @@ I open the college housing page to see if they've finally assigned me a roommate
 
 *The cursor blinks in the empty bio box.*
 
-Jake's already sent me the video. I pause it right before the vacuum hits me, when I'm grinning up at the camera because I think I've done a good job.
+I grab my phone off the desk and take a picture of the third shot from today's strip. It takes a couple tries to get the glare off it.
 
-I use that frame for my picture.
+I upload it to my profile.
 
-> **Alex · 18**\
-> Starting college in six weeks. I can fix most things if you don't mind me having a few screws left over.
+> **Alex · 18**<br>
+> Starting college in six weeks. Looking for somebody who'll let me play my music in the car. I'll give you the aux on the way back.
 
 I set it to public and hit Save.
 
 For about five minutes I scroll through the incoming students group. There's a guy looking for a drummer and a girl selling a mini fridge that apparently has to be picked up tonight.
 
-I check my inbox.
+I check my inbox. Empty.
 
-Empty.
+I go back to Jake's post. Both shirts are blue.
 
-Which is fair. It's been five minutes and I haven't said a word to anybody.
+*Alex opens Discord.*
 
-I close the laptop and go back to bed.
+> **Alex**　she didn't even tell you which shirt
 
-*The rain track ends. The house is quiet.*
+> **Jake**　i know
 
-At ten forty I get up, walk across the room and bring my phone back to bed.
+> **Jake**　we're getting coffee thursday
+
+I grin. Good for him.
+
+> **Alex**　wear the blue one
+
+*Jake sends a middle finger. I close the laptop.*
+
+Halfway through brushing my teeth, I realize what I liked about that message from Liv.
+
+For once I'd like to be the guy who gets to say yes.
 
 ---
 

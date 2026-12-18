@@ -4,7 +4,7 @@
 
 | Decision | A | B | Continuity |
 | --- | --- | --- | --- |
-| 01 · Megan’s post | Check Daniel’s profile | Close Instagram | Only A reveals Daniel’s details. Jake still plans to pick Alex up at 1 PM. |
+| 01 · Megan’s post | Check Daniel’s profile | Close Instagram | Only A reveals Daniel’s details and triggers the jacket memory in the mirror. Jake still plans to pick Alex up at 1 PM. |
 | 02 · The mirror | Fear of judgment | Expectations shaped by porn | Alex reflects privately. Neither branch establishes what Megan thought. |
 | 03 · Moisturizer | Try some | Put it back | Both buy Vanessa’s refill. Only A tells her he tried it. Neither locks a route. |
 

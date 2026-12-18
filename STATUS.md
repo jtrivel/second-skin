@@ -11,3 +11,5 @@ Read [Alex’s profile](docs/STORY.md) first. His oddness, humor and competence 
 [Cast V1](art/cast-v1.png) is a proposal for Vanessa (older sister), Jake (best friend), Laura (mother), Richard (father) and Megan (ex). Alex V2 remains approved.
 
 Art workstream · Style-first plan saved. Checkpoint remains unverified. No training performed.
+
+Voice revision · Alex enjoys gaming, music and sex on his own terms. His porn use is recreational. The mall photo booth supplies his profile picture. Liv approaches Jake first, prompting Alex to try the app. Verified scene links and three two-option menus. Screenplay only.
