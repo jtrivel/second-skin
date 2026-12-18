@@ -1,7 +1,7 @@
 define config.check_conflicting_properties = True
 define config.name = "Second Skin"
-define config.version = "0.6"
-define config.save_directory = "SecondSkin-Opening"
+define config.version = "0.7"
+define config.save_directory = "SecondSkin-SixWeeks"
 define config.screen_width = 1280
 define config.screen_height = 720
 define config.window = "auto"
@@ -19,6 +19,7 @@ screen main_menu():
         spacing 17
         text "01   /   THE LAST SUMMER" size 18 color "#70e1db"
         text "SECOND\nSKIN" size 70 bold True color "#fff0d6"
+        text "18+    /    Illustrated preview" size 16 color "#ffcb84"
         textbutton "Start" action Start()
         textbutton "Load" action ShowMenu("load")
         textbutton "Quit" action Quit(confirm=True)
@@ -29,25 +30,36 @@ screen say(who, what):
         background Solid("#091520f2")
         xfill True
         yalign 1.0
-        ysize 180
-        padding (80, 20)
+        ysize 240
+        padding (85, 22)
         vbox:
             spacing 8
+            text chapter_time size 15 color "#7cc5c0"
             if who:
                 text who id "who" size 23 bold True
-            text what id "what" size 26 color "#fff5e6" xmaximum 1110
+            text what id "what" size 25 xmaximum 1110
     hbox:
         xalign 0.97
         ypos 14
         spacing 10
-        textbutton "Save" action ShowMenu("save") text_size 18
-        textbutton "Load" action ShowMenu("load") text_size 18
+        textbutton "Save" action ShowMenu("save") text_size 18 background Solid("#091520cc") text_color "#ffffff"
+        textbutton "Load" action ShowMenu("load") text_size 18 background Solid("#091520cc") text_color "#ffffff"
 
 screen choice(items):
+    if decision == "What am I in the mood for?":
+        hbox:
+            pos (68,75)
+            spacing 24
+            add frame_art(26,560)
+            add frame_art(28,560)
     vbox:
         xalign 0.5
-        ycenter 335
+        ycenter 475
         spacing 10
+        frame:
+            background Solid("#091520ed")
+            padding (25,12)
+            text decision size 25 bold True color "#ffcb84"
         for item in items:
             textbutton item.caption:
                 action item.action
@@ -61,8 +73,8 @@ screen choice(items):
 label start:
     scene midnight
     $ player_name = renpy.input("What should we call you?", default="Alex", length=18, exclude="[]{}%").strip() or "Alex"
-    call ch01_friday from opening_friday
-    centered "SECOND SKIN\nEnd of the opening preview"
+    call six_weeks from opening_six_weeks
+    scene midnight
     return
 
 screen input(prompt):

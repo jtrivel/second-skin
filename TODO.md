@@ -9,6 +9,8 @@
 - [ ] Review content boundaries before commissioning art.
 
 ## Chapter 1
+- [x] Package the five-scene Windows 0.7 preview.
+- [ ] Test launch on Windows and review illustrated shots for continuity.
 - [x] Extend the bedroom and mirror cues and record the cast-wide visual direction rule.
 - [x] Mark the opening screenplay and prepare the [visual production list](docs/01-shots.md).
 - [x] Revise Monday with five binary choices and plan the first week.

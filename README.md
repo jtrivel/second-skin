@@ -1,6 +1,6 @@
 # Second Skin
 
-[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Cast concept](art/cast-v1.png) · The playable v0.6 preview still contains the earlier story.
+[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Cast concept](art/cast-v1.png) · [Download Windows v0.7](https://github.com/jtrivel/second-skin/raw/refs/heads/windows-preview/SecondSkin-0.7-win.zip)
 
 [LoRA training · separate chat handoff](LORA_TRAINING.md)
 
@@ -12,15 +12,17 @@ A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist g
 
 ## Development
 
-We build one chapter at a time. The first [source preview](game/chapters/01_summer.rpy) covers Friday breakfast through Saturday morning. It uses two temporary Alex illustrations. The rest of Chapter 1 is in development.
+The [illustrated opening](game/chapters/six_weeks.rpy) contains all five Sunday–Monday scenes and five decisions. This 18+ preview uses candid language and non-explicit artwork. The earlier Friday prototype is archived in the source tree.
 
 ### Play the opening
 
-Download the repository with Code → Download ZIP and extract it. In Ren’Py 8.3.7 set Preferences → Projects Directory to the folder containing the extracted second-skin-main folder. Refresh, select second-skin-main and choose Launch Project. Press Enter to accept Alex or replace the name. Click to advance. The preview ends after the second breakfast. No model installation is needed.
+Sign in to GitHub and download the Windows ZIP above. Extract the entire folder and run SecondSkin.exe. Click Start, type a name or accept Alex and press Enter. Click to advance. Use Save and Load at the top right. This version uses separate saves from 0.6 and ends on Monday night. No SDK or image models required.
+
+To run from source, open this repository as a project with Ren’Py 8.3.7. See [production notes](docs/01-shots.md) for differences from the planned shots.
 
 | Chapter | Age | State | Planning notes |
 | --- | --- | --- | --- |
-| 01 · The Last Summer | 18 | Opening preview | [Opening pitch](docs/01-summer.md) |
+| 01 · The Last Summer | 18 | Opening preview | [Screenplay](docs/01-six-weeks.md) |
 | 02 | 18–19 | Open | Plan the move to university. |
 
 ## Returning to the project

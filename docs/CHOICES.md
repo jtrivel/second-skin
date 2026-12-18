@@ -1,6 +1,6 @@
 # Choice ledger
 
-[Sunday–Monday screenplay](01-six-weeks.md) · Five two-option decisions in draft, pending implementation.
+[Sunday–Monday screenplay](01-six-weeks.md) · Five two-option decisions implemented in v0.7.
 
 | Decision | A | B | Continuity |
 | --- | --- | --- | --- |

@@ -82,3 +82,7 @@ Added A25–A40 to the screenplay and shot list. Separated the two video choices
 ## Cast-wide visual direction
 
 Added A41–A46 and clarified the existing mirror cuts. Updated contributor and writing guidance for all viewpoints. Written directions only.
+
+## 0.7 · Illustrated Monday opening
+
+Added all five scenes, 42 panel illustrations, original replay graphic, chess demonstration, shirt poll and profile. Separate save directory. Windows archive SHA-256 418f2d103eb5771e2ef4e3508c19b188dba40e6b5625070afe2866c6e74a875f.

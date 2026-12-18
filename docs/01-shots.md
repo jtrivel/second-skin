@@ -1,6 +1,12 @@
 # Chapter 1 · Visual production list
 
-[Read the marked screenplay](01-six-weeks.md) · Planned assets for Sunday night through Monday. No media has been produced in this pass.
+[Read the marked screenplay](01-six-weeks.md) · Planned assets for Sunday night through Monday. The list below is the intended coverage. The playable preview uses substitutions.
+
+### v0.7 implementation
+
+Seven original contact sheets in game/panels supply 42 illustrated frames, displayed individually via game/visuals.rpy. Numbers 47–50 in the runtime are alternate views, separate from the screenplay IDs. The 1280 × 720 preview reserves the bottom third for dialogue. The upper frame is scaled from the sheet. These are draft illustrations and pose, clothing, chess props and framing can vary.
+
+A25 uses two selectable options with previews. A26–29 use non-explicit romantic images. A34 stays in the hallway. A36, A41–46 use reactions, mirror crops, a bedside still and fades. The image service declined explicit artwork. Other substitutions include portraits instead of some detail shots and static framing instead of pans. V01 is a schematic replay. V02 cuts between two booth poses. Screens include a poll, chess diagram and profile. Most chat is presented in the dialogue panel. No recorded videos or audio track.
 
 ## Motion and still alternatives
 
