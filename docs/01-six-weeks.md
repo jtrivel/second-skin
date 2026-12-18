@@ -5,11 +5,17 @@
 
 *Alex is the default player name. Each decision has two alternatives. Read either one, then continue at the next time cue.*
 
+**Visual cues** · [Shot list and video alternatives](01-shots.md)
+
+`IMAGE` cuts to a new still. `REUSE` returns to existing art. `MOVE` changes the framing or a layer. `UI` shows a screen. `VIDEO` plays once. `FADE` ends the shot. Hold until the next applicable cue. Skip cues inside unchosen branches.
+
 ---
 
 ## Scene 01 · Six Weeks
 
 **Sunday　11:38 PM**　/　Alex’s bedroom
+
+> `IMAGE · A01` Wide bedroom. Alex in the monitor glow, headset on. Leave the right side open for the name field.
 
 *The only light in the room comes from a computer monitor. Two voices on Discord.*
 
@@ -21,9 +27,13 @@
 
 > **Jake**　Yeah. That's why I'm asking you to say no.
 
+> `MOVE · A01` Push in on READY. Cut on the click.
+
 *Alex clicks READY.*
 
 ### Monday · 3:47 AM
+
+> `IMAGE · A02` Same desk, tighter. Alex slumped, headset slipping. Overlay 3:47 AM.
 
 *The last match ends. Jake yawns into his mic.*
 
@@ -33,9 +43,15 @@
 
 *Jake disconnects. The computer fans wind down.*
 
-Four hours. We didn't win a single fucking game.
+Four fucking hours.
+
+We were two wins away from ranking up when we started.
+
+Now we're six.
 
 I'd play another one if he was still up.
+
+> `IMAGE · A03` Bedside close-up. Phone light on Alex’s face, screen turned away. Hold through the choice.
 
 *Alex gets into bed. He opens a private tab on his phone.*
 
@@ -53,6 +69,8 @@ Nailed it. Right down to the second.
 
 #### B　Try something different.
 
+> `MOVE · A03` Only on B, crop to his eyes as one eyebrow lifts.
+
 I usually scroll right past the couples. Tonight I recognize a woman I like and tap the preview.
 
 *Holy shit. This guy's got a massive dick.*
@@ -63,21 +81,33 @@ I let the preview run out, then open the video.
 
 ---
 
+> `FADE · BLACK` Both paths fade out over half a second.
+
 *The picture fades to black.*
 
 ### 4:23 AM
 
+> `REUSE · A03` Fade back in. Bring up the replay window.
+
 I was gonna go straight to sleep after I jerked off. Somehow I've ended up watching the highlights of a game we lost an hour ago.
+
+> `UI · REPLAY` Show only the own goal in a tight crop. Hide the orange car until Jake calls him out.
 
 I send Jake the clip where he backs his car over the ball and knocks it into our own goal.
 
 > **Alex**　found the problem
 
+> `FADE · BLACK` Let the morning vibration start in darkness.
+
 *Alex falls asleep with the phone facedown on the nightstand.*
 
 ### 11:47 AM · Alex’s bedroom
 
+> `IMAGE · A04` Daylight across the bed. Alex reaches for his phone.
+
 *A phone vibrates against the wooden nightstand. Alex reaches out from under the covers.*
+
+> `UI · PHONE` Reveal the email in two beats, then the four notifications.
 
 *A new email sits at the top of the lock screen.*
 
@@ -103,6 +133,8 @@ I hit the little trash can.
 | **Instagram** | | 1 notification |
 
 I open Instagram.
+
+> `IMAGE · A05` Beach photo inside the post. Megan laughing, Daniel in sunglasses. Hold for both answers.
 
 *A beach photo fills the screen.*
 
@@ -132,6 +164,8 @@ Right now I mostly want to see what this guy looks like without the sunglasses.
 
 #### A　Check the guy’s profile
 
+> `IMAGE · A06` Only on A, concert photo. Include the jacket cuffs and both pairs of shoes.
+
 *I tap on his username.*
 
 Daniel. Nineteen. Plays basketball.
@@ -140,7 +174,11 @@ There's a picture of them at a concert. Megan's wearing his jacket and the sleev
 
 Fuck, how tall is this guy?
 
+> `MOVE · A06` Punch in on the shoes for one line.
+
 I zoom in on his shoes like I'm about to catch him cheating.
+
+> `REUSE · A04` Back to Alex remembering the bowling alley.
 
 I try to remember if Megan ever put a picture of the two of us on her page.
 
@@ -151,6 +189,8 @@ I'd forgotten that part.
 I get as far as his vacation pictures before I decide I've seen enough. I switch to Discord.
 
 #### B　Close Instagram
+
+> `REUSE · A04` On B, show Alex hesitating with the phone.
 
 His username's right there.
 
@@ -164,6 +204,8 @@ I close Instagram and check what Jake wants.
 
 ### 11:56 AM · Discord
 
+> `UI · CHAT` Both paths open Jake’s thread. Reveal messages on advance.
+
 > **Jake**　dude
 
 > **Jake**　ur actually dead aren't you
@@ -174,7 +216,11 @@ I close Instagram and check what Jake wants.
 
 > **Jake**　who do you think knocked me into the ball
 
+> `VIDEO · V01` Play the full own goal once, 3 seconds. Start wide enough to see the orange car hit Jake. End on the ball crossing the line.
+
 *Alex plays the clip again. A little orange car comes flying in from the left.*
+
+> `UI · CHAT` Return to the thread on Alex’s realization.
 
 Ah. That's me.
 
@@ -194,7 +240,9 @@ I start typing an excuse. I've met his cousin twice. Both times I asked him how 
 
 > **Jake**　❤️
 
-I've known Jake since elementary school. He's the only person I could spend four hours losing with and still want to see at lunch.
+> `REUSE · A04` Drop the chat overlay. Hold until Mom calls up.
+
+I've known Jake since elementary school. He's the only person I could spend four hours tanking my rank with and still want to see at lunch.
 
 > **Mom (downstairs)**　Alex! Are you awake?!
 
@@ -206,11 +254,15 @@ I've known Jake since elementary school. He's the only person I could spend four
 
 I drag myself out of bed.
 
+> `FADE · BLACK` Cut the room tone.
+
 *Fade to black.*
 
 ## Scene 02 · The Mirror
 
 **Monday　11:59 AM**　/　Upstairs hallway
+
+> `IMAGE · A07` Hallway wide. Stay outside the bathroom with Alex. Keep Vanessa offscreen.
 
 *Alex pulls a clean towel from the linen closet. The bathroom door is shut. He turns the handle just as the shower starts.*
 
@@ -226,6 +278,8 @@ I drag myself out of bed.
 
 > **Vanessa**　I DID.
 
+> `MOVE · A07` Crop to the handle. Two clicks, then pull back.
+
 *The water stops. A click, then another. The handle turns freely both times.*
 
 > **Vanessa**　Oh, for fuck's sake.
@@ -239,6 +293,8 @@ I take a seat on the stairs with my towel over my knees. I can feel my ears gett
 > **Alex**　Gladly.
 
 ### 12:06 PM · Upstairs bathroom
+
+> `IMAGE · A08` Doorway two-shot. Vanessa in a robe, Alex holding his towel.
 
 *Vanessa comes out in a robe, her wet hair wrapped in a towel.*
 
@@ -254,6 +310,8 @@ My three-in-one's on the windowsill again. I put it back on the shelf between Va
 
 One of them slides off. I catch it and put mine back on the windowsill.
 
+> `IMAGE · A09` Mirror close-up. Keep Alex’s face and shoulders in frame.
+
 *Alex approaches the mirror.*
 
 I wet my hands and push my hair back. One curl falls straight down the middle of my forehead again.
@@ -266,9 +324,13 @@ There's a little more definition in my arms than I remember. Could be the light.
 
 *If Alex checked Daniel’s profile*
 
+> `REUSE · A06` Only after checking the profile, briefly recall the oversized cuffs.
+
 For a second I picture Megan in that guy's jacket again. I'm five seven. When she borrowed mine she had to roll the sleeves up exactly once.
 
 *Either way*
+
+> `REUSE · A09` Both paths return to the reflection. Stay on Alex for any private thoughts.
 
 I strip down and turn on the shower.
 
@@ -288,11 +350,15 @@ Megan had the house to herself that afternoon.
 
 She'd texted me a picture of the two pizzas she'd bought. One of them was the disgusting barbecue chicken one she hated and I loved.
 
+> `IMAGE · A10` Memory. One shoe tied, one sock on the stair, phone in hand.
+
 I wanted to go. I was halfway through tying my shoes when I started thinking about what might happen if I did.
 
 Ten minutes later I was sitting on the stairs, one shoe on, telling her I'd already made plans with Jake.
 
 I still remember what she wrote back.
+
+> `UI · PHONE` Overlay Megan’s old text. Hold the stair shot behind Decision 03.
 
 > **Megan**　you could've told me before i went to the store
 
@@ -318,17 +384,25 @@ And if it did, how the hell was I supposed to get from eating a slice to taking 
 
 ### 12:09 PM · Shower
 
+> `REUSE · A09` Match back to the eyes in the mirror. Water comes up.
+
 I should've gone over and had the pizza. I could've figured out the rest when I got there.
+
+> `FADE · BLACK` Carry the shower sound across the cut.
 
 *Fade to black. The sound of running water continues.*
 
 ### 12:18 PM · Bathroom
+
+> `IMAGE · A11` Same mirror after the shower. A clear patch in the steam frames his face.
 
 *Alex finishes showering and wipes the condensation from the mirror.*
 
 I smile at myself to check my teeth and the skin across my cheeks pulls tight.
 
 Okay, maybe I should quit washing my face with the same stuff I use on my balls.
+
+> `IMAGE · A12` Close-up of the nearly empty blue bottle. Hold for Decision 04.
 
 *Alex picks up a little blue bottle by the sink.*
 
@@ -340,6 +414,8 @@ I hold it up to the light. There's about a finger's worth left.
 
 #### A　Try a little.
 
+> `REUSE · A11` On A, show the cream on his cheek as an expression variation.
+
 I squeeze a small amount onto my fingers and rub it into my face.
 
 Cucumber. Huh.
@@ -347,6 +423,8 @@ Cucumber. Huh.
 By the time I get my shirt on, I can grin without feeling like my face is gonna crack.
 
 #### B　Put it back.
+
+> `REUSE · A12` On B, stay on the bottle until the bedroom cut.
 
 That looks like the exact amount Vanessa would leave in there to get through tomorrow.
 
@@ -356,11 +434,15 @@ I put it back and go find a clean shirt.
 
 ### 12:23 PM · Alex’s bedroom
 
+> `IMAGE · A13` Daylight desk shot. Dressed Alex, wallet, trophies and unfinished game.
+
 *Alex finishes getting dressed. Oversized vintage car T-shirt, baggy jeans and sneakers.*
 
 *Alex reaches for his wallet. On the desk beside it, a chessboard sits halfway through a game. A row of first-place trophies lines the shelf above it.*
 
 Hang on.
+
+> `MOVE · A13` Push down toward the rook. Animate the pieces as separate layers.
 
 *He slides a rook across the board. He tries a reply for Black, puts the pieces back and tries another.*
 
@@ -370,6 +452,8 @@ I've been playing chess since I was a kid. I've won a bunch of national tourname
 
 I thought he'd hung his rook. Turns out the only way I could've saved the game was to leave the damn thing alone.
 
+> `REUSE · A13` Pull back on the shutter sound.
+
 *Alex takes a picture of the position.*
 
 > **Vanessa (outside)**　Alex! Mom's asking if you're coming downstairs or if she should give your food to me!
@@ -377,6 +461,8 @@ I thought he'd hung his rook. Turns out the only way I could've saved the game w
 > **Alex**　I'M COMING!
 
 I slip the record store gift card Jake got me for graduation into my wallet and head downstairs.
+
+> `FADE · BLACK` Bridge into the kitchen with cutlery.
 
 *Fade to black.*
 
@@ -386,11 +472,15 @@ I slip the record store gift card Jake got me for graduation into my wallet and 
 
 **Monday　12:25 PM**　/　Kitchen
 
+> `IMAGE · A14` Kitchen wide. Vanessa at the table, Mom beside the sink, boxes near the door.
+
 *Vanessa slides a plate across the kitchen table as I sit down. Mom's by the sink, rinsing out a coffee mug.*
 
 > **Alex**　Thanks, Van.
 
 > **Vanessa**　Tell Dad about the lock while he's still here.
+
+> `MOVE · A14` Crop to Mom and the boxes for the trophy story.
 
 *Mom nods toward a stack of empty moving boxes by the back door.*
 
@@ -412,6 +502,8 @@ Dad's home too. I can see the back doors of his work van open in the driveway.
 
 > **Alex**　Dad! You got a minute before you go?
 
+> `IMAGE · A15` Dad at the sink with tape on his wrist. Keep Vanessa in the foreground.
+
 *My dad, Richard, comes in carrying a roll of electrical tape on his wrist. He washes his hands at the sink.*
 
 > **Dad**　Depends. What's it doing?
@@ -419,6 +511,8 @@ Dad's home too. I can see the back doors of his work van open in the driveway.
 > **Alex**　Bathroom door opens even when it's locked.
 
 > **Dad**　How long's it been doing that?
+
+> `MOVE · A15` Cut tighter on Vanessa’s look, then back to Dad.
 
 *Vanessa looks straight at me.*
 
@@ -435,6 +529,8 @@ I take a bite so I have a legitimate reason to keep my mouth shut.
 > **Mom**　You said you wanted some spending money for college.
 
 > **Alex**　I do. I'm just working out whether it's worth going to bed in two hours.
+
+> `REUSE · A14` Hold on Mom’s deadpan reaction.
 
 *Dad laughs. Mom doesn't.*
 
@@ -468,9 +564,13 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Vanessa**　Fair.
 
+> `UI · PHONE` Both paths show the transfer with a thumbnail cropped from A12.
+
 *Either way, a photo arrives with the money.*
 
 ### 12:58 PM · Front hall
+
+> `IMAGE · A16` Alex at the front door, one sneaker over the threshold. Horn offscreen.
 
 *Two short taps on the horn outside.*
 
@@ -486,11 +586,15 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 **Monday　1:34 PM**　/　Men’s department
 
+> `IMAGE · A17` Dressing-room mirror. Jake in blue and Alex reflected behind him.
+
 *Jake pulls the changing-room curtain back. He's wearing a blue shirt with the top button done up.*
 
 > **Jake**　What do you think?
 
 > **Alex**　You look like you're about to tell me my card got declined.
+
+> `MOVE · A17` Swap the collar detail and frame both faces for the joke.
 
 *He undoes the button.*
 
@@ -500,7 +604,7 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Alex**　You got it? Dude, why didn't you say something last night?
 
-> **Jake**　I was gonna tell you when we won a game.
+> **Jake**　I was gonna tell you when we ranked up.
 
 *We look at each other in the mirror.*
 
@@ -508,15 +612,21 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Jake**　Actually, yeah. I'd like that.
 
+> `UI · CAMERA` Save a clean portrait of Jake. Prepare a second blue shirt variation for the poll.
+
 *He hands me his phone.*
 
 > **Jake**　Get a picture of this one for me? I wanna compare it to the other one.
 
 ### 2:11 PM · Outside the record store
 
+> `IMAGE · A18` Outside the record store. Bags in Alex’s hand, booth curtain beside Jake.
+
 *Alex slides a new record into his shopping bag alongside Vanessa's refill. Jake's leaning against a photo booth, staring at his phone.*
 
 > **Jake**　Hey. How the fuck is this a draw?
+
+> `UI · CHESS` Show the stalemate from White’s side. Keep the result visible.
 
 *On Jake's screen, a lone black king sits in the corner. White has a queen and a king. Black to move.*
 
@@ -538,11 +648,15 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Jake**　Both. How do I stop doing that?
 
+> `MOVE · CHESS` Rewind the queen and show the winning move on the board.
+
 *We back up one move. I cover the analysis bar with my thumb. He finds the mate on his second try.*
 
 > **Jake**　How come you never explain it that fast when we're playing?
 
 > **Alex**　I like winning.
+
+> `REUSE · A18` Drop the board overlay as Jake opens the curtain.
 
 *Jake pockets his phone and pulls back the curtain of the booth.*
 
@@ -556,9 +670,15 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Jake**　Without you holding a trophy.
 
+> `IMAGE · A19` Booth view from the lens. Both friends squeezed into the frame.
+
 *I get in.*
 
+> `VIDEO · V02` Four shutter beats over 4 seconds. Jake ducks out before flash three. Save that frame for Alex’s profile.
+
 *Four dollars buys us two strips. Jake leans out of frame on the third flash and leaves me looking straight into the lens, mid-laugh.*
+
+> `IMAGE · A20` Printed strip in Alex’s hand. Hold on the third frame.
 
 > **Jake**　There. Now you've got a decent picture for Common Room.
 
@@ -568,7 +688,11 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 ### 2:36 PM · Food court
 
+> `IMAGE · A21` Food court two-shot. Jake slides his phone toward Alex.
+
 *Jake slides his phone across the table. He's posted the two shirt pictures in a group for incoming students at our college.*
+
+> `UI · POLL` Show both blue shirts from A17 without highlighting the joke.
 
 > **Alex**　You put these up twenty minutes ago. How have you got nine replies?
 
@@ -578,9 +702,13 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Jake**　Same girl. She sent me a message after.
 
+> `UI · CHAT` Replace the poll with Liv’s first message only.
+
 *He shows me the first line.*
 
 > **Liv**　okay i voted for the blue one but really i just wanted to ask if you're seeing anyone
+
+> `REUSE · A21` Stay on the friends while Jake types and deletes.
 
 > **Alex**　Holy shit. She just came out and asked you?
 
@@ -600,6 +728,8 @@ I can't remember the last time anyone sent me one like it.
 
 On the way home I download Common Room.
 
+> `UI · PHONE` Overlay the deal with Dad on the outgoing shot.
+
 *Two texts before I put my phone away.*
 
 > **Alex → Dad**　i'm in for tomorrow if you're buying breakfast
@@ -612,6 +742,8 @@ On the way home I download Common Room.
 
 **Monday　9:42 PM**　/　Alex’s bedroom
 
+> `REUSE · A01` Match the opening desk angle. Replace the game window with Jake’s call.
+
 *On the monitor, Jake is halfway through explaining how he'd help a student who'd forgotten a password.*
 
 > **Alex**　You keep saying “obviously.”
@@ -623,6 +755,8 @@ On the way home I download Common Room.
 > **Jake**　Okay. How'd you know what I was stuck on earlier? With the draw?
 
 > **Alex**　I didn't. I asked you to show me a move.
+
+> `IMAGE · A22` Jake on webcam with a pad of interview notes. Keep the view inside the call.
 
 *Jake looks down at his notes.*
 
@@ -640,9 +774,13 @@ On the way home I download Common Room.
 
 > **Alex**　Yeah. I want a pair of decent speakers for my dorm. He's picking up breakfast, too.
 
+> `UI · PHONE` End the call and show the 5:15 alarm.
+
 *We sign off. I set my alarm for 5:15 and leave my phone on the desk.*
 
 ### 10:18 PM · Lights out
+
+> `IMAGE · A23` Dark bedroom. Alex half asleep, charger by the bed. Keep the sounds offscreen.
 
 I'm almost asleep when something bumps against the wall behind my head.
 
@@ -650,7 +788,11 @@ Then again.
 
 Mom shushes Dad. He laughs. I realize my parents are having sex and get out of bed so fast I step on the plug of my laptop charger.
 
+> `MOVE · A23` Quick cut to the plug on the yelp.
+
 > **Alex**　Ow. Fuck.
+
+> `REUSE · A01` Headphones on, desk lit again. Fade the room sounds under rain.
 
 *Alex grabs his headphones. Rain sounds. Volume up.*
 
@@ -658,11 +800,17 @@ Six weeks until I move out.
 
 Then I'm sharing a room with somebody whose last name I don't even know yet.
 
+> `UI · DESKTOP` Switch from housing to the empty profile editor.
+
 I open the college housing page to see if they've finally assigned me a roommate. Still blank. Right next to it is the tab where I started filling out my Common Room profile this afternoon.
 
 *The cursor blinks in the empty bio box.*
 
+> `REUSE · A20` Match the third print to the upload preview.
+
 I grab my phone off the desk and take a picture of the third shot from today's strip. It takes a couple tries to get the glare off it.
+
+> `UI · PROFILE` Lock the third frame in place. Keep the bio empty until the player chooses.
 
 *The photo loads. For once I don't zoom in to see what's wrong with my face.*
 
@@ -670,12 +818,16 @@ I grab my phone off the desk and take a picture of the third shot from today's s
 
 #### A　Keep it casual.
 
+> `UI · PROFILE` On A, show the vinyl question.
+
 > **Alex · 18**<br>
 > I play tournament chess and spend way too much money on records. Anyone know a good place to buy used vinyl near campus?
 
 I had “national tournaments” in the first draft. If somebody asks, I'll tell them.
 
 #### B　Give somebody an opening.
+
+> `UI · PROFILE` On B, show the coffee challenge.
 
 > **Alex · 18**<br>
 > Teach me your favorite game. Loser buys coffee. Fair warning, if you pick chess I'm getting the expensive one.
@@ -688,6 +840,8 @@ Fuck it. That's the whole point.
 
 ### 10:32 PM · Common Room
 
+> `UI · PROFILE` Preserve the chosen bio when Save changes to Public.
+
 I set my profile to public and hit Save.
 
 For about five minutes I scroll through the incoming students group. There's a guy looking for a drummer and a girl selling a mini fridge that apparently has to be picked up tonight.
@@ -696,15 +850,23 @@ I check my inbox. Empty.
 
 *If Alex kept it casual*
 
+> `UI · FEED` On A, show the record store thread.
+
 I find an old thread about record stores. The closest one's two bus rides away. I leave the question up in case somebody knows a better one.
 
 *If Alex gave somebody an opening*
+
+> `UI · FEED` On B, show café prices.
 
 I check what the campus café charges for a large iced mocha. Six fucking dollars. Whoever takes me up on this better pick chess.
 
 *Either way*
 
+> `UI · POLL` Bring back the same two shirts, side by side.
+
 I go back to Jake's post. Both shirts are blue.
+
+> `UI · CHAT` Show the Thursday news and Jake’s emoji.
 
 *Alex opens Discord.*
 
@@ -720,9 +882,13 @@ I grin. Good for him.
 
 *Jake sends a middle finger. I close the laptop.*
 
+> `IMAGE · A24` Night mirror. Alex stops brushing for a second. Leave the final thought on his face.
+
 Halfway through brushing my teeth, I realize what I liked about that message from Liv.
 
 For once I'd like to be the guy who gets to say yes.
+
+> `FADE · BLACK` Fade after the player advances the last line.
 
 ---
 

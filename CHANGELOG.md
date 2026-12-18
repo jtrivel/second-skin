@@ -70,3 +70,7 @@ Added passage comparisons, disclosure timing, player comments and a draft exerci
 ## Chess and the first week
 
 Revised Scenes 01–05. Alex’s chess history connects the lunch, booth and interview scenes. Deferred the childhood photo. Added bedtime and public bio decisions with conditional callbacks. Recorded the Friday profile idea and weekend plan. Screenplay only.
+
+## Visual cues
+
+Marked Scenes 01–05 with shot changes, reuse, screen overlays and optional clips. Added a production list and corrected the ranked-game joke and callback. Draft only.

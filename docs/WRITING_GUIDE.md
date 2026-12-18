@@ -34,3 +34,7 @@ Read the [research notes](RESEARCH.md) for passage analysis, walkthroughs, playe
 - [Kiran](https://sweetpancakegames.itch.io/kiran-from-best-friend-to-bride) — How can an ordinary college friendship change when expectations shift?
 - [A Promise in Pink](https://veriyerisgames.itch.io/a-promise-in-pink-10) — Which small portrait changes would a familiar character actually notice?
 - [Borrowed Trouble](https://sweetpancakegames.itch.io/borrowed-trouble) — Can an everyday errand create a private opportunity with more than one outcome?
+
+## Screen direction
+
+Place a short blockquote with a backticked cue immediately before each visual change. Follow the [opening](01-six-weeks.md) and [shot list](01-shots.md). Hold the current shot between cues. Keep conditional shots inside their branch, supply still alternatives for video and continue numbering after A24 and V02.
