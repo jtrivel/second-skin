@@ -39,33 +39,23 @@ Four hours. We didn't win a single fucking game.
 
 I'd play another one if he was still up.
 
-*Alex gets into bed and plugs in his phone.*
+*Alex gets into bed and scrolls through his phone.*
 
-I'm wide awake, I'm horny, and it's been three months since anybody's so much as kissed me.
+I'm still wide awake. And I'm horny.
 
-I open a private tab and put on some porn.
+I open a private tab, go to my usual porn site and scroll until I see a thumbnail I like.
 
-I pick the video because of the woman. Dark curls, big brown eyes. She's got this little gap between her front teeth that I think is hot as hell.
+I skip ahead a couple of minutes.
 
-Then the guy steps into frame.
+*Holy shit. This guy's got a massive dick.*
 
-*Holy shit. That guy's got a huge dick.*
-
-First thing I think is, imagine having one like that.
-
-Then she looks up at him and I catch myself wondering what it'd be like to be in her place.
-
-Huh.
-
-I skip back ten seconds.
+*What the fuck would it feel like to have one that big?*
 
 *The picture fades to black.*
 
 ### 4:23 AM
 
-*Alex closes the tab and finds the charging cable tangled in his sheets.*
-
-I was gonna jerk off and go to sleep. Somehow I've also watched the entire highlights reel of a game I lost an hour ago.
+I was gonna go straight to sleep after I jerked off. Somehow I've ended up watching the highlights of a game we lost an hour ago.
 
 I send Jake the clip where he backs his car over the ball and knocks it into our own goal.
 

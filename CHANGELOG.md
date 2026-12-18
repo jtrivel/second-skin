@@ -54,3 +54,7 @@ Added the late-night opening, bathroom lock incident, photo strip, lunch, mall t
 ## Alex’s voice
 
 Revised private thoughts and the mirror scene, removed the addiction arc, and tied the mall outing to the first profile. The Windows preview remains unchanged.
+
+## Scene 01 · Bedtime
+
+Simplified how Alex picks the video and cut the rewind and charger business. Kept the size comparison for the mirror scene.

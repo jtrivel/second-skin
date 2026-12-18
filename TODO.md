@@ -14,6 +14,7 @@
 - [x] Approve the original Decision 02 outcomes.
 - [x] Combine Scenes 01 and 02 in one formatted screenplay.
 - [x] Revise Alex’s voice throughout the five-scene draft.
+- [x] Keep the bedtime thought focused on size and check the morning callback.
 - [ ] Review the five-scene reading draft before coding.
 - [x] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
