@@ -1,5 +1,7 @@
 # Second Skin
 
+[LoRA training · separate chat handoff](LORA_TRAINING.md)
+
 A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist gets to decide who sees which side of him. Years later, the people he met still remember what he told them.
 
 **Start here next time → [Current handoff](STATUS.md) · [Chapter tasks](TODO.md) · [Story bible](docs/STORY.md)**

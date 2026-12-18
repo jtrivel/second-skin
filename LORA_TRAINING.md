@@ -1,0 +1,27 @@
+# LoRA training · Alex V2
+
+Paused before model identification. No trainer, weights or training run confirmed. This is separate from Ren’Py development.
+
+## Start another chat
+
+> Open jtrivel/second-skin and read LORA_TRAINING.md. Help me train Alex V2 locally, one beginner-friendly step at a time. Start by identifying my checkpoint. Leave game development in its own chat.
+
+## First step on the Windows PC
+
+Open the ComfyUI models/checkpoints folder in Explorer. Type powershell in the address bar and press Enter. Run this read-only command and share only the resulting hash.
+
+```powershell
+(Get-FileHash -LiteralPath ".\v6.safetensors" -Algorithm SHA256).Hash
+```
+
+Compare the full hash against a trusted model listing. The filename and 6.46 GB size alone cannot confirm Pony Diffusion V6 XL. If unmatched, check the original download listing. Confirm the style LoRA’s model family, usage terms and activation words separately. No checkpoint upload needed.
+
+## Setup to resume
+
+- ComfyUI Desktop on Windows, likely 11. NVIDIA RTX 2060 Super, 8 GB VRAM, 32 GB RAM. Beginner training locally.
+- Goal is a consistent original cel-shaded adult character for ordinary and mature illustrated scenes. Check licensing before commercial use.
+- Selected checkpoint v6.safetensors, possibly Pony. Also installed JuggernautXL Ragnarok and Semi-Realistic Blend XL V2 v-pred.
+- Current graph shows Archer_style_PDXL at 0.70, 832 × 1216, batch 1, Euler, sgm_uniform, 32 steps, CFG 4.5, FaceDetailer with YOLO. For an initial comparison use a fixed seed, disable detailer and unrelated LoRAs, and test with and without style on the sampler model path.
+- [Training data](art/alex-v2/train) has eight PNG and TXT pairs. Trigger **ssknalex**. Aim for about 24 varied views with more full-body shots. Preserve aspect ratios. Avoid flipping directional captions. Exclude multi-view sheets.
+- After verification, try Kohya_ss with a compatible checkpoint. Provisional low-memory trial at 768 px, batch 1, FP16, gradient checkpointing, cached latents and U-Net only. Fit on 8 GB is unverified. Close ComfyUI for training. Test a short run before committing to a long one.
+- Still needed: verified source and hash, expanded captions and images, trainer setup and configuration, trial checkpoints, importable ComfyUI workflow and fixed-seed comparisons across unfamiliar outfits. Record progress here. Keep weights and local account paths out of Git.
