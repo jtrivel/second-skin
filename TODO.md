@@ -43,3 +43,4 @@
 ## Separate art workstream
 - [x] Record style-first training plan.
 - [ ] Verify checkpoint and test style before training Alex.
+- [x] Mark branch-specific playback frames, portraits and reaction shots in Scenes 01–05.

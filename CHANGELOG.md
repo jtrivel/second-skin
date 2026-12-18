@@ -74,3 +74,7 @@ Revised Scenes 01–05. Alex’s chess history connects the lunch, booth and int
 ## Visual cues
 
 Marked Scenes 01–05 with shot changes, reuse, screen overlays and optional clips. Added a production list and corrected the ranked-game joke and callback. Draft only.
+
+## On-screen details
+
+Added A25–A40 to the screenplay and shot list. Separated the two video choices and the individual portraits. Updated visual writing guidance. No media files or build changes.

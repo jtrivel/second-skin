@@ -19,11 +19,11 @@ Design for 16∶9. Keep faces, phone text and the board clear of the dialogue bo
 | --- | --- | --- |
 | A01 | 01 | Wide bedroom. Alex in the monitor glow, headset on. Leave the right side open for the name field. |
 | A02 | 01 | Same desk, tighter. Alex slumped, headset slipping. Overlay 3:47 AM. |
-| A03 | 01 | Bedside close-up. Phone light on Alex’s face, screen turned away. Hold through the choice. |
+| A03 | 01 | Bedside close-up. Phone light on Alex’s face. Reverse to his view as he checks the volume. |
 | A04 | 01 | Daylight across the bed. Alex reaches for his phone. |
-| A05 | 01 | Beach photo inside the post. Megan laughing, Daniel in sunglasses. Hold for both answers. |
+| A05 | 01 | Beach photo inside the post. Megan laughing, Daniel in sunglasses. Show on both paths before Decision 02. |
 | A06 | 01 | Only on A, concert photo. Include the jacket cuffs and both pairs of shoes. |
-| A07 | 02 | Hallway wide. Stay outside the bathroom with Alex. Keep Vanessa offscreen. |
+| A07 | 02 | Hallway wide. Start behind Alex with the bathroom door closed. |
 | A08 | 02 | Doorway two-shot. Vanessa in a robe, Alex holding his towel. |
 | A09 | 02 | Mirror close-up. Keep Alex’s face and shoulders in frame. |
 | A10 | 02 | Memory. One shoe tied, one sock on the stair, phone in hand. |
@@ -41,6 +41,28 @@ Design for 16∶9. Keep faces, phone text and the board clear of the dialogue bo
 | A22 | 05 | Jake on webcam with a pad of interview notes. Keep the view inside the call. |
 | A23 | 05 | Dark bedroom. Alex half asleep, charger by the bed. Keep the sounds offscreen. |
 | A24 | 05 | Night mirror. Alex stops brushing for a second. Leave the final thought on his face. |
+| A25 | 01 | Alex’s POV. Landscape phone fills the frame. Volume at zero. Two video thumbnails double as the choice buttons. Use opening frames A26 and A28, with the reveal held back. |
+| A26 | 01 | A only. The selected video fills the phone. Two adult women kissing on a green couch, one pulling the other onto her lap. Keep the scrub bar visible. |
+| A27 | 01 | A only. Jump to the timestamp under his thumb. The brunette is now lying back, her partner between her thighs. Same couch, closer angle. Hold for his line. |
+| A28 | 01 | Couples preview on the bed. Both adult faces visible. Keep the first frame suitable for A25. |
+| A29 | 01 | B only. Cut inside the preview to the woman’s hand around the man’s erect penis. Keep the scale clear and hold the image through Alex’s first thought. |
+| A30 | 01 | Megan’s solo profile portrait in the post header. Loose hair, familiar grin. Keep the player’s view of her clear of captions. |
+| A31 | 01 | 02A only. Daniel’s solo portrait on the basketball court, no sunglasses. Let the player see his face before revealing his age and sport. |
+| A32 | 01 | 02A only. Private memory of the unposted bowling photo. Megan smiling, Alex blinking, matching rental shoes. No social app interface. |
+| A33 | 01 | 02A only. Daniel’s vacation grid. One sunburned fishing photo fills the top row. Swipe away to Discord. |
+| A34 | 02 | Alex’s view through the opening door. His adult sister Vanessa is stepping into the shower, bare back visible as she turns toward the noise. Cut on her shout. |
+| A35 | 02 | Wider mirror shot. Show Alex’s full upper body as he turns and flexes. Keep the right arm clear of the dialogue box. |
+| A36 | 02 | Adult Alex’s downward POV before the shower. Show his own penis against the bathroom tiles for the comparison. Both paths reach this shot. |
+| A37 | 02 | Megan’s actual message attachment. Two open pizza boxes on the kitchen counter. Barbecue chicken on the near side. |
+| A38 | 03 | Vanessa’s view under the kitchen table. Alex has his sneakers on, everyone else is in socks. Let her line explain the look. |
+| A39 | 04 | Liv’s profile photo beside her message. Expand it for a clear look at the woman Jake is talking about. |
+| A40 | 05 | Alex’s published profile beside the empty inbox. Composite A20 frame three and the selected bio in the live interface. Pause on zero messages. |
+
+## Phone and memory editing
+
+A25–A40 are additions. Follow screenplay order, not number order. All video performers are fictional adults aged 25 or older, illustrated in the established cel-shaded style. Keep the handset frame separate so the playback artwork fills most of the screen. A25 previews both choices. Only the chosen branch plays. Hold A27 or A29 for player advance. A26–A29 are illustrated frames and need no video files. A40 is a UI composite.
+
+A30 introduces Megan, A05 shows the couple, and A31 answers the question about the sunglasses only after checking Daniel’s profile. A32 was never posted. A34 ends on the shout. A36 depicts Alex alone after Vanessa has left.
 
 ## Continuity
 

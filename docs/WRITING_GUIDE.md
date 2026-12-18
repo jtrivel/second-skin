@@ -37,4 +37,6 @@ Read the [research notes](RESEARCH.md) for passage analysis, walkthroughs, playe
 
 ## Screen direction
 
-Place a short blockquote with a backticked cue immediately before each visual change. Follow the [opening](01-six-weeks.md) and [shot list](01-shots.md). Hold the current shot between cues. Keep conditional shots inside their branch, supply still alternatives for video and continue numbering after A24 and V02.
+Place a short blockquote with a backticked cue immediately before each visual change. Follow the [opening](01-six-weeks.md) and [shot list](01-shots.md). Hold the current shot between cues. Keep conditional shots inside their branch, supply still alternatives for video and continue numbering after A40 and V02.
+
+Show the subject before cutting to the reaction. If Alex picks a video, frame the thumbnails, the selected scene and the specific detail his next line refers to. Give each branch its own playback frames. When someone appears in a post, show a readable photo. Keep individual portraits, shared photos and private memories distinct. Check all later recalls against what the player actually saw.

@@ -51,31 +51,43 @@ Now we're six.
 
 I'd play another one if he was still up.
 
-> `IMAGE · A03` Bedside close-up. Phone light on Alex’s face, screen turned away. Hold through the choice.
+> `IMAGE · A03` Bedside close-up. Phone light on Alex’s face. Reverse to his view as he checks the volume.
 
 *Alex gets into bed. He opens a private tab on his phone.*
 
 I'm horny. I open my usual porn site and double-check the volume.
 
+> `IMAGE · A25` Alex’s POV. Landscape phone fills the frame. Volume at zero. Two video thumbnails double as the choice buttons. Use opening frames A26 and A28, with the reveal held back.
+
 Zero. Good.
 
 ### Decision 01 · What am I in the mood for?
 
-#### A　Go back to a favorite.
+#### A　The two women on the couch.
+
+> `IMAGE · A26` A only. The selected video fills the phone. Two adult women kissing on a green couch, one pulling the other onto her lap. Keep the scrub bar visible.
 
 I find the video with the two women on the couch. I've watched enough lesbian porn lately to know exactly where to skip to.
 
+> `IMAGE · A27` A only. Jump to the timestamp under his thumb. The brunette is now lying back, her partner between her thighs. Same couch, closer angle. Hold for his line.
+
 Nailed it. Right down to the second.
 
-#### B　Try something different.
+#### B　Try the couples video.
 
-> `MOVE · A03` Only on B, crop to his eyes as one eyebrow lifts.
+> `IMAGE · A28` B only. The couples preview plays on the phone. A woman on the bed pulls her male partner closer by the open collar of his shirt. Frame both adult faces.
 
 I usually scroll right past the couples. Tonight I recognize a woman I like and tap the preview.
 
+> `IMAGE · A29` B only. Cut inside the preview to the woman’s hand around the man’s erect penis. Keep the scale clear and hold the image through Alex’s first thought.
+
 *Holy shit. This guy's got a massive dick.*
 
+> `REUSE · A03` Now cut back to Alex. His thumb stops moving.
+
 *What the fuck would it feel like to have one that big?*
+
+> `REUSE · A28` The preview loops to the opening frame. His thumb taps Play.
 
 I let the preview run out, then open the video.
 
@@ -134,11 +146,15 @@ I hit the little trash can.
 
 I open Instagram.
 
-> `IMAGE · A05` Beach photo inside the post. Megan laughing, Daniel in sunglasses. Hold for both answers.
+> `IMAGE · A05` Beach photo inside the post. Megan laughing, Daniel in sunglasses. Show on both paths before Decision 02.
 
 *A beach photo fills the screen.*
 
+> `IMAGE · A30` Megan’s solo profile portrait in the post header. Loose hair, familiar grin. Keep the player’s view of her clear of captions.
+
 It's my ex, Megan. Some guy's got his arm around her waist. She's laughing so hard she's got her eyes shut.
+
+> `REUSE · A05` Return to the beach photo, tight on Megan’s laugh. Widen to include the arm around her waist and the anniversary caption.
 
 I know that laugh. You get about half a second to get your drink out of the way.
 
@@ -154,9 +170,13 @@ I count it out on my fingers anyway.
 
 Huh. A month.
 
+> `REUSE · A04` Cut to Alex counting back the months.
+
 I've had two girlfriends. Three weeks with the first one, almost two months with Megan. A few good make-out sessions between them.
 
 I'm eighteen, I'm still a virgin and yeah, I'd like to get laid.
+
+> `REUSE · A05` Crop to the boyfriend in sunglasses. Keep his profile hidden until A.
 
 Right now I mostly want to see what this guy looks like without the sunglasses.
 
@@ -164,11 +184,13 @@ Right now I mostly want to see what this guy looks like without the sunglasses.
 
 #### A　Check the guy’s profile
 
-> `IMAGE · A06` Only on A, concert photo. Include the jacket cuffs and both pairs of shoes.
-
 *I tap on his username.*
 
+> `IMAGE · A31` 02A only. Daniel’s solo portrait on the basketball court, no sunglasses. Let the player see his face before revealing his age and sport.
+
 Daniel. Nineteen. Plays basketball.
+
+> `IMAGE · A06` Swipe to the concert photo. Include the jacket cuffs and both pairs of shoes.
 
 There's a picture of them at a concert. Megan's wearing his jacket and the sleeves go about a foot past her hands.
 
@@ -182,9 +204,13 @@ I zoom in on his shoes like I'm about to catch him cheating.
 
 I try to remember if Megan ever put a picture of the two of us on her page.
 
+> `IMAGE · A32` 02A only. Private memory of the unposted bowling photo. Megan smiling, Alex blinking, matching rental shoes. No social app interface.
+
 She wanted to. There was one from the bowling alley where I had my eyes half shut. I made her promise she wouldn't post it.
 
 I'd forgotten that part.
+
+> `IMAGE · A33` 02A only. Daniel’s vacation grid. One sunburned fishing photo fills the top row. Swipe away to Discord.
 
 I get as far as his vacation pictures before I decide I've seen enough. I switch to Discord.
 
@@ -262,13 +288,17 @@ I drag myself out of bed.
 
 **Monday　11:59 AM**　/　Upstairs hallway
 
-> `IMAGE · A07` Hallway wide. Stay outside the bathroom with Alex. Keep Vanessa offscreen.
+> `IMAGE · A07` Hallway wide. Start behind Alex with the bathroom door closed.
 
 *Alex pulls a clean towel from the linen closet. The bathroom door is shut. He turns the handle just as the shower starts.*
 
+> `IMAGE · A34` Alex’s view through the opening door. His adult sister Vanessa is stepping into the shower, bare back visible as she turns toward the noise. Cut on her shout.
+
 > **Vanessa**　HEY!
 
-*He catches a glimpse of his older sister stepping into the shower and pulls the door shut immediately. The camera stays in the hallway.*
+> `REUSE · A07` The door shuts immediately. Cut back to Alex in the hall.
+
+*Alex lets go of the handle.*
 
 > **Alex**　Shit! Sorry, Van!
 
@@ -320,6 +350,8 @@ Actually, that looks pretty good.
 
 *Alex turns sideways to check the back.*
 
+> `IMAGE · A35` Wider mirror shot. Show Alex’s full upper body as he turns and flexes. Keep the right arm clear of the dialogue box.
+
 There's a little more definition in my arms than I remember. Could be the light. I flex anyway.
 
 *If Alex checked Daniel’s profile*
@@ -330,23 +362,33 @@ For a second I picture Megan in that guy's jacket again. I'm five seven. When sh
 
 *Either way*
 
-> `REUSE · A09` Both paths return to the reflection. Stay on Alex for any private thoughts.
+> `REUSE · A09` Both paths return to the reflection. Hold until he looks down.
 
 I strip down and turn on the shower.
 
 *If Alex tried something different*
 
+> `REUSE · A29` Only after 01B. Recall the exact frame from his phone, then cut back to the bathroom.
+
 Last night's video pops into my head.
+
+> `REUSE · A09` Catch his half smile in the mirror.
 
 Okay, maybe half that size. I'd be pretty happy with half.
 
 *Either way*
 
+> `IMAGE · A36` Adult Alex’s downward POV before the shower. Show his own penis against the bathroom tiles for the comparison. Both paths reach this shot.
+
 I know my dick's small. Usually the only time I give a shit is when there's a chance somebody else is gonna see it.
+
+> `REUSE · A09` Lift back to his face before the memory.
 
 Which, so far, has come up exactly once.
 
 Megan had the house to herself that afternoon.
+
+> `IMAGE · A37` Megan’s actual message attachment. Two open pizza boxes on the kitchen counter. Barbecue chicken on the near side.
 
 She'd texted me a picture of the two pizzas she'd bought. One of them was the disgusting barbecue chicken one she hated and I loved.
 
@@ -542,7 +584,11 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Alex**　What's wrong with this?
 
+> `IMAGE · A38` Vanessa’s view under the kitchen table. Alex has his sneakers on, everyone else is in socks. Let her line explain the look.
+
 > **Vanessa**　Nothing. You're wearing shoes. I figured you were going somewhere.
+
+> `REUSE · A14` Back to the siblings at the table.
 
 > **Alex**　Mall. Jake needs clothes.
 
@@ -708,9 +754,11 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Liv**　okay i voted for the blue one but really i just wanted to ask if you're seeing anyone
 
-> `REUSE · A21` Stay on the friends while Jake types and deletes.
+> `IMAGE · A39` Liv’s profile photo beside her message. Expand it for a clear look at the woman Jake is talking about.
 
 > **Alex**　Holy shit. She just came out and asked you?
+
+> `REUSE · A21` Stay on the friends as Jake starts to type.
 
 > **Jake**　Yeah. What do I say?
 
@@ -718,7 +766,11 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Jake**　Yeah.
 
+> `UI · CHAT` Show Jake typing “haha” and erasing it before Alex calls him out.
+
 > **Alex**　Then put the phone down so I can finish eating without watching you type “haha” and delete it again.
+
+> `REUSE · A21` Phone down, Jake laughing.
 
 *He laughs and pulls his phone back.*
 
@@ -845,6 +897,8 @@ Fuck it. That's the whole point.
 I set my profile to public and hit Save.
 
 For about five minutes I scroll through the incoming students group. There's a guy looking for a drummer and a girl selling a mini fridge that apparently has to be picked up tonight.
+
+> `IMAGE · A40` Alex’s published profile beside the empty inbox. Composite A20 frame three and the selected bio in the live interface. Pause on zero messages.
 
 I check my inbox. Empty.
 
