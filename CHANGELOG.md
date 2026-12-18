@@ -46,3 +46,7 @@ Capped story menus at three options. Proposed cutting like and unfollow from the
 ## Chapter 1 reading draft
 
 Combined both Monday scenes, formatted messages and stage directions, and aligned the ledger with three two-option menus. The playable preview is unchanged.
+
+## Sunday night through Monday
+
+Added the late-night opening, bathroom lock incident, photo strip, lunch, mall trip and thin walls. Checked scene links and choice continuity. Screenplay only.

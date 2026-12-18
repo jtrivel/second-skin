@@ -6,7 +6,7 @@ Approved scope — Secret Life, Double Life and Full Transformation share the ma
 
 Read [Alex’s profile](docs/STORY.md) first. His oddness, humor and competence matter as much as his social awkwardness. He has no female friends at the start. The summer at home leading into university replaces the studio pitch.
 
-[Monday screenplay](docs/01-six-weeks.md) combines Six Weeks and The Mirror. Three two-option decisions verified. The draft ends at 12:23 PM as Alex heads downstairs. Review the edited scenes before coding. Next scene is family lunch before Jake’s 1 PM pickup. The playable Friday build remains unchanged.
+[Screenplay draft](docs/01-six-weeks.md) now spans Sunday night through Monday night. Five scenes and three two-option menus. Review the draft before coding. Next is Tuesday’s 5:15 AM alarm and Dad’s job. Alex has only his own Common Room profile. Jake needs more interview practice before Wednesday. The Friday preview is unchanged.
 
 [Cast V1](art/cast-v1.png) is a proposal for Vanessa (older sister), Jake (best friend), Laura (mother), Richard (father) and Megan (ex). Alex V2 remains approved.
 

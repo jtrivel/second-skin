@@ -1,6 +1,6 @@
 # Second Skin
 
-[Read Chapter 1 · Scenes 01 and 02](docs/01-six-weeks.md) · [Cast concept](art/cast-v1.png) · The playable v0.6 preview still contains the earlier story.
+[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Cast concept](art/cast-v1.png) · The playable v0.6 preview still contains the earlier story.
 
 [LoRA training · separate chat handoff](LORA_TRAINING.md)
 

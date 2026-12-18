@@ -13,7 +13,7 @@
 - [x] Save approved Monday opening and cast concept sheet.
 - [x] Approve the original Decision 02 outcomes.
 - [x] Combine Scenes 01 and 02 in one formatted screenplay.
-- [ ] Review all three shortened menus and the bathroom scene before coding.
+- [ ] Review the five-scene reading draft before coding.
 - [x] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
 - [x] Set up the Ren’Py project and implement the first choices.
