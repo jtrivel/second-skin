@@ -8,3 +8,7 @@ Established the chapter workflow and character constraints. Proposed a portrait 
 
 Recorded Alex’s personality, family, social history and player naming. Moved the studio proposal to the archive. Added a draft summer opening at home.
 Clarified his preference for solitude and his bond with one close friend. Revised the party pitch around their Friday plans.
+
+## 0.3 · Same bio
+
+Revised the tentative dating history and added the profile experiment, three choices and continuity checks.

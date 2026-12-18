@@ -7,6 +7,7 @@
 - [ ] Choose his hobby, best friend’s personality, opening scene and content boundaries.
 
 ## Chapter 1
+- [ ] Decide whether the profile experiment is optional and write the next morning for each outcome.
 - [ ] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
 - [ ] Set up the Ren’Py project and implement the first choices.
