@@ -90,3 +90,11 @@ Added all five scenes, 42 panel illustrations, original replay graphic, chess de
 ## After 0.7 · Visual research
 
 Added [Archer art direction and shot review](docs/ART_DIRECTION.md), proposed casting tests and a replacement sequence. Documentation only.
+
+## 0.8 · Illustrated opening revision
+
+Replaced the five-scene art with 54 distinct illustrated cells. Added four booth exposures, separate mirror poses, wider bedroom shots with bedding coverage, a full-image viewer and distinct outfits. Kept the five decisions and Monday ending.
+
+## 0.9 · Playable preview
+
+Added an animated main menu and chapter cards, Anton and Lato fonts, thumbnail save slots, display and text preferences and a confirmation dialog. Fixed title screen entry and name input. The Windows build is on windows-preview. Start a new game for the revised opening. No recorded audio or video.

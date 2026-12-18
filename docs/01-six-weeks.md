@@ -51,7 +51,7 @@ Now we're six.
 
 I'd play another one if he was still up.
 
-> `IMAGE · A03` Bedside close-up. Phone light on Alex’s face. Reverse to his view as he checks the volume.
+> `IMAGE · A03` Bedside wide. Hold the entire bed in profile as Alex checks the volume.
 
 *Alex gets into bed. He opens a private tab on his phone.*
 
@@ -95,19 +95,19 @@ I let the preview run out, then open the video.
 
 ### Back in bed · Both choices
 
-> `IMAGE · A41` Side view of adult Alex reclining in bed. He holds the phone in his left hand and pushes his shorts down with his right. Keep the screen facing him.
+> `IMAGE · A41` Side view from pillow to feet. Adult Alex lifts the blue duvet over his lap with his phone still in view.
 
 *Alex settles against the headboard.*
 
-> `IMAGE · A42` Cut closer from the foot of the bed. Alex masturbates with his right hand while watching the selected video. Keep the phone in his left hand.
+> `IMAGE · A42` Stay wide. The plaid shorts sit near his knees. Keep the whole figure in frame and his lap fully covered by the duvet. Hold for player advance.
 
 > `UI · PHONE` Briefly return to the selected video. Show the couch from A27 after 01A or the couple from A28 after 01B. Keep the sound muted.
 
-> `IMAGE · A43` Stay with the action as Alex finishes. Show the moment of ejaculation in a separate still before cutting to his face.
+> `IMAGE · A43` Return to the same full view. His head sinks back, eyes close and the phone drops to his side. The duvet stays in place.
 
-> `REUSE · A03` His eyes close for a moment. The phone dips in his left hand.
+> `HOLD · A43` Let the player advance.
 
-> `IMAGE · A44` Back to the bedside angle. Alex closes the tab, sets the phone facedown and reaches for tissues. Fade only after the screen light goes out.
+> `IMAGE · A44` Hold the wide shot as Alex turns toward the nightstand and sets the phone down beside the tissues. Fade after player advance.
 
 > `FADE · BLACK` Hold for one beat, then fade over half a second.
 
@@ -170,7 +170,7 @@ I open Instagram.
 
 It's my ex, Megan. Some guy's got his arm around her waist. She's laughing so hard she's got her eyes shut.
 
-> `REUSE · A05` Return to the beach photo, tight on Megan’s laugh. Widen to include the arm around her waist and the anniversary caption.
+> `REUSE · A05` Hold both people head to toe. Include the arm around her waist and the anniversary caption.
 
 I know that laugh. You get about half a second to get your drink out of the way.
 
@@ -192,7 +192,7 @@ I've had two girlfriends. Three weeks with the first one, almost two months with
 
 I'm eighteen, I'm still a virgin and yeah, I'd like to get laid.
 
-> `REUSE · A05` Crop to the boyfriend in sunglasses. Keep his profile hidden until A.
+> `REUSE · A05` Keep the couple together in frame. Keep his profile hidden until A.
 
 Right now I mostly want to see what this guy looks like without the sunglasses.
 
@@ -356,7 +356,7 @@ My three-in-one's on the windowsill again. I put it back on the shelf between Va
 
 One of them slides off. I catch it and put mine back on the windowsill.
 
-> `IMAGE · A09` Mirror close-up. Keep Alex’s face and shoulders in frame.
+> `IMAGE · A09` Full figure at the bathroom mirror. Keep the towel, feet and reflection visible.
 
 *Alone, Alex undresses for the shower and steps up to the mirror.*
 
@@ -368,11 +368,11 @@ Actually, that looks pretty good.
 
 *Alex turns sideways to check the back.*
 
-> `IMAGE · A35` Wider mirror shot. Show Alex’s full upper body as he turns and flexes. Keep the right arm clear of the dialogue box.
+> `IMAGE · A35` Stay head to toe as Alex tests one arm. Preserve his slight build.
 
 There's a little more definition in my arms than I remember. Could be the light. I flex anyway.
 
-> `IMAGE · A46` Same mirror, tighter on his arm and shoulder as he lets the muscle relax. Return to his reflection before the next thought.
+> `IMAGE · A46` Hold the same scale. His arm drops and his palms turn up.
 
 *If Alex checked Daniel’s profile*
 
@@ -406,7 +406,7 @@ I know my dick's small.
 
 Usually the only time I give a shit is when there's a chance somebody else is gonna see it.
 
-> `REUSE · A09` Lift back to his face before the memory.
+> `REUSE · A09` Return to the full reflection before the memory.
 
 Which, so far, has come up exactly once.
 
@@ -450,7 +450,7 @@ And if it did, how the hell was I supposed to get from eating a slice to taking 
 
 ### 12:09 PM · Shower
 
-> `REUSE · A09` Match back to the eyes in the mirror. Water comes up.
+> `REUSE · A09` Match back to the wide mirror shot. Water comes up.
 
 I should've gone over and had the pizza. I could've figured out the rest when I got there.
 

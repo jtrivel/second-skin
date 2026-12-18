@@ -1,6 +1,6 @@
 # Continuing Second Skin
 
-For visual work read [the Archer style and shot review](docs/ART_DIRECTION.md) first. Keep the approved Alex V2 face and starting build. Check identity, expression and posture across the whole cast.
+Default to full-body shots and wide two-shots across the cast. Keep distinctive outfits consistent scene to scene. Reserve close-ups for details that need them. For visual work read [the Archer style and shot review](docs/ART_DIRECTION.md) first. Keep the approved Alex V2 face and starting build. Check identity, expression and posture across the whole cast.
 
 ## Visual storytelling applies to every character and viewpoint
 

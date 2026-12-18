@@ -2,7 +2,9 @@
 
 ## Art revision
 - [x] [Compare Archer and visual novel staging with v0.7](docs/ART_DIRECTION.md).
-- [ ] On request, test the relaxed mirror, beach post, kitchen reaction and chess exchange. Review likeness and dialogue clearance before more renders.
+- [x] Replace opening artwork, separate mirror poses, fix kitchen reactions and keep outfits consistent through the mall and booth.
+- [x] Add title menu, fonts, settings, full-image view and thumbnail saves. Package v0.9.
+- [ ] Review v0.9 with creator. Check shoes, room props and final image resolution before treating artwork as final.
 
 ## Foundation
 - [x] Narrow scope to three routes and five hidden stats.

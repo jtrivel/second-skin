@@ -2,11 +2,11 @@
 
 [Read the marked screenplay](01-six-weeks.md) · Planned assets for Sunday night through Monday. The list below is the intended coverage. The playable preview uses substitutions.
 
-### v0.7 implementation
+### v0.9 implementation
 
-Seven original contact sheets in game/panels supply 42 illustrated frames, displayed individually via game/visuals.rpy. Numbers 47–50 in the runtime are alternate views, separate from the screenplay IDs. The 1280 × 720 preview reserves the bottom third for dialogue. The upper frame is scaled from the sheet. These are draft illustrations and pose, clothing, chess props and framing can vary.
+Use full figures and wide two-shots by default for every character. The dialogue view gives art a 960 × 540 area. During dialogue press V or click View to fill the 1280 × 720 canvas. Click to return. Numbers above 46 in the runtime are alternate views, separate from screenplay IDs.
 
-A25 uses two selectable options with previews. A26–29 use non-explicit romantic images. A34 stays in the hallway. A36, A41–46 use reactions, mirror crops, a bedside still and fades. The image service declined explicit artwork. Other substitutions include portraits instead of some detail shots and static framing instead of pans. V01 is a schematic replay. V02 cuts between two booth poses. Screens include a poll, chess diagram and profile. Most chat is presented in the dialogue panel. No recorded videos or audio track.
+Both bedtime choices have illustrated romantic previews. Intimate details stay covered in this build. The shower interruption uses a robe. The mirror sequence uses a waist towel and separate poses. The booth uses four exposures, with the solo exposure carried into the profile. V01 remains a schematic replay. Most messages use dialogue panels. No recorded video or audio.
 
 ## Motion and still alternatives
 
@@ -25,13 +25,13 @@ Design for 16∶9. Keep faces, phone text and the board clear of the dialogue bo
 | --- | --- | --- |
 | A01 | 01 | Wide bedroom. Alex in the monitor glow, headset on. Leave the right side open for the name field. |
 | A02 | 01 | Same desk, tighter. Alex slumped, headset slipping. Overlay 3:47 AM. |
-| A03 | 01 | Bedside close-up. Phone light on Alex’s face. Reverse to his view as he checks the volume. |
+| A03 | 01 | Bedside wide. Hold the entire bed in profile as Alex checks the volume. |
 | A04 | 01 | Daylight across the bed. Alex reaches for his phone. |
 | A05 | 01 | Beach photo inside the post. Megan laughing, Daniel in sunglasses. Show on both paths before Decision 02. |
 | A06 | 01 | Only on A, concert photo. Include the jacket cuffs and both pairs of shoes. |
 | A07 | 02 | Hallway wide. Start behind Alex with the bathroom door closed. |
 | A08 | 02 | Doorway two-shot. Vanessa in a robe, Alex holding his towel. |
-| A09 | 02 | Mirror close-up. Keep Alex’s face and shoulders in frame. |
+| A09 | 02 | Full figure at the bathroom mirror. Keep the towel, feet and reflection visible. |
 | A10 | 02 | Memory. One shoe tied, one sock on the stair, phone in hand. |
 | A11 | 02 | Same mirror after the shower. A clear patch in the steam frames his face. |
 | A12 | 02 | Close-up of the nearly empty blue bottle. Hold for Decision 04. |
@@ -57,18 +57,18 @@ Design for 16∶9. Keep faces, phone text and the board clear of the dialogue bo
 | A32 | 01 | 02A only. Private memory of the unposted bowling photo. Megan smiling, Alex blinking, matching rental shoes. No social app interface. |
 | A33 | 01 | 02A only. Daniel’s vacation grid. One sunburned fishing photo fills the top row. Swipe away to Discord. |
 | A34 | 02 | Alex’s view through the opening door. His adult sister Vanessa is stepping into the shower, bare back visible as she turns toward the noise. Cut on her shout. |
-| A35 | 02 | Wider mirror shot. Show Alex’s full upper body as he turns and flexes. Keep the right arm clear of the dialogue box. |
+| A35 | 02 | Stay head to toe as Alex tests one arm. Preserve his slight build. |
 | A36 | 02 | Adult Alex’s downward POV before the shower. Show his own penis against the bathroom tiles for the comparison. Both paths reach this shot. |
 | A37 | 02 | Megan’s actual message attachment. Two open pizza boxes on the kitchen counter. Barbecue chicken on the near side. |
 | A38 | 03 | Vanessa’s view under the kitchen table. Alex has his sneakers on, everyone else is in socks. Let her line explain the look. |
 | A39 | 04 | Liv’s profile photo beside her message. Expand it for a clear look at the woman Jake is talking about. |
 | A40 | 05 | Alex’s published profile beside the empty inbox. Composite A20 frame three and the selected bio in the live interface. Pause on zero messages. |
-| A41 | 01 | Side view of adult Alex reclining in bed. He holds the phone in his left hand and pushes his shorts down with his right. Keep the screen facing him. |
-| A42 | 01 | Cut closer from the foot of the bed. Alex masturbates with his right hand while watching the selected video. Keep the phone in his left hand. |
-| A43 | 01 | Stay with the action as Alex finishes. Show the moment of ejaculation in a separate still before cutting to his face. |
-| A44 | 01 | Back to the bedside angle. Alex closes the tab, sets the phone facedown and reaches for tissues. Fade only after the screen light goes out. |
+| A41 | 01 | Side view from pillow to feet. Adult Alex lifts the blue duvet over his lap with his phone still in view. |
+| A42 | 01 | Stay wide. The plaid shorts sit near his knees. Keep the whole figure in frame and his lap fully covered by the duvet. Hold for player advance. |
+| A43 | 01 | Return to the same full view. His head sinks back, eyes close and the phone drops to his side. The duvet stays in place. |
+| A44 | 01 | Hold the wide shot as Alex turns toward the nightstand and sets the phone down beside the tissues. Fade after player advance. |
 | A45 | 02 | Full-length reflection before the shower. Alex stands relaxed, then turns sideways. Show his slim frame and narrow shoulders before he flexes. |
-| A46 | 02 | Same mirror, tighter on his arm and shoulder as he lets the muscle relax. Return to his reflection before the next thought. |
+| A46 | 02 | Hold the same scale. His arm drops and his palms turn up. |
 
 ## Phone and memory editing
 
@@ -85,6 +85,6 @@ A30 introduces Megan, A05 shows the couple, and A31 answers the question about t
 
 ## Sequence checks
 
-- Both bedtime choices continue through A41 → A42 → selected phone insert → A43 → A03 reaction → A44. Use A27 for the favorite and A28 for the couple. Leave the phone dark until the replay time jump.
+- Both bedtime choices continue through A41 → A42 → selected phone insert → A43 → A44. Use A27 for the favorite and A28 for the couple. Leave the phone dark until the replay time jump.
 - Bathroom order after Vanessa leaves is A09 → A45 → A35 → A46. Recall A06 only if Daniel’s page was opened. Recall A29 only on the couples path. Both reach A36 on the size comment, then A45 and A09 before the memory.
 - Apply the same action and reaction coverage to every cast member. Keep shot IDs stable even when editing their order.

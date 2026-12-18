@@ -2,6 +2,15 @@
 
 **Archer is the style reference.** Keep the original cast, contemporary clothes and suburban setting. Keep [Alex V2](../art/alex-v2/) as the approved face reference. The [cast sheet](../art/cast-v1.png) and the redesign ideas below are provisional. This is a review of the [opening](01-six-weeks.md), not a new release.
 
+## v0.8 wardrobe and framing
+
+Prefer head-to-toe figures, seated figures with feet visible and wide two-shots. Let the viewer read posture, distance, clothing and setting together. Use inserts when a phone, object or expression would otherwise be illegible. Keep coverage within the shot using bedding, towels, robes or swimwear. The earlier v0.7 analysis below is historical. The [shot list](01-shots.md) takes precedence.
+
+- Alex at home wears a faded charcoal racing tee and plaid shorts. His mall outfit is a cream and green football jersey, loose washed black jeans and red low-tops.
+- Jake wears round glasses, a rust leaf-print camp shirt, white tank and olive pants. The shirt poll compares a pale Oxford and a navy stripe.
+- Vanessa has a blunt bob, hoops, red contrast-trim tank, scarf belt and pale wide jeans. Laura wears sage linen and cat-eye glasses. Richard wears denim and tan work pants.
+- Megan wears coral swimwear, a yellow sundress or an oversized varsity jacket according to the photo. Daniel has a close fade, athletic build, beach sunglasses and teal court uniform. Liv wears a lime halter and white jeans.
+
 ## What the references show
 
 I compared nine illustrated [FX cast portraits](https://www.fxnetworks.com/shows/archer/cast), three production interviews and 55 public Steam screenshots with the game’s [panel sheets](../game/panels/) and [display code](../game/visuals.rpy). Store images are selected publicity material. They show staging possibilities but can't establish how often a game cuts or what happens between frames.

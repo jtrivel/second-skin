@@ -1,6 +1,6 @@
 # Second Skin
 
-[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Cast concept](art/cast-v1.png) · [Download Windows v0.7](https://github.com/jtrivel/second-skin/raw/refs/heads/windows-preview/SecondSkin-0.7-win.zip)
+[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Visual guide](docs/ART_DIRECTION.md) · [Download Windows v0.9](https://github.com/jtrivel/second-skin/raw/refs/heads/windows-preview/SecondSkin-0.9-win.zip)
 
 [LoRA training · separate chat handoff](LORA_TRAINING.md)
 
@@ -16,7 +16,7 @@ The [illustrated opening](game/chapters/six_weeks.rpy) contains all five Sunday�
 
 ### Play the opening
 
-Sign in to GitHub and download the Windows ZIP above. Extract the entire folder and run SecondSkin.exe. Click Start, type a name or accept Alex and press Enter. Click to advance. Use Save and Load at the top right. This version uses separate saves from 0.6 and ends on Monday night. No SDK or image models required.
+Sign in to GitHub and download the Windows ZIP above. Extract the entire folder and run SecondSkin.exe. Click Start game, type a name or accept Alex and press Enter. Click to advance. Press V during dialogue to expand the art and click to return. Start a new game for the revised shots. Use Save and Load at the top right. Esc opens settings for display, transitions and text speed. F toggles full screen. This version uses separate saves from 0.6 and ends on Monday night. No SDK or image models required.
 
 To run from source, open this repository as a project with Ren’Py 8.3.7. See [production notes](docs/01-shots.md) for differences from the planned shots.
 
@@ -37,3 +37,7 @@ Open this repository in Codex and ask “Read STATUS.md and continue Second Skin
 4. Update the handoff and choice ledger in the same commit as the chapter. Tag tested chapter releases so an earlier version can be recovered.
 
 Keep source, approved assets and production notes in this private repository. Keep personal saves, credentials, build outputs and the SDK outside version control.
+
+### Typography
+
+Anton and Lato are bundled with their SIL Open Font Licenses in [game/fonts](game/fonts/).
