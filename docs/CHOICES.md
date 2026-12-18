@@ -1,18 +1,21 @@
 # Choice ledger
 
-No choices implemented. The player names the protagonist (default Alex) and determines his ambitions through play. His starting age, social history and family are fixed. Record each new decision with its scene, possible values, witnesses, later consequences and test cases.
+The opening preview implements three menus. The player names the protagonist (default Alex) and determines his ambitions through play. His starting age, social history and family are fixed. Record each new decision with its scene, possible values, witnesses, later consequences and test cases.
 
 The [studio choices](archive/studio-choices.md) belong to an earlier [unused pitch](archive/01-two-prints.md).
 
-## Friday night draft
+## Friday night preview
 
 | Decision | Possible state | Check on the next scene |
 | --- | --- | --- |
-| Second profile | deleted, muted, replied | Deleted accounts receive nothing. Muted accounts require a manual check. Only a sent reply starts the treadmill conversation. |
-| Edit avatar offline | change, skip, unavailable | Offer only for a retained account. Styling reveals nothing to family or friends. |
+| Friday plans (friday) | party, late, solo | Saturday recalls parking, pie or the taped controller respectively. |
+| Second profile (profile) | original, deleted, muted, replied | The original account can contact Floor Seven directly. Deleted accounts receive nothing. Muted accounts require a manual check. June only receives a job update after replying. |
+| Future idea · Edit avatar offline | change, skip, unavailable | Offer only for a retained account. Styling reveals nothing to family or friends. |
 
-No one offline knows the alias by default. Test all three outcomes after each Friday plan. Keep messaging, styling and disclosure separate.
+No one offline knows the alias by default. Four outcomes follow each of three Friday plans. Keep messaging, styling and disclosure separate.
 
 ## Five hidden stats
+
+Planned for later chapters.
 
 Track curiosity, confidence, femininity (interest in feminine presentation), secrecy and validation seeking. Use them for reactions and internal dialogue. Track concrete decisions and relationship knowledge separately. A high secrecy score cannot make a friend forget a disclosure. A high femininity score cannot authorize a permanent change. No single choice locks a route.

@@ -8,11 +8,15 @@ A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist g
 
 ## Development
 
-We build one chapter at a time. This first revision contains the design notes and a proposed opening. There is no playable build yet.
+We build one chapter at a time. The first [source preview](game/chapters/01_summer.rpy) covers Friday breakfast through Saturday morning. It uses two temporary Alex illustrations. The rest of Chapter 1 is in development.
+
+### Play the opening
+
+Download the repository with Code → Download ZIP and extract it. In Ren’Py 8.3.7 set Preferences → Projects Directory to the folder containing the extracted second-skin-main folder. Refresh, select second-skin-main and choose Launch Project. Press Enter to accept Alex or replace the name. Click to advance. The preview ends after the second breakfast. No model installation is needed.
 
 | Chapter | Age | State | Planning notes |
 | --- | --- | --- | --- |
-| 01 · The Last Summer | 18 | Proposed | [Opening pitch](docs/01-summer.md) |
+| 01 · The Last Summer | 18 | Opening preview | [Opening pitch](docs/01-summer.md) |
 | 02 | 18–19 | Open | Plan the move to university. |
 
 ## Returning to the project

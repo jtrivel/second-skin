@@ -20,3 +20,7 @@ Adopted three flexible routes and five hidden stats. Retired the separate Alpha 
 ## 0.5 · Alex V2
 
 Added eight individual LoRA references and matching captions.
+
+## 0.6 · The Last Summer opening preview
+
+Added a separate LoRA handoff and the first Ren’Py scenes with player naming, Friday plans, an optional second profile and Saturday callbacks. Two Alex reference illustrations stand in for final artwork.

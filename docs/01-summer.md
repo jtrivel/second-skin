@@ -47,3 +47,7 @@ He opens his original profile. Same joke, right down to the period at the end. F
 - Reply as June. The stranger knows only the alias and bio. Later Alex can explain the experiment before things get personal. Let the other person decide whether to continue.
 
 If he keeps the account, offer a later moment with messages switched off. Does he still want to spend twenty minutes getting June’s hair right? Give him room to change his mind. No decision assigns a route.
+
+## Opening preview changes
+
+The [script](../game/chapters/01_summer.rpy) adds an option to stay on the original account. Jake is a working name. Repairing an arcade stick gives the friends a reason to meet on Saturday. At breakfast Alex’s sister notices a smile, without seeing the screen. Next let him joke, confide or ask for privacy. Keep her knowledge specific to the chosen disclosure.

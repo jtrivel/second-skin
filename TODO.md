@@ -9,10 +9,11 @@
 
 ## Chapter 1
 - [x] Prepare Alex V2 LoRA starter images and captions.
-- [ ] Decide whether the profile experiment is optional and write the next morning for each outcome.
-- [ ] Write the summer opening and its first branching decision.
+- [x] Draft an optional profile experiment with four Saturday callbacks.
+- [ ] Write Saturday’s response to the sister and the arcade stick scene.
+- [x] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
-- [ ] Set up the Ren’Py project and implement the first choices.
+- [x] Set up the Ren’Py project and implement the first choices.
 - [ ] Add home backgrounds, ambient sound and a chapter end card.
 - [ ] Run lint and check all drafted paths, rollback, save and reload.
 - [ ] Time a blind playthrough and revise pacing. Record the tested SDK version.
