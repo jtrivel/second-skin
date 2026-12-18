@@ -14,7 +14,7 @@ The player names him (default Alex). He weighs 125 lb. He lives with Mom, Dad an
 
 He’s a little weird. He has opinions, pride, humor, hobbies and real skills. Let him enjoy being himself. He dislikes meeting new people and finds most social interaction unwelcome. He is close to one friend and can spend hours with him, sometimes in comfortable silence. Show the difference between wanting solitude and feeling awkward. Let him stay selective even as his confidence grows. Sometimes he gets the laugh he intended. Give him goals besides dating. The player determines his ambitions.
 
-He starts single with no female friends and no sexual experience. The working backstory gives him one or two short relationships that went no further than a few kisses. He struggled to show interest even when he felt it. Names and exact count are open. Rejection and private worries about his height and anatomy sometimes shake his confidence. He wonders how adult media has shaped his expectations. Treat these as his interpretations. Leave the meaning of his interests open.
+He starts single with no female friends and no sexual experience. He had two brief relationships, three weeks and nearly two months, with little beyond kissing. Megan is his most recent ex. Jake is his one close friend. Rejection and private worries about his height and anatomy sometimes shake his confidence. He wonders how adult media has shaped his expectations. Treat these as his interpretations. Leave the meaning of his interests open.
 
 He remembers his sister dressing him up as a girl as a childhood joke. It felt unfamiliar and memorable. He never pursued it afterward and barely thought about it for years. Keep the memory innocent and let adult Alex interpret it for himself.
 

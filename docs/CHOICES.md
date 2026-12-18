@@ -1,5 +1,7 @@
 # Choice ledger
 
+[Approved rewrite](01-six-weeks.md) · Decision 01 sets Alex’s feelings about inexperience. Decision 02 covers five reactions to Megan’s post. Both await implementation. The Friday ledger below describes the superseded build.
+
 The opening preview implements three menus. The player names the protagonist (default Alex) and determines his ambitions through play. His starting age, social history and family are fixed. Record each new decision with its scene, possible values, witnesses, later consequences and test cases.
 
 The [studio choices](archive/studio-choices.md) belong to an earlier [unused pitch](archive/01-two-prints.md).

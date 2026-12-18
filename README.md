@@ -1,5 +1,7 @@
 # Second Skin
 
+[Approved Monday opening](docs/01-six-weeks.md) · [Cast concept](art/cast-v1.png) · The playable v0.6 preview still contains the earlier story.
+
 [LoRA training · separate chat handoff](LORA_TRAINING.md)
 
 A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist gets to decide who sees which side of him. Years later, the people he met still remember what he told them.

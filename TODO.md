@@ -10,7 +10,8 @@
 ## Chapter 1
 - [x] Prepare Alex V2 LoRA starter images and captions.
 - [x] Draft an optional profile experiment with four Saturday callbacks.
-- [ ] Write Saturday’s response to the sister and the arcade stick scene.
+- [x] Save approved Monday opening and cast concept sheet.
+- [ ] Review Decision 02 outcomes before implementing the rewrite.
 - [x] Write the summer opening and its first branching decision.
 - [ ] Create a reference portrait and a wig variant with identical facial structure.
 - [x] Set up the Ren’Py project and implement the first choices.
