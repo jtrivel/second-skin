@@ -4,7 +4,7 @@
 - [x] Record creator decisions, physical continuity and open questions.
 - [x] Draft a Chapter 1 pitch and choice ledger.
 - [x] Establish Alex’s starting profile, home setting, naming and tone.
-- [ ] Choose his hobby, social circle, opening scene and content boundaries.
+- [ ] Choose his hobby, best friend’s personality, opening scene and content boundaries.
 
 ## Chapter 1
 - [ ] Write the summer opening and its first branching decision.

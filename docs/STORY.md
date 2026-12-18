@@ -12,7 +12,7 @@
 
 The player names him (default Alex). He weighs 125 lb. He lives with Mom, Dad and his sister in a middle-class household over the summer before university. Blend realistic drama, dark comedy and psychological tension.
 
-He’s a little weird. He has opinions, pride, humor, hobbies and real skills. Let him enjoy being himself. He can feel completely at ease with a familiar person and misjudge the timing of a conversation five minutes later. Sometimes he gets the laugh he intended. Give him goals besides dating. The player determines his ambitions.
+He’s a little weird. He has opinions, pride, humor, hobbies and real skills. Let him enjoy being himself. He dislikes meeting new people and finds most social interaction unwelcome. He is close to one friend and can spend hours with him, sometimes in comfortable silence. Show the difference between wanting solitude and feeling awkward. Let him stay selective even as his confidence grows. Sometimes he gets the laugh he intended. Give him goals besides dating. The player determines his ambitions.
 
 He starts with no female friends and no romantic or sexual experience. Rejection and private worries about his height and anatomy sometimes shake his confidence. He wonders how adult media has shaped his expectations. Treat these as his interpretations. Leave the meaning of his interests open.
 

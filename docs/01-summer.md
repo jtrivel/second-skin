@@ -10,6 +10,16 @@ At breakfast Alex has the kitchen drawer on the table. He spent last night fixin
 
 He puts the screwdriver down. “How loud do you want it?”
 
-His phone lights up. A guy he knows has invited him to a graduation party. Alex knows how to get a laugh at this table. He has no idea what to say when he walks into a party alone.
+His phone lights up. His closest friend has sent him a screenshot of a graduation party invite.
 
-Let him ask to arrive with someone, go solo or make plans of his own. Each choice should lead to a scene worth playing. Decide his actual hobby and friend group before scripting. No existing female friend arranges his evening.
+“Want to go?”
+
+“Who’s going?”
+
+“People.”
+
+“Ah. Shame.”
+
+A second message comes in. “I kinda do want to go this time.”
+
+Alex had been looking forward to their usual Friday night. Let him offer to go for an hour, ask his friend to come over afterward or suggest they move their plans to Saturday. Give his friend a say, too. The tension comes from two close friends wanting different evenings.
