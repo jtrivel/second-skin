@@ -11,3 +11,5 @@ Read [Alex’s profile](docs/STORY.md) first. His oddness, humor and competence 
 Next write Alex’s answer and the Saturday game with Jake. Carry forward who knows what. Review the temporary kitchen and desk stills before final art. The three routes remain open. Alex V2 streetwear is approved. Earlier dating history is tentative.
 
 Ren’Py 8.3.7 lint passed. An isolated test copy auto-advanced dialogue and asserted both branch variables across 12 combinations. Manual interface, save/load and rollback testing still pending.
+
+Windows preview packaged with Ren’Py 8.3.7. ZIP integrity passed. Windows launch remains untested.

@@ -24,3 +24,5 @@ Added eight individual LoRA references and matching captions.
 ## 0.6 · The Last Summer opening preview
 
 Added a separate LoRA handoff and the first Ren’Py scenes with player naming, Friday plans, an optional second profile and Saturday callbacks. Two Alex reference illustrations stand in for final artwork.
+
+Packaged the Windows opening preview as SecondSkin-0.6-win.zip.

@@ -26,3 +26,4 @@
 ## Later
 - [ ] Evaluate optional mirror, album and message screens after the first playable chapter.
 - [ ] Map long-term outcomes once the early choices have been playtested.
+- [x] Package Windows opening preview. Full chapter release pending.
