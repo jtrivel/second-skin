@@ -66,3 +66,7 @@ Reworked the gaming exchange, housing email, bedtime comparison and Megan memory
 ## Writing research
 
 Added passage comparisons, disclosure timing, player comments and a draft exercise. Linked the notes in the session handoff. Documentation only.
+
+## Chess and the first week
+
+Revised Scenes 01–05. Alex’s chess history connects the lunch, booth and interview scenes. Deferred the childhood photo. Added bedtime and public bio decisions with conditional callbacks. Recorded the Friday profile idea and weekend plan. Screenplay only.

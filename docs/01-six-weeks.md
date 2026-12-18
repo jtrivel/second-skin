@@ -43,13 +43,25 @@ I'm horny. I open my usual porn site and double-check the volume.
 
 Zero. Good.
 
-Lately I've mostly been watching lesbian porn. Tonight I recognize a woman I like in the first row and tap her video.
+### Decision 01 · What am I in the mood for?
 
-I skip ahead a couple of minutes. The guy steps into frame.
+#### A　Go back to a favorite.
+
+I find the video with the two women on the couch. I've watched enough lesbian porn lately to know exactly where to skip to.
+
+Nailed it. Right down to the second.
+
+#### B　Try something different.
+
+I usually scroll right past the couples. Tonight I recognize a woman I like and tap the preview.
 
 *Holy shit. This guy's got a massive dick.*
 
 *What the fuck would it feel like to have one that big?*
+
+I let the preview run out, then open the video.
+
+---
 
 *The picture fades to black.*
 
@@ -116,7 +128,7 @@ I'm eighteen, I'm still a virgin and yeah, I'd like to get laid.
 
 Right now I mostly want to see what this guy looks like without the sunglasses.
 
-### Decision 01 · Megan’s post
+### Decision 02 · Megan’s post
 
 #### A　Check the guy’s profile
 
@@ -260,9 +272,13 @@ For a second I picture Megan in that guy's jacket again. I'm five seven. When sh
 
 I strip down and turn on the shower.
 
+*If Alex tried something different*
+
 Last night's video pops into my head.
 
 Okay, maybe half that size. I'd be pretty happy with half.
+
+*Either way*
 
 I know my dick's small. Usually the only time I give a shit is when there's a chance somebody else is gonna see it.
 
@@ -282,7 +298,7 @@ I still remember what she wrote back.
 
 Yeah. Fair enough.
 
-### Decision 02 · What got in my head that afternoon?
+### Decision 03 · What got in my head that afternoon?
 
 #### A　I was scared she'd judge my size.
 
@@ -320,7 +336,7 @@ Okay, maybe I should quit washing my face with the same stuff I use on my balls.
 
 I hold it up to the light. There's about a finger's worth left.
 
-### Decision 03 · Vanessa’s moisturizer
+### Decision 04 · Vanessa’s moisturizer
 
 #### A　Try a little.
 
@@ -342,25 +358,25 @@ I put it back and go find a clean shirt.
 
 *Alex finishes getting dressed. Oversized vintage car T-shirt, baggy jeans and sneakers.*
 
-I dig through my desk drawer for the record store gift card Jake gave me for graduation. A folded strip of pictures comes out with it.
+*Alex reaches for his wallet. On the desk beside it, a chessboard sits halfway through a game. A row of first-place trophies lines the shelf above it.*
 
-*Four shots from the summer fair by the old pool. Two kids digging through a costume box. Vanessa pulling a polka-dot dress over her little brother's T-shirt. Alex grinning under a huge floppy hat. In the last shot, nothing but hat.*
+Hang on.
 
-Oh, man. We spent a whole dollar trying to get that stupid hat in the frame.
+*He slides a rook across the board. He tries a reply for Black, puts the pieces back and tries another.*
 
-Vanessa dared me to wear the dress. I remember the little jolt when I saw myself on the screen. For a second I couldn't pick out which kid was me.
+Oh, that's fucking beautiful.
 
-Funny. I'd forgotten we went back in for another strip.
+I've been playing chess since I was a kid. I've won a bunch of national tournaments. And it's taken me two days to figure out how a guy in a three-minute game beat me on Saturday.
 
-I was the one who paid for it.
+I thought he'd hung his rook. Turns out the only way I could've saved the game was to leave the damn thing alone.
 
-*Alex pockets the strip to show Jake and slips the gift card into his wallet.*
+*Alex takes a picture of the position.*
 
 > **Vanessa (outside)**　Alex! Mom's asking if you're coming downstairs or if she should give your food to me!
 
 > **Alex**　I'M COMING!
 
-I grab my wallet and head downstairs.
+I slip the record store gift card Jake got me for graduation into my wallet and head downstairs.
 
 *Fade to black.*
 
@@ -374,7 +390,21 @@ I grab my wallet and head downstairs.
 
 > **Alex**　Thanks, Van.
 
-> **Vanessa**　Tell Dad while he's still here.
+> **Vanessa**　Tell Dad about the lock while he's still here.
+
+*Mom nods toward a stack of empty moving boxes by the back door.*
+
+> **Mom**　Before I forget. Do you want me to pack your trophies?
+
+> **Alex**　For the dorm? Jesus, Mom. How big do you think it is?
+
+> **Mom**　Just the first one, then. The one you slept with.
+
+> **Alex**　I was a kid.
+
+> **Vanessa**　You made us put a seat belt on it.
+
+> **Alex**　You were throwing shit in the back seat. I stand by that.
 
 My mom, Laura, works mornings at a dentist's office. Mondays she has off. That's why we're having an actual meal at noon instead of each of us opening the fridge, looking at the same three things and closing it again.
 
@@ -482,23 +512,51 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Jake**　Get a picture of this one for me? I wanna compare it to the other one.
 
-### 2:11 PM · Outside the pharmacy
+### 2:11 PM · Outside the record store
 
-*Alex tucks the receipt for Vanessa’s moisturizer into his wallet. The photo strip slips out of his pocket. Jake picks it up by the corner.*
+*Alex slides a new record into his shopping bag alongside Vanessa's refill. Jake's leaning against a photo booth, staring at his phone.*
 
-> **Jake**　Dude, is that the fair by the old pool?
+> **Jake**　Hey. How the fuck is this a draw?
 
-> **Alex**　Yeah. How'd you know?
+*On Jake's screen, a lone black king sits in the corner. White has a queen and a king. Black to move.*
 
-> **Jake**　That stupid hat. My grandma's got a picture of me in it on her fridge.
+> **Alex**　You're Black?
 
-*He hands it back. I look at the third picture again.*
+> **Jake**　White. I had him.
 
-> **Alex**　You know what? There's still a booth downstairs by the record store.
+> **Alex**　Okay. You're Black now. Where can you go?
 
-> **Jake**　You paying?
+*Jake's thumb hovers over the screen.*
 
-> **Alex**　You owe me for the shirt pictures.
+> **Jake**　Nowhere. That's why I won.
+
+> **Alex**　Are you in check?
+
+> **Jake**　…Oh, fuck you.
+
+> **Alex**　Me or the guy?
+
+> **Jake**　Both. How do I stop doing that?
+
+*We back up one move. I cover the analysis bar with my thumb. He finds the mate on his second try.*
+
+> **Jake**　How come you never explain it that fast when we're playing?
+
+> **Alex**　I like winning.
+
+*Jake pockets his phone and pulls back the curtain of the booth.*
+
+> **Jake**　Get in. We need a picture of you.
+
+> **Alex**　What for?
+
+> **Jake**　When's the last time somebody took a decent one of you?
+
+> **Alex**　March.
+
+> **Jake**　Without you holding a trophy.
+
+*I get in.*
 
 *Four dollars buys us two strips. Jake leans out of frame on the third flash and leaves me looking straight into the lens, mid-laugh.*
 
@@ -506,7 +564,7 @@ Dad heads back to the van. I check what I've got left in my bank account. I coul
 
 > **Alex**　What's Common Room?
 
-*I tuck the new strip into the sleeve of the record I just bought. The old one goes back in my pocket.*
+*I tuck my strip into the record sleeve. Jake leads the way to the food court.*
 
 ### 2:36 PM · Food court
 
@@ -542,6 +600,12 @@ I can't remember the last time anyone sent me one like it.
 
 On the way home I download Common Room.
 
+*Two texts before I put my phone away.*
+
+> **Alex → Dad**　i'm in for tomorrow if you're buying breakfast
+
+> **Dad**　Deal. In the van at six.
+
 ---
 
 ## Scene 05 · Thin Walls
@@ -556,13 +620,21 @@ On the way home I download Common Room.
 
 > **Alex**　Four times. If I knew how to do it, I wouldn't be calling you.
 
+> **Jake**　Okay. How'd you know what I was stuck on earlier? With the draw?
+
+> **Alex**　I didn't. I asked you to show me a move.
+
+*Jake looks down at his notes.*
+
+> **Jake**　Right. So I could ask what they see on the screen.
+
 > **Jake**　Shit. Okay. Ask me again.
 
 *We go through it twice more. By the end he's talking to me like a human being.*
 
 > **Jake**　Same time tomorrow?
 
-> **Alex**　A little earlier. I'm working with Dad in the morning.
+> **Alex**　Make it eight? I'm working with Dad tomorrow. I'll probably be dead by nine.
 
 > **Jake**　You agreed to that?
 
@@ -592,16 +664,45 @@ I open the college housing page to see if they've finally assigned me a roommate
 
 I grab my phone off the desk and take a picture of the third shot from today's strip. It takes a couple tries to get the glare off it.
 
-I upload it to my profile.
+*The photo loads. For once I don't zoom in to see what's wrong with my face.*
+
+### Decision 05 · What goes in the bio?
+
+#### A　Keep it casual.
 
 > **Alex · 18**<br>
-> Starting college in six weeks. Looking for somebody who'll let me play my music in the car. I'll give you the aux on the way back.
+> I play tournament chess and spend way too much money on records. Anyone know a good place to buy used vinyl near campus?
 
-I set it to public and hit Save.
+I had “national tournaments” in the first draft. If somebody asks, I'll tell them.
+
+#### B　Give somebody an opening.
+
+> **Alex · 18**<br>
+> Teach me your favorite game. Loser buys coffee. Fair warning, if you pick chess I'm getting the expensive one.
+
+I almost take out the coffee part.
+
+Fuck it. That's the whole point.
+
+---
+
+### 10:32 PM · Common Room
+
+I set my profile to public and hit Save.
 
 For about five minutes I scroll through the incoming students group. There's a guy looking for a drummer and a girl selling a mini fridge that apparently has to be picked up tonight.
 
 I check my inbox. Empty.
+
+*If Alex kept it casual*
+
+I find an old thread about record stores. The closest one's two bus rides away. I leave the question up in case somebody knows a better one.
+
+*If Alex gave somebody an opening*
+
+I check what the campus café charges for a large iced mocha. Six fucking dollars. Whoever takes me up on this better pick chess.
+
+*Either way*
 
 I go back to Jake's post. Both shirts are blue.
 

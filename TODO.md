@@ -5,9 +5,13 @@
 - [x] Record creator decisions, physical continuity and open questions.
 - [x] Draft a Chapter 1 pitch and choice ledger.
 - [x] Establish Alex’s starting profile, home setting, naming and tone.
-- [ ] Choose his hobby, best friend’s personality, opening scene and content boundaries.
+- [x] Establish Alex’s national chess wins and the opening friendship with Jake.
+- [ ] Review content boundaries before commissioning art.
 
 ## Chapter 1
+- [x] Revise Monday with five binary choices and plan the first week.
+- [ ] Before final artwork, plan 1920 × 1080 framing and reusable phone screens. Preview remains 1280 × 720.
+- [ ] For the mall stalemate insert, White king f7, White queen g6, Black king h8, Black to move. Rewind White’s queen to g5. Qg7 delivers mate instead.
 - [x] Trace reference game choices and save [research and player feedback](docs/RESEARCH.md).
 - [x] Revisit Scenes 01–02 and save the [writing guide](docs/WRITING_GUIDE.md).
 - [x] Prepare Alex V2 LoRA starter images and captions.
