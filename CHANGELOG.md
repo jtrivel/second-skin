@@ -62,3 +62,7 @@ Simplified how Alex picks the video and cut the rewind and charger business. Kep
 ## Six Weeks and The Mirror
 
 Reworked the gaming exchange, housing email, bedtime comparison and Megan memory. Moved the fair strip to the desk drawer. Added the writing guide. Screenplay and notes only.
+
+## Writing research
+
+Added passage comparisons, disclosure timing, player comments and a draft exercise. Linked the notes in the session handoff. Documentation only.

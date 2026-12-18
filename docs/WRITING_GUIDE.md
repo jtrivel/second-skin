@@ -28,7 +28,7 @@ The proposed turning point is attention on a second profile. Monday ends with on
 
 ## Reference shelf
 
-These are prompts drawn from developer descriptions. No playthroughs have been assessed.
+Read the [research notes](RESEARCH.md) for passage analysis, walkthroughs, player comments and a dialogue exercise. The prompts below came from the original descriptions.
 
 - [Kiran](https://sweetpancakegames.itch.io/kiran-from-best-friend-to-bride) — How can an ordinary college friendship change when expectations shift?
 - [A Promise in Pink](https://veriyerisgames.itch.io/a-promise-in-pink-10) — Which small portrait changes would a familiar character actually notice?

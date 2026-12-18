@@ -8,6 +8,7 @@
 - [ ] Choose his hobby, best friend’s personality, opening scene and content boundaries.
 
 ## Chapter 1
+- [x] Trace reference game choices and save [research and player feedback](docs/RESEARCH.md).
 - [x] Revisit Scenes 01–02 and save the [writing guide](docs/WRITING_GUIDE.md).
 - [x] Prepare Alex V2 LoRA starter images and captions.
 - [x] Draft an optional profile experiment with four Saturday callbacks.

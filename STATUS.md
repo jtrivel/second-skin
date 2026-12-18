@@ -1,5 +1,7 @@
 # Current handoff
 
+**Next chat** — Read the [research](docs/RESEARCH.md) and [voice guide](docs/WRITING_GUIDE.md) with the [draft](docs/01-six-weeks.md). Research complete for this pass. Monday review is pending. Tuesday starts at 5:15 AM with Dad’s job ahead. The second profile’s timing is open. No new screenplay or build in this update. Checked source passages, two walkthroughs and documentation links.
+
 Chapter 1 · Age 18 · Source preview through Saturday breakfast. [LoRA training](LORA_TRAINING.md) is paused separately.
 
 Approved scope — Secret Life, Double Life and Full Transformation share the main story. See [route definitions](docs/STORY.md#three-routes) and [five hidden stats](docs/CHOICES.md#five-hidden-stats). Chapter 1 keeps all three open.

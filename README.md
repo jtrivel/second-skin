@@ -8,6 +8,8 @@ A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist g
 
 **Start here next time → [Current handoff](STATUS.md) · [Chapter tasks](TODO.md) · [Story bible](docs/STORY.md)**
 
+[Writing guide](docs/WRITING_GUIDE.md) · [Research and examples](docs/RESEARCH.md) · [Choice ledger](docs/CHOICES.md)
+
 ## Development
 
 We build one chapter at a time. The first [source preview](game/chapters/01_summer.rpy) covers Friday breakfast through Saturday morning. It uses two temporary Alex illustrations. The rest of Chapter 1 is in development.
