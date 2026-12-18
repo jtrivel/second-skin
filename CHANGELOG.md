@@ -42,3 +42,7 @@ Recorded all five Instagram outcomes and Jake’s pickup plan. No runtime change
 ## Menu scope
 
 Capped story menus at three options. Proposed cutting like and unfollow from the Instagram scene. Checked the three retained branches against the ledger. No runtime changes.
+
+## Chapter 1 reading draft
+
+Combined both Monday scenes, formatted messages and stage directions, and aligned the ledger with three two-option menus. The playable preview is unchanged.

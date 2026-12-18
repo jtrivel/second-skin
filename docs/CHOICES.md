@@ -1,8 +1,14 @@
 # Choice ledger
 
-[Approved rewrite](01-six-weeks.md) · Decision 01 sets Alex’s feelings about inexperience. Decision 02 proposes three reactions to Megan’s post. Both await implementation. The Friday ledger below describes the superseded build.
-Only A reveals Daniel’s profile. Only B reveals Megan still wears the necklace. C closes the app. No branch likes the post or unfollows Megan. Jake knows nothing of the post from this exchange. Every choice leads to the 1 PM pickup plan.
+[Monday screenplay](01-six-weeks.md) · Three decisions in draft, pending implementation.
 
+| Decision | A | B | Continuity |
+| --- | --- | --- | --- |
+| 01 · Megan’s post | Check Daniel’s profile | Close Instagram | Only A reveals Daniel’s details. Jake still plans to pick Alex up at 1 PM. |
+| 02 · The mirror | Fear of judgment | Expectations shaped by porn | Alex reflects privately. Neither branch establishes what Megan thought. |
+| 03 · Moisturizer | Try some | Put it back | Only A suggests buying some at the mall. Neither locks a route. |
+
+## Earlier Friday build · Superseded
 
 The opening preview implements three menus. The player names the protagonist (default Alex) and determines his ambitions through play. His starting age, social history and family are fixed. Record each new decision with its scene, possible values, witnesses, later consequences and test cases.
 
