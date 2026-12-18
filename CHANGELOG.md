@@ -38,3 +38,7 @@ Recorded the style-first LoRA workflow. No game changes.
 ## Scene 01 approved
 
 Recorded all five Instagram outcomes and Jake’s pickup plan. No runtime changes.
+
+## Menu scope
+
+Capped story menus at three options. Proposed cutting like and unfollow from the Instagram scene. Checked the three retained branches against the ledger. No runtime changes.

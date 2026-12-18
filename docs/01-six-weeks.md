@@ -1,6 +1,6 @@
 # The Last Summer · Scene 01 · Six Weeks
 
-Approved through the end of Scene 01. Monday, 11:47 AM. Alex’s bedroom. Use the player's chosen name wherever Alex appears.
+Scene 01 approved. Shorter Decision 02 pending review. Monday, 11:47 AM. Alex’s bedroom. Use the player's chosen name wherever Alex appears.
 
 *Black screen. A phone vibrates against a wooden nightstand. Enter name.*
 
@@ -90,8 +90,6 @@ That's... surprisingly quick.
 
 - Check the guy's profile.
 - Look through Megan's recent pictures.
-- Like the picture and move on.
-- Unfollow her.
 - Close Instagram. I don't need this shit.
 
 ### A — Check the guy's profile
@@ -136,33 +134,7 @@ That was probably the happiest I'd been during our entire relationship.
 
 I wonder if she ever thinks about me.
 
-### C — Like the picture and move on
-
-I double-tap the picture.
-
-Whatever. She looks happy.
-
-Things didn't work out between us, and honestly, I wasn't exactly boyfriend of the year.
-
-She deserved someone who actually wanted to leave the house occasionally.
-
-Still would've been nice if she'd waited a little longer.
-
-### D — Unfollow her
-
-*Unfollow Megan?*
-
-**Confirm.**
-
-There.
-
-I don't hate her. I just don't particularly need weekly updates about how much better her life is going.
-
-Hopefully she doesn't notice.
-
-Actually, why do I care if she notices?
-
-### E — Close Instagram
+### C — Close Instagram
 
 Nope.
 

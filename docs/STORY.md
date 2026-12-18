@@ -1,6 +1,7 @@
 # Story bible
 
 ## Creator decisions
+- Offer two options by default, three at most. Let short reactions rejoin the shared scene and remember only choices that matter later.
 
 - Develop in chapters. Use frequent dialogue and action choices. Skip routine days. No repetitive jobs, map hunts or stat grinding to see the next scene.
 - Start at 18. The protagonist is a white man, about 5′7″ (170 cm), skinny, with black hair and an ordinary masculine appearance. Keep his face recognizable and height consistent. Age him and the people around him as the story advances.
