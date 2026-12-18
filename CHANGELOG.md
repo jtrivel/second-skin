@@ -16,3 +16,7 @@ Revised the tentative dating history and added the profile experiment, three cho
 ## 0.4 · Scope
 
 Adopted three flexible routes and five hidden stats. Retired the separate Alpha route. Set provisional production targets for playtesting.
+
+## 0.5 · Alex V2
+
+Added eight individual LoRA references and matching captions.
