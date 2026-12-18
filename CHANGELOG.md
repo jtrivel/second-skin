@@ -98,3 +98,7 @@ Replaced the five-scene art with 54 distinct illustrated cells. Added four booth
 ## 0.9 · Playable preview
 
 Added an animated main menu and chapter cards, Anton and Lato fonts, thumbnail save slots, display and text preferences and a confirmation dialog. Fixed title screen entry and name input. The Windows build is on windows-preview. Start a new game for the revised opening. No recorded audio or video.
+
+## Windows v0.9 review
+
+Paused download instructions after a Defender detection. [Static comparison and fresh rebuild results](docs/WINDOWS_REVIEW.md). No binary changes.

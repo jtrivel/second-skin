@@ -1,6 +1,6 @@
 # Second Skin
 
-[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Visual guide](docs/ART_DIRECTION.md) · [Download Windows v0.9](https://github.com/jtrivel/second-skin/raw/refs/heads/windows-preview/SecondSkin-0.9-win.zip)
+[Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Visual guide](docs/ART_DIRECTION.md)
 
 [LoRA training · separate chat handoff](LORA_TRAINING.md)
 
@@ -14,11 +14,9 @@ A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist g
 
 The [illustrated opening](game/chapters/six_weeks.rpy) contains all five Sunday–Monday scenes and five decisions. This 18+ preview uses candid language and non-explicit artwork. The earlier Friday prototype is archived in the source tree.
 
-### Play the opening
+### Windows release on hold
 
-Sign in to GitHub and download the Windows ZIP above. Extract the entire folder and run SecondSkin.exe. Click Start game, type a name or accept Alex and press Enter. Click to advance. Press V during dialogue to expand the art and click to return. Start a new game for the revised shots. Use Save and Load at the top right. Esc opens settings for display, transitions and text speed. F toggles full screen. This version uses separate saves from 0.6 and ends on Monday night. No SDK or image models required.
-
-To run from source, open this repository as a project with Ren’Py 8.3.7. See [production notes](docs/01-shots.md) for differences from the planned shots.
+Microsoft Defender blocked the v0.9 ZIP. Leave it removed and keep protection enabled. See the [security review](docs/WINDOWS_REVIEW.md) for evidence and remaining checks.
 
 | Chapter | Age | State | Planning notes |
 | --- | --- | --- | --- |

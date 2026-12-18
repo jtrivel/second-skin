@@ -1,5 +1,7 @@
 # Production checklist
 
+- [ ] Resolve the [Windows detection](docs/WINDOWS_REVIEW.md) before recommending a download.
+
 ## Art revision
 - [x] [Compare Archer and visual novel staging with v0.7](docs/ART_DIRECTION.md).
 - [x] Replace opening artwork, separate mirror poses, fix kitchen reactions and keep outfits consistent through the mall and booth.

@@ -1,5 +1,7 @@
 # Current handoff
 
+**Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
+
 **Art handoff** — Windows v0.9 replaces the v0.7 art throughout the five-scene opening. See [wardrobe and staging](docs/ART_DIRECTION.md) and [shot coverage](docs/01-shots.md). Current designs are for review. The creator prefers full-body shots and wide two-shots with scene-specific clothes. Keep the approved Alex V2 face. Next art task is feedback on the new cast, wardrobe and poses. Remaining issues include shoe and prop continuity and limited resolution when enlarged.
 
 **Next chat** — Read the [screenplay](docs/01-six-weeks.md), [story bible and first week](docs/STORY.md), [ledger](docs/CHOICES.md), [research](docs/RESEARCH.md) and [voice guide](docs/WRITING_GUIDE.md). Sunday night through Monday is revised. Five scenes, five binary decisions. Checked all 32 text paths and navigation links. The old Friday v0.6 preview is separate. Windows v0.9 is on windows-preview. Ren’Py 8.3.7 lint, accelerated all-A and all-B walkthroughs in Linux and ZIP integrity checks completed. Tested menu, name entry, expanded picture, save and load on Linux. Windows launch untested.
