@@ -15,3 +15,5 @@ Read [Alex’s profile](docs/STORY.md) first. His oddness, humor and competence 
 [Cast V1](art/cast-v1.png) is a proposal for Vanessa (older sister), Jake (best friend), Laura (mother), Richard (father) and Megan (ex). Alex V2 remains approved.
 
 Art workstream · Style-first plan saved. Checkpoint remains unverified. No training performed.
+
+[Shot list](docs/01-shots.md) · Visual cues now cover Scenes 01–05. Checked still references on all 32 paths. The ranked joke now pays off at the mall. Keep cues in future drafts. Art, video and runtime integration remain pending.
