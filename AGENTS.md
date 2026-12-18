@@ -1,5 +1,7 @@
 # Continuing Second Skin
 
+For visual work read [the Archer style and shot review](docs/ART_DIRECTION.md) first. Keep the approved Alex V2 face and starting build. Check identity, expression and posture across the whole cast.
+
 ## Visual storytelling applies to every character and viewpoint
 
 Write the visual sequence alongside the dialogue. For every scene, including scenes without Alex, show who is present, what the viewpoint character sees, what happens, who reacts and what changes afterward. Give a visible action, body detail, photo or message its own cue when a line depends on it. Apply this equally to everyday scenes and intimate scenes between adults. Preserve the agreed adult tone. Avoid replacing the central action with a reaction shot or an early fade. Track what each participant can see and what remains private.

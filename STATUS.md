@@ -1,5 +1,7 @@
 # Current handoff
 
+**Art handoff** — [Visual research and v0.7 review](docs/ART_DIRECTION.md) complete. Compared source panels, script and crop mappings with FX and VN examples. Next art step on request is a four-scene test before a batch. Supporting designs and full-height layout are proposals. No art or runtime changes.
+
 **Next chat** — Read the [screenplay](docs/01-six-weeks.md), [story bible and first week](docs/STORY.md), [ledger](docs/CHOICES.md), [research](docs/RESEARCH.md) and [voice guide](docs/WRITING_GUIDE.md). Sunday night through Monday is revised. Five scenes, five binary decisions. Checked all 32 text paths and navigation links. The old Friday v0.6 preview is separate. Windows v0.7 is on windows-preview. Ren’Py 8.3.7 lint, accelerated all-A and all-B walkthroughs in Linux and ZIP integrity checks completed. Windows launch untested.
 
 Alex is 18, has played chess since childhood and has won many national tournaments. Monday’s only photo strip comes from the mall. Save the childhood photo for another day. He has only his own public profile. His bio depends on Decision 05.

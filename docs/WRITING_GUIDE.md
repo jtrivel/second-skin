@@ -1,5 +1,7 @@
 # Writing Second Skin
 
+Use the [Archer visual guide](ART_DIRECTION.md) when directing each character’s actions, expressions and framing.
+
 Use the [story bible](STORY.md) for established facts and the [choice ledger](CHOICES.md) for who knows what. The [Monday draft](01-six-weeks.md) is the current opening.
 
 ## Alex at eighteen

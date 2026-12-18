@@ -1,5 +1,9 @@
 # Production checklist
 
+## Art revision
+- [x] [Compare Archer and visual novel staging with v0.7](docs/ART_DIRECTION.md).
+- [ ] On request, test the relaxed mirror, beach post, kitchen reaction and chess exchange. Review likeness and dialogue clearance before more renders.
+
 ## Foundation
 - [x] Narrow scope to three routes and five hidden stats.
 - [x] Record creator decisions, physical continuity and open questions.
