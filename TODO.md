@@ -1,5 +1,7 @@
 # Production checklist
 
+- [x] Create [Vanessa A, B and C](art/design/vanessa/).
+- [ ] Choose Vanessa’s face and hair before making the turnaround.
 - [x] Approve [Alex outfits 01–12](art/design/alex/).
 - [x] Generate and caption six individual Alex MIX test images.
 - [x] Add Alex 007 and five more expression studies with captions.

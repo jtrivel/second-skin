@@ -126,3 +126,5 @@ Restored the original Alex 014–018 images and their detailed backgrounds. Upda
 Added the Alex height sheet, reviewed 001–018 and revised 009, 012 and 015.
 
 Added Alex 019–036, matching captions, a second overview and downloads for the new batch and full set.
+
+Added [Vanessa’s approved profile and three design options](art/design/vanessa/) for review.
