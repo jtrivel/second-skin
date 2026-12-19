@@ -18,7 +18,7 @@ The creator approved A for her face and hair. Keep the long dark layers, arched 
 
 Use the barefoot reference for scale. Keep all design sheets outside the LoRA training folder.
 
-## Wardrobe · For review
+## Wardrobe · Approved
 
 ### Everyday
 

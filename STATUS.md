@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — Vanessa A and her proportions are approved. Review [outfits 01–12](art/design/vanessa/#wardrobe--for-review) before creating individual LoRA images.
+**Current art task** — Vanessa A, proportions and all 12 outfits approved. [Vanessa gallery](art/vanessa/) includes 001–012. Next are portraits 013–024 and actions 025–036. No weights trained.
 
 **Alex** — The creator liked Alex 001–006. Review [007–036](art/alex-mix/) against MIX and the [height reference](art/design/alex/BODY.png) before training. The proportions in 009, 012 and 015 have been revised. All 36 PNGs have matching captions. No weights trained.
 

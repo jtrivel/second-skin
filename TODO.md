@@ -3,7 +3,7 @@
 - [x] Create [Vanessa A, B and C](art/design/vanessa/).
 - [x] Select Vanessa A and create her three-view reference.
 - [x] Approve Vanessa’s proportions and design 12 outfits.
-- [ ] Select [Vanessa’s outfits](art/design/vanessa/) for individual LoRA images.
+- [x] Select [Vanessa’s outfits](art/design/vanessa/) for individual LoRA images.
 - [x] Approve [Alex outfits 01–12](art/design/alex/).
 - [x] Generate and caption six individual Alex MIX test images.
 - [x] Add Alex 007 and five more expression studies with captions.
