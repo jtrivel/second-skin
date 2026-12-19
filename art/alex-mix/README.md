@@ -1,6 +1,12 @@
-# Alex MIX · LoRA pilot
+# Alex MIX · Gallery 001–018
 
-Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each file in [pilot](pilot/) has one matching PNG or UTF-8 caption. The creator liked 001–006. Images 007–018 are pending review. No weights have been trained.
+[Open the numbered overview](gallery-001-018.jpg) · [Download all 18 PNGs and 18 captions](https://github.com/jtrivel/second-skin/raw/refs/heads/alex-001-018-download/Alex-001-018.zip)
+
+[![Alex 001–018 in numerical order](gallery-001-018.jpg)](gallery-001-018.jpg)
+
+## Originals and captions
+
+Choose an image number below to open the full-resolution PNG. Images 014–018 use the restored backgrounds.
 
 | Image | Outfit | Framing | Text |
 | --- | --- | --- | --- |
@@ -25,59 +31,8 @@ Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each 
 
 The café portrait faces right. 007 adds a left three-quarter view. The walking pose turns left and the chess study supplies a seated left profile. Use the chess image for posture and expression only, as the board grid is stylized. The two hoodie poses conceal shoulder width. Use 012 to check his full-length silhouette in a light tee.
 
-![Alex 1](pilot/alex_001.png)
-![Alex 2](pilot/alex_002.png)
-![Alex 3](pilot/alex_003.png)
-![Alex 4](pilot/alex_004.png)
-![Alex 5](pilot/alex_005.png)
-![Alex 6](pilot/alex_006.png)
+## Related references
 
-![Alex 7](pilot/alex_007.png)
+[MIX and wardrobe sheets](../design/alex/) · [Earlier V2 set](../alex-v2/) · [Training plan](../../LORA_TRAINING.md)
 
-## Expressions 008–012
-
-### 008 · Embarrassed by the lockers
-
-![Embarrassed by the lockers](pilot/alex_008.png)
-
-### 009 · Nervous wait at the door
-
-![Nervous wait at the door](pilot/alex_009.png)
-
-### 010 · Frustrated while gaming
-
-![Frustrated while gaming](pilot/alex_010.png)
-
-### 011 · Exhausted on the sofa
-
-![Exhausted on the sofa](pilot/alex_011.png)
-
-### 012 · Laughing outside a record shop
-
-![Laughing outside a record shop](pilot/alex_012.png)
-
-## Full-body references 013–018
-
-### 013 · Front studio view
-
-![Front studio view](pilot/alex_013.png)
-
-### 014 · Left profile at a crossing
-
-![Left profile at a crossing](pilot/alex_014.png)
-
-### 015 · Reaching for a record
-
-![Reaching for a record](pilot/alex_015.png)
-
-### 016 · Front view at the pool
-
-![Front view at the pool](pilot/alex_016.png)
-
-### 017 · Right profile in motion
-
-![Right profile in motion](pilot/alex_017.png)
-
-### 018 · Back view on the dock
-
-![Back view on the dock](pilot/alex_018.png)
+The creator liked 001–006. Images 007–018 await review. No weights have been trained.

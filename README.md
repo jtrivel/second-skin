@@ -2,7 +2,7 @@
 
 [Read Chapter 1 · Scenes 01–05](docs/01-six-weeks.md) · [Visual guide](docs/ART_DIRECTION.md)
 
-[LoRA training · separate chat handoff](LORA_TRAINING.md)
+[Alex gallery · 001–018](art/alex-mix/) · [LoRA training · separate chat handoff](LORA_TRAINING.md)
 
 A choice-driven Ren’Py visual novel for adults. At eighteen, the protagonist gets to decide who sees which side of him. Years later, the people he met still remember what he told them.
 
