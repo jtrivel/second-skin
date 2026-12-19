@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — All [12 Alex outfits](art/design/alex/) approved. Reviewed the eight older singles. Next are the [six proposed pose and expression tests](LORA_TRAINING.md) on request. No new images or training yet.
+**Current art task** — [Six Alex MIX candidates](art/alex-mix/) ready for review. Verified six distinct PNGs and six UTF-8 captions. All 12 outfits approved. Next check likeness before expanding. No weights trained.
 
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 

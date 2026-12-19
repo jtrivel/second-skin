@@ -112,3 +112,5 @@ Added [Alex MIX](art/design/alex/MIX.png) for review alongside A, B and C.
 Added twelve [wardrobe proposals](art/design/alex/) across streetwear, Pinterest and casual gamer looks. Retired the original MIX clothing.
 
 Approved all twelve Alex outfits and documented the first six proposed LoRA image tests after reviewing the eight V2 references.
+
+Added [six individual Alex MIX images](art/alex-mix/) with matching captions for review. Kept the earlier V2 starter set separate.

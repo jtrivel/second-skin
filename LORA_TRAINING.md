@@ -6,12 +6,12 @@ All [12 numbered outfits](art/design/alex/) are approved. Use MIX for face and b
 
 The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, surprise and skepticism. Only one clearly shows Alex from head to toe, and two use the retired racing tee. Keep them separate for review against MIX.
 
-### First six tests
+### [First six tests](art/alex-mix/) · Generated for review
 
 | Outfit | Framing | Action and expression |
 | --- | --- | --- |
 | 01 | Front portrait | Relaxed neutral gaze in window light |
-| 03 | Left three-quarter portrait | Suppressing a laugh, one cheek raised |
+| 03 | Right three-quarter portrait | Crooked smile and raised brow |
 | 05 | Right profile | Listening with a raised brow |
 | 02 | Full body from the side | Walking, turning to look back |
 | 09 | Seated head to toe | Leaning toward a chessboard in concentration |
@@ -19,7 +19,7 @@ The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, s
 
 Check jaw, nose, brows, hooked forelock and narrow frame before expanding. Aim for roughly 30–38 distinct usable singles in total. Mix in both profiles, high and low views, annoyance, embarrassment, genuine laughter, reaching and bending. Repeat clothes across different actions so a hoodie does not always mean sitting. Reserve unseen combinations for evaluation. Drop near duplicates and inconsistent faces even if that leaves fewer images.
 
-No new singles or weights yet. Identify the checkpoint before choosing training settings.
+Six captioned singles are in the pilot folder. No weights trained. Identify the checkpoint before choosing training settings.
 
 ## Start another chat
 

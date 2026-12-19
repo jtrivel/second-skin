@@ -1,7 +1,8 @@
 # Production checklist
 
 - [x] Approve [Alex outfits 01–12](art/design/alex/).
-- [ ] Review the first six solo pose and expression tests against MIX before expanding the set.
+- [x] Generate and caption six individual Alex MIX test images.
+- [ ] Review [pilot likeness](art/alex-mix/) before expanding.
 
 - [ ] Resolve the [Windows detection](docs/WINDOWS_REVIEW.md) before recommending a download.
 
