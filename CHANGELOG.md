@@ -114,3 +114,5 @@ Added twelve [wardrobe proposals](art/design/alex/) across streetwear, Pinterest
 Approved all twelve Alex outfits and documented the first six proposed LoRA image tests after reviewing the eight V2 references.
 
 Added [six individual Alex MIX images](art/alex-mix/) with matching captions for review. Kept the earlier V2 starter set separate.
+
+Added Alex 007, a left-facing expression study with a matching caption.

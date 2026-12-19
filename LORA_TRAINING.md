@@ -19,7 +19,7 @@ The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, s
 
 Check jaw, nose, brows, hooked forelock and narrow frame before expanding. Aim for roughly 30–38 distinct usable singles in total. Mix in both profiles, high and low views, annoyance, embarrassment, genuine laughter, reaching and bending. Repeat clothes across different actions so a hoodie does not always mean sitting. Reserve unseen combinations for evaluation. Drop near duplicates and inconsistent faces even if that leaves fewer images.
 
-Six captioned singles are in the pilot folder. No weights trained. Identify the checkpoint before choosing training settings.
+Seven captioned singles are in the pilot folder. The extra left-facing portrait, 007, shows closed eyes, a lifted chin and parted lips. No weights trained.
 
 ## Start another chat
 

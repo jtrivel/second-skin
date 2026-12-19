@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — [Six Alex MIX candidates](art/alex-mix/) ready for review. Verified six distinct PNGs and six UTF-8 captions. All 12 outfits approved. Next check likeness before expanding. No weights trained.
+**Current art task** — Creator liked 001–006. [Alex 007](art/alex-mix/pilot/alex_007.png) awaits review. Seven PNG and caption pairs verified. No weights trained.
 
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 
