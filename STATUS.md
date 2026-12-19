@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — [Alex A, B and C](art/design/alex/) await selection. V2 remains the prior reference. Design sheets only. No game or training changes.
+**Current art task** — [Alex MIX](art/design/alex/MIX.png) is the current proposal pending review. A’s face and hair, B’s slim build, all three outfits. No game or training changes.
 
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 

@@ -2,6 +2,12 @@
 
 **Design review only.** Keep these multi-view sheets outside training folders. The creator may combine face, build and wardrobe across options. [Alex V2](../../alex-v2/) remains the earlier face reference until the creator selects the new design.
 
+## MIX · Current proposal
+
+![Alex with three everyday outfits](MIX.png)
+
+Use A for the face and swept black waves, B for the slight build and all three outfits for variety. Keep the hooked forelock, straight brows and slim jaw consistent across wardrobe changes. Pending creator review. Test a new camera angle and expression before preparing training singles.
+
 ## Phase 1 · Shared style
 
 Use the Archer-inspired Western cartoon direction from the [art guide](../../../docs/ART_DIRECTION.md). Give each character an original silhouette. Use crisp outer contours, lighter interior lines, flat color and restrained hard-edged shadows. Keep the eyes and hands expressive. On model sheets use ivory, a common floor line, eye-level views and even light. For story scenes keep the full figure visible whenever practical.
@@ -24,4 +30,4 @@ Sharper cheeks, pronounced bridge, parted hair and a cheek mole. The open oversh
 
 ## Next review
 
-Select a face and build, then test the combination in a new pose and different outfit before preparing individual captioned images. Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.
+Review MIX, then test the combination in a new pose and different outfit before preparing individual captioned images. Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.

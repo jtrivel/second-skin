@@ -106,3 +106,5 @@ Paused download instructions after a Defender detection. [Static comparison and 
 ## Alex design review
 
 Added three alternative model sheets and a shared style brief. The existing game and training set remain unchanged.
+
+Added [Alex MIX](art/design/alex/MIX.png) for review alongside A, B and C.
