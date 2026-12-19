@@ -1,6 +1,8 @@
 # Current handoff
 
-**Current art task** — Megan A, three-view proportions and 12 outfits approved. [Megan 001–036](art/megan/) ready for final review before training. Checked the numbered sheets, distinct decoded PNGs, caption pairs and archive contents. No Megan weights trained. Jake is next in the cast queue.
+**Current art task** — Choose [Jake A, B or C](art/design/jake/). Portraits and full figures checked against the wardrobe notes. Height is open. Next is a three-view reference.
+
+**Megan** — Megan A, three-view proportions and 12 outfits approved. [Megan 001–036](art/megan/) ready for final review before training. Checked the numbered sheets, distinct decoded PNGs, caption pairs and archive contents. No Megan weights trained.
 
 **Vanessa** — Review [Vanessa 001–036](art/vanessa/) for likeness and scale, especially 008.
 

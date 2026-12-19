@@ -140,3 +140,7 @@ Added 36 PNGs with paired captions, numbered galleries and ZIP downloads. Revise
 ## Megan · Design A
 
 Recorded approval of Megan A, her proportions and 12 outfits. Added individual images 001–036 with captions, numbered galleries and downloads. The gameplay build is unchanged.
+
+## Jake · Design proposals
+
+Added three portrait and full-body options for review. No selection yet.
