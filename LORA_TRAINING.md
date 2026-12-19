@@ -55,4 +55,4 @@ The existing Archer LoRA may be a poor match. No controlled comparison has confi
 4. Train SecondSkin_Alex separately against the same verified base. Compare base, style only, character only and both together with identical prompts and seeds. Adjust one strength at a time.
 5. If the combination works, prioritize Vanessa and Megan, then Laura, Jake and Richard as needed. Confirm each design before generating its dataset. No supporting character weights exist yet.
 
-Draw backgrounds and characters in the same Archer-inspired cel style. Use crisp outlines, flat color shapes and angular shadows for scenery and props. Avoid photographic textures, lens blur and realistic water reflections. See Alex 014–018 for examples.
+Keep the cel-shaded characters against detailed backgrounds with natural lighting, texture and depth. Use the restored Alex 014–018 as references. Avoid flattening the scenery into poster shapes.

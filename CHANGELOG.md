@@ -120,3 +120,5 @@ Added Alex 007, a left-facing expression study with a matching caption.
 Added [Alex 008–012](art/alex-mix/) with individual captions and a gallery for expression review.
 
 Added six captioned Alex full-body studies (013–018) and documented the illustrated background direction.
+
+Restored the original Alex 014–018 images and their detailed backgrounds. Updated captions and the art direction.

@@ -80,4 +80,4 @@ At 18 he's 5′7″ (170 cm), 125 lb (57 kg). Keep adult proportions. Establish 
 3. For stable angles, [Ren’Py layered images](https://www.renpy.org/doc/html/layeredimage.html) can group mutually exclusive expressions. Pair lids, brows and mouth into authored reactions. Redraw when posture, camera angle or contact changes.
 4. Check the contact sheet for accidental twins and repeated smiles. Inspect both phone choices, both profile paths and the final profile callback in game. Leave the current build and training set untouched pending approval of the tests.
 
-Draw backgrounds and characters in the same Archer-inspired cel style. Use crisp outlines, flat color shapes and angular shadows for scenery and props. Avoid photographic textures, lens blur and realistic water reflections. See Alex 014–018 for examples.
+Keep the cel-shaded characters against detailed backgrounds with natural lighting, texture and depth. Use the restored Alex 014–018 as references. Avoid flattening the scenery into poster shapes.
