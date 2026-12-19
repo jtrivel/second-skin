@@ -130,3 +130,5 @@ Added Alex 019–036, matching captions, a second overview and downloads for the
 Added [Vanessa’s approved profile and three design options](art/design/vanessa/) for review.
 
 Selected Vanessa A and added her barefoot three-view reference for review.
+
+Approved Vanessa’s proportions and added [12 wardrobe options](art/design/vanessa/) for review.

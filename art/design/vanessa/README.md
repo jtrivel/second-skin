@@ -12,8 +12,37 @@ She’s sociable, confident and quick with a sarcastic comeback. She bosses Alex
 
 The creator approved A for her face and hair. Keep the long dark layers, arched brows, winged liner and gold hoops. B and C are earlier alternatives.
 
-## Height and build · For review
+## Height and build · Approved
 
 ![Vanessa front, side and rear at 168 cm](BODY.png)
 
-Use the barefoot reference for scale. Keep both sheets outside the LoRA training folder. Next up are 12 outfit options.
+Use the barefoot reference for scale. Keep all design sheets outside the LoRA training folder.
+
+## Wardrobe · For review
+
+### Everyday
+
+![Vanessa outfits 01–04](01-04.png)
+
+- **01** Red tank, scarf belt, wide pale jeans and red sandals.
+- **02** Green varsity jacket, ivory tank, bike shorts and green sneakers.
+- **03** Yellow cardigan, denim midi skirt, leather bag and western boots.
+- **04** Striped rugby shirt, cargo trousers, red headphones and sneakers.
+
+### Going out
+
+![Vanessa outfits 05–08](05-08.png)
+
+- **05** Leather jacket, burgundy top, plaid skirt and combat boots.
+- **06** Emerald satin dress, gold heels and clutch.
+- **07** Ivory waistcoat, chocolate trousers, leopard bag and pointed pumps.
+- **08** Red one-shoulder dress, black heels and chain bag.
+
+### Off duty
+
+![Vanessa outfits 09–12](09-12.png)
+
+- **09** Burgundy gym set, high ponytail and running shoes.
+- **10** Blue striped pajamas and cream slippers.
+- **11** Rose bathrobe and towel wrap for Chapter 1.
+- **12** Teal bikini, sunglasses, woven tote and sandals.
