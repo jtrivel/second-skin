@@ -2,7 +2,7 @@
 
 ## Alex · Individual image plan
 
-All [12 numbered outfits](art/design/alex/) are approved. Use MIX for face and build continuity. Keep the sheets outside the training data. Each training example gets one solo image and a matching text file beginning with `ssknalex`. Caption the visible clothing, pose, expression, camera angle, setting and light. Outfit numbers are internal references only.
+All [12 numbered outfits](art/design/alex/) are approved. Use MIX for his face and the [three-view sheet](art/design/alex/BODY.png) for build and scale. Keep the sheets outside the training data. Each training example gets one solo image and a matching text file beginning with `ssknalex`. Caption the visible clothing, pose, expression, camera angle, setting and light. Outfit numbers are internal references only.
 
 The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, surprise and skepticism. Only one clearly shows Alex from head to toe, and two use the retired racing tee. Keep them separate for review against MIX.
 

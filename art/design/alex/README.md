@@ -1,6 +1,10 @@
 # Second Skin · Alex at 18
 
-**Design review only.** Keep these multi-view sheets outside training folders. The creator may combine face, build and wardrobe across options. [Alex V2](../../alex-v2/) remains the earlier face reference until the creator selects the new design.
+## Body reference at 18
+
+![Alex front, left profile and back at 170 cm](BODY.png)
+
+Use [MIX](MIX.png) for the face. Match the barefoot stance here for his 5′7″ (170 cm), 125 lb (57 kg) build. Compare shoulders, waistband and knees at the same scale. Measure from soles to crown, allowing for hair, shoes and posture. Keep the sheets outside training folders.
 
 ## Approved wardrobe · 01–12
 

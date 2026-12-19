@@ -122,3 +122,5 @@ Added [Alex 008–012](art/alex-mix/) with individual captions and a gallery for
 Added six captioned Alex full-body studies (013–018) and documented the illustrated background direction.
 
 Restored the original Alex 014–018 images and their detailed backgrounds. Updated captions and the art direction.
+
+Added the Alex height sheet, reviewed 001–018 and revised 009, 012 and 015.

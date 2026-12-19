@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — The creator liked Alex 001–006. Review [007–018](art/alex-mix/) against MIX before expanding. All eighteen PNGs have matching captions. No weights trained.
+**Current art task** — The creator liked Alex 001–006. Review [007–018](art/alex-mix/) against MIX and the [height reference](art/design/alex/BODY.png) before expanding. The proportions in 009, 012 and 015 have been revised. All eighteen PNGs have matching captions. No weights trained.
 
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 

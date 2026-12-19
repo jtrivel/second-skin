@@ -31,6 +31,20 @@ Choose an image number below to open the full-resolution PNG. Images 014–018 u
 
 The café portrait faces right. 007 adds a left three-quarter view. The walking pose turns left and the chess study supplies a seated left profile. Use the chess image for posture and expression only, as the board grid is stylized. The two hoodie poses conceal shoulder width. Use 012 to check his full-length silhouette in a light tee.
 
+## Proportion review
+
+Use the [front, side and back reference](../design/alex/BODY.png) for Alex at 18. The sheet stays outside the training set.
+
+| Images | Review |
+| --- | --- |
+| 001–003, 007–008, 010 | Cropped views show identity and expression. Height cannot be assessed. |
+| 005, 011 | Sitting and slouching shorten the visible torso. Keep for posture. |
+| 004, 006, 017 | Stride and bent knees affect apparent height. Keep for movement and stance. |
+| 013, 014, 016, 018 | Retain as standing comparisons. Check shoulder width in 016 and 018 without jacket bulk. |
+| 009 | Revised the figure relative to the doorway and handle. |
+| 012 | Revised the head and leg proportions in the laughing pose. |
+| 015 | Revised the reach to show raised heels at the top shelf. |
+
 ## Related references
 
 [MIX and wardrobe sheets](../design/alex/) · [Earlier V2 set](../alex-v2/) · [Training plan](../../LORA_TRAINING.md)
