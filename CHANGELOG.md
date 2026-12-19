@@ -124,3 +124,5 @@ Added six captioned Alex full-body studies (013–018) and documented the illust
 Restored the original Alex 014–018 images and their detailed backgrounds. Updated captions and the art direction.
 
 Added the Alex height sheet, reviewed 001–018 and revised 009, 012 and 015.
+
+Added Alex 019–036, matching captions, a second overview and downloads for the new batch and full set.

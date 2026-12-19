@@ -4,7 +4,8 @@
 - [x] Generate and caption six individual Alex MIX test images.
 - [x] Add Alex 007 and five more expression studies with captions.
 - [x] Caption six full-body references, 013–018.
-- [ ] Review [Alex 007–018](art/alex-mix/) for likeness and expression before expanding.
+- [x] Generate, caption and index 019–036.
+- [ ] Review [Alex 007–036](art/alex-mix/) for likeness and expression before training.
 
 - [ ] Resolve the [Windows detection](docs/WINDOWS_REVIEW.md) before recommending a download.
 

@@ -19,7 +19,7 @@ The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, s
 
 Check jaw, nose, brows, hooked forelock and narrow frame before expanding. Aim for roughly 30–38 distinct usable singles in total. Mix in both profiles, high and low views, annoyance, embarrassment, genuine laughter, reaching and bending. Repeat clothes across different actions so a hoodie does not always mean sitting. Reserve unseen combinations for evaluation. Drop near duplicates and inconsistent faces even if that leaves fewer images.
 
-The [pilot folder](art/alex-mix/) has eighteen captioned candidates toward a working target of 36. Compare 013 and 016 for clothed and swimwear proportions. Use 014–015 and 017–018 for profile, reaching, walking and rear views. Images 008–012 cover embarrassment, nervous anticipation, frustration, exhaustion and laughter. The extra left-facing portrait, 007, shows closed eyes, a lifted chin and parted lips. No weights trained.
+The [pilot folder](art/alex-mix/) has 36 captioned candidates. Compare 013 and 016 for clothed and swimwear proportions. Use 014–015 and 017–018 for profile, reaching, walking and rear views. Images 008–012 cover embarrassment, nervous anticipation, frustration, exhaustion and laughter. The extra left-facing portrait, 007, shows closed eyes, a lifted chin and parted lips. No weights trained.
 
 ## Start another chat
 
@@ -56,3 +56,9 @@ The existing Archer LoRA may be a poor match. No controlled comparison has confi
 5. If the combination works, prioritize Vanessa and Megan, then Laura, Jake and Richard as needed. Confirm each design before generating its dataset. No supporting character weights exist yet.
 
 Keep the cel-shaded characters against detailed backgrounds with natural lighting, texture and depth. Use the restored Alex 014–018 as references. Avoid flattening the scenery into poster shapes.
+
+### Review for 019–036
+
+The second [gallery sheet](art/alex-mix/gallery-019-036.jpg) groups poses in 019–024, changes of viewpoint in 025–028, expressions in 029–033 and night lighting in 034–036. Use 027 for pose review. The diagonal view makes the legs look long. Compare standing proportions with BODY. In 030 and 035, a small background figure faces away. Alex is the only prominent face. Review these before training if you want strictly single-person frames.
+
+The full 001–036 ZIP includes the new batch. Extract just one copy of each pair to avoid overweighting 019–036.
