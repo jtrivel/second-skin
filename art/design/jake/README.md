@@ -8,4 +8,10 @@ Alex’s closest friend wears round glasses and has fuller cheeks and a short ch
 - **B** has auburn hair, freckles and a broad laugh. He wears the pale Oxford.
 - **C** has center-parted dark hair and a skeptical glance over his glasses. He wears the navy stripe.
 
-The face, build and height are open. Once selected, compare Jake to Alex on a common ground line before designing the wardrobe. Keep this comparison outside the training data.
+## Selected design
+
+Use C for Jake’s appearance and A for his playful, sarcastic, approachable personality. Keep the center part, tortoiseshell frames and short chin. The sideways smirk is how he tips Alex off that a joke is coming.
+
+![Jake from three angles, smirking and laughing](BODY.png)
+
+The sheet uses a proposed height of 5′10″ (178 cm), three inches taller than Alex. Confirm the scale and build before wardrobe production. Keep both sheets outside the training set.

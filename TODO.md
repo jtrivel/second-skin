@@ -4,7 +4,8 @@
 - [x] Generate and caption [Megan 001–036](art/megan/).
 - [ ] Review Megan’s likeness and scale before training.
 - [x] Develop [Jake’s design options](art/design/jake/).
-- [ ] Select Jake’s face and confirm scale for the three-view sheet.
+- [x] Select Jake C with A’s personality and draw the three-view sheet.
+- [ ] Confirm Jake’s proportions and design 12 outfits.
 - [x] Create [Vanessa A, B and C](art/design/vanessa/).
 - [x] Select Vanessa A and create her three-view reference.
 - [x] Approve Vanessa’s proportions and design 12 outfits.

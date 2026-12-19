@@ -144,3 +144,7 @@ Recorded approval of Megan A, her proportions and 12 outfits. Added individual i
 ## Jake · Design proposals
 
 Added three portrait and full-body options for review. No selection yet.
+
+## Jake · Three-view reference
+
+Selected C’s appearance and A’s personality. Added two expressions and a provisional height for review.
