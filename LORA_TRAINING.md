@@ -68,3 +68,9 @@ The full 001–036 ZIP includes the new batch. Extract just one copy of each pai
 [Vanessa gallery and downloads](art/vanessa/) includes three examples per approved outfit. Use the complete archive if available or combine the three numbered batches once. Each PNG pairs with a caption starting with `ssknvanessa`. Keep contact sheets and design boards outside the training folder. No Vanessa weights have been trained.
 
 Compare her face and build with [design A and the three-view reference](art/design/vanessa/). Vanessa is 5′6″ barefoot, one inch shorter than Alex. Compare both on the same ground plane in flat shoes at the same distance from an eye-level camera. Heels can reverse their apparent heights. Check leg length against the reference and use a familiar doorway or counter for scale. A solo portrait cannot establish exact height. Exclude any off-model shots before training.
+
+## Megan · Individual images
+
+[Gallery and downloads](art/megan/) · [Approved wardrobe](art/design/megan/)
+
+Use the combined archive or the three smaller batches once. Pair each PNG with its same-name text file. The first tag is `ssknmegan`. For outfit 01, compare 001, 013 and 025. Add 12 to each outfit number to find its expression study and 24 for the action shot. Check the dimples, freckles, face shape and hair color across all three. Keep the gallery sheets and wardrobe boards out of training. No weights have been trained.

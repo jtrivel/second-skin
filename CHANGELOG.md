@@ -136,3 +136,7 @@ Approved Vanessa’s proportions and added [12 wardrobe options](art/design/vane
 ## Vanessa · Individual LoRA candidates
 
 Added 36 PNGs with paired captions, numbered galleries and ZIP downloads. Revised 002, 006 and 007 for scale and added closer facial studies. The first ZIP has been refreshed.
+
+## Megan · Design A
+
+Recorded approval of Megan A, her proportions and 12 outfits. Added individual images 001–036 with captions, numbered galleries and downloads. The gameplay build is unchanged.

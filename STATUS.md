@@ -1,6 +1,8 @@
 # Current handoff
 
-**Current art task** — Review [Vanessa 001–036](art/vanessa/) for likeness and scale across 12 approved outfits. No weights trained. Megan is next after review.
+**Current art task** — Megan A, three-view proportions and 12 outfits approved. [Megan 001–036](art/megan/) ready for final review before training. Checked the numbered sheets, distinct decoded PNGs, caption pairs and archive contents. No Megan weights trained. Jake is next in the cast queue.
+
+**Vanessa** — Review [Vanessa 001–036](art/vanessa/) for likeness and scale, especially 008.
 
 **Alex** — The creator liked Alex 001–006. Review [007–036](art/alex-mix/) against MIX and the [height reference](art/design/alex/BODY.png) before training. The proportions in 009, 012 and 015 have been revised. All 36 PNGs have matching captions. No weights trained.
 
