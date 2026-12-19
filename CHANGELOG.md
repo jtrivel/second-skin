@@ -148,3 +148,7 @@ Added three portrait and full-body options for review. No selection yet.
 ## Jake · Three-view reference
 
 Selected C’s appearance and A’s personality. Added two expressions and a provisional height for review.
+
+## Jake · Wardrobe
+
+Recorded approved proportions and added two numbered outfit sheets for review.

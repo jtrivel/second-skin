@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — [Jake](art/design/jake/) has C’s appearance and A’s personality. Checked three views and two expressions. Review the proposed build and 5′10″ height before the 12 outfits.
+**Current art task** — [Jake’s 12 outfits](art/design/jake/) await review. Build approved. Checked both sheets for numbering, glasses and scale. After wardrobe selection, prepare three individual images per outfit.
 
 **Megan** — Megan A, three-view proportions and 12 outfits approved. [Megan 001–036](art/megan/) ready for final review before training. Checked the numbered sheets, distinct decoded PNGs, caption pairs and archive contents. No Megan weights trained.
 
