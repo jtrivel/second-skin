@@ -108,3 +108,5 @@ Paused download instructions after a Defender detection. [Static comparison and 
 Added three alternative model sheets and a shared style brief. The existing game and training set remain unchanged.
 
 Added [Alex MIX](art/design/alex/MIX.png) for review alongside A, B and C.
+
+Added twelve [wardrobe proposals](art/design/alex/) across streetwear, Pinterest and casual gamer looks. Retired the original MIX clothing.

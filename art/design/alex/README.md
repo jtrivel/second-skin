@@ -2,11 +2,24 @@
 
 **Design review only.** Keep these multi-view sheets outside training folders. The creator may combine face, build and wardrobe across options. [Alex V2](../../alex-v2/) remains the earlier face reference until the creator selects the new design.
 
-## MIX · Current proposal
+## Wardrobe review · Choose by number
+
+The original MIX clothes are retired. These three sheets use the same face and build for comparison. No final clothing selections yet.
+
+### 01–04 · Streetwear
+![Globe tee, red tee with jorts, raven tee and layered green tee](01-04.png)
+
+### 05–08 · Pinterest
+![Suede bomber, layered denim, leather jacket and canvas jacket](05-08.png)
+
+### 09–12 · Casual gamer
+![Grey hoodie, navy tee, plum zip hoodie and black hoodie](09-12.png)
+
+## MIX · Face and build reference
 
 ![Alex with three everyday outfits](MIX.png)
 
-Use A for the face and swept black waves, B for the slight build and all three outfits for variety. Keep the hooked forelock, straight brows and slim jaw consistent across wardrobe changes. Pending creator review. Test a new camera angle and expression before preparing training singles.
+Use A for the face and swept black waves, B for the slight build and the numbered sheets for wardrobe. Keep the hooked forelock, straight brows and slim jaw consistent across wardrobe changes. Pending creator review. Test a new camera angle and expression before preparing training singles.
 
 ## Phase 1 · Shared style
 
@@ -30,4 +43,4 @@ Sharper cheeks, pronounced bridge, parted hair and a cheek mole. The open oversh
 
 ## Next review
 
-Review MIX, then test the combination in a new pose and different outfit before preparing individual captioned images. Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.
+Choose the outfits, then test the combination in a new pose and different outfit before preparing individual captioned images. Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.

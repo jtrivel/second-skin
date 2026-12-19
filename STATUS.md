@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — [Alex MIX](art/design/alex/MIX.png) is the current proposal pending review. A’s face and hair, B’s slim build, all three outfits. No game or training changes.
+**Current art task** — [Alex outfits 01–12](art/design/alex/) await selection. MIX supplies the face and build only. The creator rejected the original clothes. No training or runtime changes.
 
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 
