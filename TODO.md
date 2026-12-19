@@ -1,5 +1,7 @@
 # Production checklist
 
+- [ ] Confirm [Alex face, build and wardrobe](art/design/alex/) before producing training singles. Then review Vanessa.
+
 - [ ] Resolve the [Windows detection](docs/WINDOWS_REVIEW.md) before recommending a download.
 
 ## Art revision

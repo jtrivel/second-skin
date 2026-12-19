@@ -1,0 +1,27 @@
+# Second Skin · Alex at 18
+
+**Design review only.** Keep these multi-view sheets outside training folders. The creator may combine face, build and wardrobe across options. [Alex V2](../../alex-v2/) remains the earlier face reference until the creator selects the new design.
+
+## Phase 1 · Shared style
+
+Use the Archer-inspired Western cartoon direction from the [art guide](../../../docs/ART_DIRECTION.md). Give each character an original silhouette. Use crisp outer contours, lighter interior lines, flat color and restrained hard-edged shadows. Keep the eyes and hands expressive. On model sheets use ivory, a common floor line, eye-level views and even light. For story scenes keep the full figure visible whenever practical.
+
+Alex is a white 18-year-old man, 5′7″ (170 cm), 125 lb (57 kg). Preserve his narrow shoulders, thin wrists, black hair, brown eyes and ordinary masculine features. Test relative height with another adult on the same ground plane later. Neutral should look observant. Let him show dry amusement around Jake and intense concentration at chess.
+
+## Phase 2 · Choose an identity
+
+### A · Racing tee
+Closest to V2. Swept waves, blunt brows and a long straight nose. The charcoal racing tee, blue denim and digital watch are wardrobe choices.
+![Alex A](A.png)
+
+### B · Knight jersey
+Rounder cheeks, shorter nose, curly fringe and narrow shoulders. The small chess knight is a personal touch on a retro football jersey.
+![Alex B](B.png)
+
+### C · Record shop
+Sharper cheeks, pronounced bridge, parted hair and a cheek mole. The open overshirt and carpenter pants can transfer to another design. Check the side of the mole before using this identity.
+![Alex C](C.png)
+
+## Next review
+
+Select a face and build, then test the combination in a new pose and different outfit before preparing individual captioned images. Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.

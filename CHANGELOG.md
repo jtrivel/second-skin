@@ -102,3 +102,7 @@ Added an animated main menu and chapter cards, Anton and Lato fonts, thumbnail s
 ## Windows v0.9 review
 
 Paused download instructions after a Defender detection. [Static comparison and fresh rebuild results](docs/WINDOWS_REVIEW.md). No binary changes.
+
+## Alex design review
+
+Added three alternative model sheets and a shared style brief. The existing game and training set remain unchanged.

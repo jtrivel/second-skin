@@ -1,5 +1,7 @@
 # LoRA training · Second Skin style and cast
 
+**Design review in progress.** Start with [Alex proposals](art/design/alex/). Keep multi-view sheets out of training. Defer the earlier training sequence below until character selection and checkpoint identification.
+
 Paused before model identification. No trainer, weights or training run confirmed. This is separate from Ren’Py development.
 
 ## Start another chat

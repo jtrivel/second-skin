@@ -1,5 +1,7 @@
 # Current handoff
 
+**Current art task** — [Alex A, B and C](art/design/alex/) await selection. V2 remains the prior reference. Design sheets only. No game or training changes.
+
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 
 **Art handoff** — Windows v0.9 replaces the v0.7 art throughout the five-scene opening. See [wardrobe and staging](docs/ART_DIRECTION.md) and [shot coverage](docs/01-shots.md). Current designs are for review. The creator prefers full-body shots and wide two-shots with scene-specific clothes. Keep the approved Alex V2 face. Next art task is feedback on the new cast, wardrobe and poses. Remaining issues include shoe and prop continuity and limited resolution when enlarged.
