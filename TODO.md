@@ -2,7 +2,8 @@
 
 - [x] Approve [Alex outfits 01–12](art/design/alex/).
 - [x] Generate and caption six individual Alex MIX test images.
-- [ ] Review [pilot likeness](art/alex-mix/) before expanding.
+- [x] Add Alex 007 and five more expression studies with captions.
+- [ ] Review [Alex 007–012](art/alex-mix/) for likeness and expression before expanding.
 
 - [ ] Resolve the [Windows detection](docs/WINDOWS_REVIEW.md) before recommending a download.
 

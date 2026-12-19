@@ -116,3 +116,5 @@ Approved all twelve Alex outfits and documented the first six proposed LoRA imag
 Added [six individual Alex MIX images](art/alex-mix/) with matching captions for review. Kept the earlier V2 starter set separate.
 
 Added Alex 007, a left-facing expression study with a matching caption.
+
+Added [Alex 008–012](art/alex-mix/) with individual captions and a gallery for expression review.

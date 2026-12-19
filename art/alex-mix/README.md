@@ -1,6 +1,6 @@
 # Alex MIX · LoRA pilot
 
-Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each file in [pilot](pilot/) has one matching PNG or UTF-8 caption. The creator liked 001–006. Expression 007 is pending review. No weights have been trained.
+Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each file in [pilot](pilot/) has one matching PNG or UTF-8 caption. The creator liked 001–006. Expressions 007–012 are pending review. No weights have been trained.
 
 | Image | Outfit | Framing | Text |
 | --- | --- | --- | --- |
@@ -11,8 +11,13 @@ Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each 
 | [alex_005](pilot/alex_005.png) | 09 | full body | [Caption](pilot/alex_005.txt) |
 | [alex_006](pilot/alex_006.png) | 11 | full body | [Caption](pilot/alex_006.txt) |
 | [alex_007](pilot/alex_007.png) | Navy tee | left three-quarter close-up | [Caption](pilot/alex_007.txt) |
+| [alex_008](pilot/alex_008.png) | 04 | Embarrassed by the lockers | [Caption](pilot/alex_008.txt) |
+| [alex_009](pilot/alex_009.png) | 06 | Nervous wait at the door | [Caption](pilot/alex_009.txt) |
+| [alex_010](pilot/alex_010.png) | 10 | Frustrated while gaming | [Caption](pilot/alex_010.txt) |
+| [alex_011](pilot/alex_011.png) | 12 | Exhausted on the sofa | [Caption](pilot/alex_011.txt) |
+| [alex_012](pilot/alex_012.png) | 03 | Laughing outside a record shop | [Caption](pilot/alex_012.txt) |
 
-The café portrait faces right. 007 adds a left three-quarter view. The walking pose turns left and the chess study supplies a seated left profile. Use the chess image for posture and expression only, as the board grid is stylized. The two hoodie poses conceal shoulder width. Include a relaxed full-length front view in a light tee in the next batch.
+The café portrait faces right. 007 adds a left three-quarter view. The walking pose turns left and the chess study supplies a seated left profile. Use the chess image for posture and expression only, as the board grid is stylized. The two hoodie poses conceal shoulder width. Use 012 to check his full-length silhouette in a light tee.
 
 ![Alex 1](pilot/alex_001.png)
 ![Alex 2](pilot/alex_002.png)
@@ -22,3 +27,25 @@ The café portrait faces right. 007 adds a left three-quarter view. The walking 
 ![Alex 6](pilot/alex_006.png)
 
 ![Alex 7](pilot/alex_007.png)
+
+## Expressions 008–012
+
+### 008 · Embarrassed by the lockers
+
+![Embarrassed by the lockers](pilot/alex_008.png)
+
+### 009 · Nervous wait at the door
+
+![Nervous wait at the door](pilot/alex_009.png)
+
+### 010 · Frustrated while gaming
+
+![Frustrated while gaming](pilot/alex_010.png)
+
+### 011 · Exhausted on the sofa
+
+![Exhausted on the sofa](pilot/alex_011.png)
+
+### 012 · Laughing outside a record shop
+
+![Laughing outside a record shop](pilot/alex_012.png)
