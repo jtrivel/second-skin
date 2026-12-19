@@ -8,7 +8,7 @@ Prefer head-to-toe figures, seated figures with feet visible and wide two-shots.
 
 - Alex at home wears a faded charcoal racing tee and plaid shorts. His mall outfit is a cream and green football jersey, loose washed black jeans and red low-tops.
 - Jake wears round glasses, a rust leaf-print camp shirt, white tank and olive pants. The shirt poll compares a pale Oxford and a navy stripe.
-- Vanessa has a blunt bob, hoops, red contrast-trim tank, scarf belt and pale wide jeans. Laura wears sage linen and cat-eye glasses. Richard wears denim and tan work pants.
+- Vanessa A has long layered dark brown hair, hoops, red contrast-trim tank, scarf belt and pale wide jeans. Laura wears sage linen and cat-eye glasses. Richard wears denim and tan work pants.
 - Megan wears coral swimwear, a yellow sundress or an oversized varsity jacket according to the photo. Daniel has a close fade, athletic build, beach sunglasses and teal court uniform. Liv wears a lime halter and white jeans.
 
 ## What the references show

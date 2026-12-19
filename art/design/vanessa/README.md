@@ -10,4 +10,10 @@ She’s sociable, confident and quick with a sarcastic comeback. She bosses Alex
 - **B** keeps the earlier blunt bob and adds a sharp sideways glance, leather jacket and plaid skirt.
 - **C** pairs shoulder-length waves and freckles with a relaxed smile and green varsity jacket.
 
-The profile is approved. The final face and hairstyle are open. After selection, make a barefoot turnaround, then a wardrobe sheet. Keep comparison sheets outside the LoRA training folder.
+The creator approved A for her face and hair. Keep the long dark layers, arched brows, winged liner and gold hoops. B and C are earlier alternatives.
+
+## Height and build · For review
+
+![Vanessa front, side and rear at 168 cm](BODY.png)
+
+Use the barefoot reference for scale. Keep both sheets outside the LoRA training folder. Next up are 12 outfit options.

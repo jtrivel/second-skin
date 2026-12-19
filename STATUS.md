@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — Select a [Vanessa design](art/design/vanessa/) for the turnaround. Her profile is approved.
+**Current art task** — Vanessa A is approved. Review her [turnaround](art/design/vanessa/BODY.png) before the 12 outfit designs.
 
 **Alex** — The creator liked Alex 001–006. Review [007–036](art/alex-mix/) against MIX and the [height reference](art/design/alex/BODY.png) before training. The proportions in 009, 012 and 015 have been revised. All 36 PNGs have matching captions. No weights trained.
 
