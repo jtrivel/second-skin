@@ -79,3 +79,5 @@ At 18 he's 5′7″ (170 cm), 125 lb (57 kg). Keep adult proportions. Establish 
 2. The current 1672 × 941 sheets yield roughly 826 × 303 pixels per ordinary trimmed cell. The game scales that to 1280 × 480 above 240 pixels of dialogue. For full figures, propose a dedicated 1280 × 720 view with dismissible text or a side text area. Until implemented, preview in the actual wide strip and keep feet, hands and heads inside it.
 3. For stable angles, [Ren’Py layered images](https://www.renpy.org/doc/html/layeredimage.html) can group mutually exclusive expressions. Pair lids, brows and mouth into authored reactions. Redraw when posture, camera angle or contact changes.
 4. Check the contact sheet for accidental twins and repeated smiles. Inspect both phone choices, both profile paths and the final profile callback in game. Leave the current build and training set untouched pending approval of the tests.
+
+Draw backgrounds and characters in the same Archer-inspired cel style. Use crisp outlines, flat color shapes and angular shadows for scenery and props. Avoid photographic textures, lens blur and realistic water reflections. See Alex 014–018 for examples.

@@ -1,6 +1,6 @@
 # Alex MIX · LoRA pilot
 
-Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each file in [pilot](pilot/) has one matching PNG or UTF-8 caption. The creator liked 001–006. Expressions 007–012 are pending review. No weights have been trained.
+Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each file in [pilot](pilot/) has one matching PNG or UTF-8 caption. The creator liked 001–006. Images 007–018 are pending review. No weights have been trained.
 
 | Image | Outfit | Framing | Text |
 | --- | --- | --- | --- |
@@ -16,6 +16,12 @@ Compare against the [MIX identity and numbered wardrobe](../design/alex/). Each 
 | [alex_010](pilot/alex_010.png) | 10 | Frustrated while gaming | [Caption](pilot/alex_010.txt) |
 | [alex_011](pilot/alex_011.png) | 12 | Exhausted on the sofa | [Caption](pilot/alex_011.txt) |
 | [alex_012](pilot/alex_012.png) | 03 | Laughing outside a record shop | [Caption](pilot/alex_012.txt) |
+| [alex_013](pilot/alex_013.png) | 01 | Front studio view | [Caption](pilot/alex_013.txt) |
+| [alex_014](pilot/alex_014.png) | 08 | Left profile at a crossing | [Caption](pilot/alex_014.txt) |
+| [alex_015](pilot/alex_015.png) | 07 | Reaching for a record | [Caption](pilot/alex_015.txt) |
+| [alex_016](pilot/alex_016.png) | Teal trunks | Front view at the pool | [Caption](pilot/alex_016.txt) |
+| [alex_017](pilot/alex_017.png) | Red trunks | Right profile in motion | [Caption](pilot/alex_017.txt) |
+| [alex_018](pilot/alex_018.png) | Navy trunks | Back view on the dock | [Caption](pilot/alex_018.txt) |
 
 The café portrait faces right. 007 adds a left three-quarter view. The walking pose turns left and the chess study supplies a seated left profile. Use the chess image for posture and expression only, as the board grid is stylized. The two hoodie poses conceal shoulder width. Use 012 to check his full-length silhouette in a light tee.
 
@@ -49,3 +55,29 @@ The café portrait faces right. 007 adds a left three-quarter view. The walking 
 ### 012 · Laughing outside a record shop
 
 ![Laughing outside a record shop](pilot/alex_012.png)
+
+## Full-body references 013–018
+
+### 013 · Front studio view
+
+![Front studio view](pilot/alex_013.png)
+
+### 014 · Left profile at a crossing
+
+![Left profile at a crossing](pilot/alex_014.png)
+
+### 015 · Reaching for a record
+
+![Reaching for a record](pilot/alex_015.png)
+
+### 016 · Front view at the pool
+
+![Front view at the pool](pilot/alex_016.png)
+
+### 017 · Right profile in motion
+
+![Right profile in motion](pilot/alex_017.png)
+
+### 018 · Back view on the dock
+
+![Back view on the dock](pilot/alex_018.png)

@@ -19,7 +19,7 @@ The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, s
 
 Check jaw, nose, brows, hooked forelock and narrow frame before expanding. Aim for roughly 30–38 distinct usable singles in total. Mix in both profiles, high and low views, annoyance, embarrassment, genuine laughter, reaching and bending. Repeat clothes across different actions so a hoodie does not always mean sitting. Reserve unseen combinations for evaluation. Drop near duplicates and inconsistent faces even if that leaves fewer images.
 
-The [pilot folder](art/alex-mix/) has twelve captioned singles. Images 008–012 cover embarrassment, nervous anticipation, frustration, exhaustion and laughter. The extra left-facing portrait, 007, shows closed eyes, a lifted chin and parted lips. No weights trained.
+The [pilot folder](art/alex-mix/) has eighteen captioned candidates toward a working target of 36. Compare 013 and 016 for clothed and swimwear proportions. Use 014–015 and 017–018 for profile, reaching, walking and rear views. Images 008–012 cover embarrassment, nervous anticipation, frustration, exhaustion and laughter. The extra left-facing portrait, 007, shows closed eyes, a lifted chin and parted lips. No weights trained.
 
 ## Start another chat
 
@@ -54,3 +54,5 @@ The existing Archer LoRA may be a poor match. No controlled comparison has confi
 3. Train a style pilot. Compare unfamiliar faces and empty scenery against the baseline. Check linework and shading, unwanted likenesses and recurring clothes. Leave the old Archer adapter off.
 4. Train SecondSkin_Alex separately against the same verified base. Compare base, style only, character only and both together with identical prompts and seeds. Adjust one strength at a time.
 5. If the combination works, prioritize Vanessa and Megan, then Laura, Jake and Richard as needed. Confirm each design before generating its dataset. No supporting character weights exist yet.
+
+Draw backgrounds and characters in the same Archer-inspired cel style. Use crisp outlines, flat color shapes and angular shadows for scenery and props. Avoid photographic textures, lens blur and realistic water reflections. See Alex 014–018 for examples.
