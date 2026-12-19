@@ -62,3 +62,9 @@ Keep the cel-shaded characters against detailed backgrounds with natural lightin
 The second [gallery sheet](art/alex-mix/gallery-019-036.jpg) groups poses in 019–024, changes of viewpoint in 025–028, expressions in 029–033 and night lighting in 034–036. Use 027 for pose review. The diagonal view makes the legs look long. Compare standing proportions with BODY. In 030 and 035, a small background figure faces away. Alex is the only prominent face. Review these before training if you want strictly single-person frames.
 
 The full 001–036 ZIP includes the new batch. Extract just one copy of each pair to avoid overweighting 019–036.
+
+## Vanessa · Review before training
+
+[Vanessa gallery and downloads](art/vanessa/) includes three examples per approved outfit. Use the complete archive if available or combine the three numbered batches once. Each PNG pairs with a caption starting with `ssknvanessa`. Keep contact sheets and design boards outside the training folder. No Vanessa weights have been trained.
+
+Compare her face and build with [design A and the three-view reference](art/design/vanessa/). Vanessa is 5′6″ barefoot, one inch shorter than Alex. Compare both on the same ground plane in flat shoes at the same distance from an eye-level camera. Heels can reverse their apparent heights. Check leg length against the reference and use a familiar doorway or counter for scale. A solo portrait cannot establish exact height. Exclude any off-model shots before training.

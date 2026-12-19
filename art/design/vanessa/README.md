@@ -1,5 +1,7 @@
 # Vanessa · Design review
 
+[Individual gallery · 001–036](../../vanessa/)
+
 Alex’s older sister is 22, 5′6″ (168 cm) and 130 lb (59 kg). She has a naturally curvy build, defined waist, wider hips and toned legs. Her dark chocolate hair, hazel-green eyes, warm light complexion and full lips distinguish her from Alex. They share strong brows.
 
 She’s sociable, confident and quick with a sarcastic comeback. She bosses Alex around and looks out for him. Clothes, skincare and nights out with friends regularly stretch her budget. She has her own dating life.

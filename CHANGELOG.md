@@ -132,3 +132,7 @@ Added [Vanessa’s approved profile and three design options](art/design/vanessa
 Selected Vanessa A and added her barefoot three-view reference for review.
 
 Approved Vanessa’s proportions and added [12 wardrobe options](art/design/vanessa/) for review.
+
+## Vanessa · Individual LoRA candidates
+
+Added 36 PNGs with paired captions, numbered galleries and ZIP downloads. Revised 002, 006 and 007 for scale and added closer facial studies. The first ZIP has been refreshed.
