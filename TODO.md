@@ -1,6 +1,7 @@
 # Production checklist
 
-- [ ] Select [Alex outfits 01–12](art/design/alex/) and confirm identity before training singles. Then review Vanessa.
+- [x] Approve [Alex outfits 01–12](art/design/alex/).
+- [ ] Review the first six solo pose and expression tests against MIX before expanding the set.
 
 - [ ] Resolve the [Windows detection](docs/WINDOWS_REVIEW.md) before recommending a download.
 
