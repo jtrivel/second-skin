@@ -1,6 +1,6 @@
 # Current handoff
 
-**Current art task** — [Alex outfits 01–12](art/design/alex/) await selection. MIX supplies the face and build only. The creator rejected the original clothes. No training or runtime changes.
+**Current art task** — All [12 Alex outfits](art/design/alex/) approved. Reviewed the eight older singles. Next are the [six proposed pose and expression tests](LORA_TRAINING.md) on request. No new images or training yet.
 
 **Windows v0.9 on hold.** Read the [security review](docs/WINDOWS_REVIEW.md) first. The original archive remains on windows-preview. No replacement released. Await developer approval before any external submission.
 

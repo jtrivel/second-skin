@@ -2,9 +2,9 @@
 
 **Design review only.** Keep these multi-view sheets outside training folders. The creator may combine face, build and wardrobe across options. [Alex V2](../../alex-v2/) remains the earlier face reference until the creator selects the new design.
 
-## Wardrobe review · Choose by number
+## Approved wardrobe · 01–12
 
-The original MIX clothes are retired. These three sheets use the same face and build for comparison. No final clothing selections yet.
+The original MIX clothes are retired. These three sheets use the same face and build for comparison. The creator approved all 12 outfits.
 
 ### 01–04 · Streetwear
 ![Globe tee, red tee with jorts, raven tee and layered green tee](01-04.png)
@@ -43,4 +43,4 @@ Sharper cheeks, pronounced bridge, parted hair and a cheek mole. The open oversh
 
 ## Next review
 
-Choose the outfits, then test the combination in a new pose and different outfit before preparing individual captioned images. Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.
+Test the MIX identity across the approved outfits using the [individual image plan](../../../LORA_TRAINING.md). Keep clothes and expressions variable. Next character is Vanessa, followed by Megan, Jake, Laura, Richard, Daniel and Liv. No model training has started.

@@ -1,12 +1,29 @@
 # LoRA training · Second Skin style and cast
 
-**Design review in progress.** Start with [Alex proposals](art/design/alex/). Keep multi-view sheets out of training. Defer the earlier training sequence below until character selection and checkpoint identification.
+## Alex · Individual image plan
 
-Paused before model identification. No trainer, weights or training run confirmed. This is separate from Ren’Py development.
+All [12 numbered outfits](art/design/alex/) are approved. Use MIX for face and build continuity. Keep the sheets outside the training data. Each training example gets one solo image and a matching text file beginning with `ssknalex`. Caption the visible clothing, pose, expression, camera angle, setting and light. Outfit numbers are internal references only.
+
+The eight [V2 singles](art/alex-v2/train/) already explore profiles, laughter, surprise and skepticism. Only one clearly shows Alex from head to toe, and two use the retired racing tee. Keep them separate for review against MIX.
+
+### First six tests
+
+| Outfit | Framing | Action and expression |
+| --- | --- | --- |
+| 01 | Front portrait | Relaxed neutral gaze in window light |
+| 03 | Left three-quarter portrait | Suppressing a laugh, one cheek raised |
+| 05 | Right profile | Listening with a raised brow |
+| 02 | Full body from the side | Walking, turning to look back |
+| 09 | Seated head to toe | Leaning toward a chessboard in concentration |
+| 11 | Full body from the front | Slouched against a doorframe, surprised by a message |
+
+Check jaw, nose, brows, hooked forelock and narrow frame before expanding. Aim for roughly 30–38 distinct usable singles in total. Mix in both profiles, high and low views, annoyance, embarrassment, genuine laughter, reaching and bending. Repeat clothes across different actions so a hoodie does not always mean sitting. Reserve unseen combinations for evaluation. Drop near duplicates and inconsistent faces even if that leaves fewer images.
+
+No new singles or weights yet. Identify the checkpoint before choosing training settings.
 
 ## Start another chat
 
-> Open jtrivel/second-skin and read LORA_TRAINING.md. Help me train the Second Skin style first, then Alex V2 locally, one beginner-friendly step at a time. Start by identifying my checkpoint. Leave game development in its own chat.
+> Open jtrivel/second-skin and read LORA_TRAINING.md. Use the Alex individual image plan and the 12 approved outfits. Check dataset progress and identify my checkpoint before training. Leave game development in its own chat.
 
 ## First step on the Windows PC
 
